@@ -137,20 +137,23 @@
     }
     }
 
-    @media screen and (width <= 500px) {
+    @media screen and (width <=500px) {
     header {
         margin-top: 15px;
         grid-template-rows: 1fr 1f 1fr;
         grid-template-columns: 1fr;
         gap: 10px;
+
         .logo {
             grid-column: 1 / 1;
             grid-row: 2 / 3;
         }
+
         .main-nav {
             grid-column: 1 / 1;
             grid-row: 3 / 4;
         }
+
         .color-and-lang-nav {
             grid-column: 1 / 1;
             grid-row: 1 / 2;
@@ -255,11 +258,13 @@
 
     .posts {
     list-style: none;
+
     li {
         display: flex;
         align-items: baseline;
         gap: 0.5rem;
     }
+
     time {
         font-size: 0.8rem;
         min-width: 7em;
@@ -269,12 +274,13 @@
     }
     }
 
-    @media screen and (width <= 600px) {
+    @media screen and (width <=600px) {
     .posts {
         li {
             display: block;
             margin-bottom: 15px;
         }
+
         time {
             display: block;
             text-align: left;
@@ -339,6 +345,7 @@
     p {
         margin: 5px 0;
     }
+
     .summary {
         font-weight: normal;
     }
@@ -417,9 +424,36 @@
     }
 
     article {
-    ul, ol {
+
+    ul,
+    ol {
         margin: 25px 0;
         padding-left: 35px;
+    }
+    }
+
+    @media screen and (width > 600px) {
+    .two-col {
+        display: flex;
+        gap: 15px;
+        flex-direction: row;
+        align-items: top;
+
+        figure {
+            margin: 0;
+
+            a {
+                padding: 5px;
+            }
+        }
+
+        &>:first-child {
+            max-width: 200px;
+        }
+
+        p:first-child {
+            margin-top: 0;
+        }
     }
     }
     </style>

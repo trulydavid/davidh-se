@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0100</lastBuildDate>
+			<lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://davidh.se/sv/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tre år och 12 sci-fi-klassiker senare</title>
+				<link>https://davidh.se/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/</link>
+				<pubDate>Mon, 30 Nov 2026 00:00:00 +0100</pubDate>
+				<guid>https://davidh.se/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/</guid>
+				<description>&lt;p&gt;Julen 2023 knåpade bror min och jag ihop en lista på tolv klassiska science-fiction-böcker som vi ville läsa.&#xA;Tre år senare är jag äntligen klar.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>&#34;Do Androids Dream of Electric Sheep?&#34; av Philip K. Dick</title>
 				<link>https://davidh.se/sv/2026/11/do-androids-dream-of-electric-sheep/</link>
@@ -278,6 +285,27 @@
 				<pubDate>Wed, 22 Oct 2025 10:47:06 +0200</pubDate>
 				<guid>https://davidh.se/sv/om/</guid>
 				<description>Hello there.</description>
+			</item>
+			<item>
+				<title>&#34;En världsomsegling under haven&#34; av Jules Verne</title>
+				<link>https://davidh.se/sv/2024/08/en-varldsomsegling-under-haven/</link>
+				<pubDate>Thu, 08 Aug 2024 00:00:00 +0200</pubDate>
+				<guid>https://davidh.se/sv/2024/08/en-varldsomsegling-under-haven/</guid>
+				<description>&lt;p&gt;Tre ofrivilliga men ändå äventyrslystna gäster får följa med kapten Nemo på undervattensfärd jorden runt i hans Nautilus, en häpnadsväckande undervattenfarkost.&lt;/p&gt;&#xA;&lt;p&gt;Bra.&#xA;Men min läsupplevelse förtogs tyvärr av den usla svenska översättningen jag valde.&lt;/p&gt;&#xA;&lt;p&gt;Rekommenderas. Men se till att välja en bra översättning.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>&#34;The Time Machine&#34; av H.G. Wells</title>
+				<link>https://davidh.se/sv/2024/03/the-time-machine/</link>
+				<pubDate>Tue, 19 Mar 2024 00:00:00 +0100</pubDate>
+				<guid>https://davidh.se/sv/2024/03/the-time-machine/</guid>
+				<description>&lt;p&gt;Viktoriansk gentleman och tillika amatörvetenskapsman uppfinner tidsmaskin och reser drygt åttahundra tusen år in i framtiden.&lt;/p&gt;&#xA;&lt;p&gt;Där upptäcker han en mänsklighet i långsamt men ganska angenämt förfall.&#xA;Men vad som börjat som en lättsinnig upptäcktsfärd, övergår snabbt i fasa och avsmak efter en makaber upptäckt.&lt;/p&gt;&#xA;&lt;p&gt;En på sätt och vis rolig och lättsam historia, som samtidigt också är mörk och allvarlig, men utan att bli moraliserande.&lt;/p&gt;&#xA;&lt;p&gt;Rekommenderas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>&#34;Frankenstein, or The Modern Prometheus&#34; av Mary Shelly</title>
+				<link>https://davidh.se/sv/2024/03/frankenstein/</link>
+				<pubDate>Sun, 03 Mar 2024 00:00:00 +0100</pubDate>
+				<guid>https://davidh.se/sv/2024/03/frankenstein/</guid>
+				<description>&lt;p&gt;Den lika delar ambitiösa och naiva vetenskapsmannen Viktor Frankenstein ger sig an att skapa en artificiell människa.&#xA;Ambition överstiger dock hantverksskicklighet, och herr Frankenstein flyr i avsmak och fasa när hans groteska varelse vaknar till liv.&lt;/p&gt;&#xA;&lt;p&gt;&amp;ldquo;Monstret&amp;rdquo; får således klara sig på egen hand.&#xA;Det inser snart att dess förfärliga yttre grusar alla naiva förhoppningar om att leva ett gott liv tillsammans med människor.&#xA;Bitterhet och hat tar över, och riktas mot skaparen Frankenstein.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

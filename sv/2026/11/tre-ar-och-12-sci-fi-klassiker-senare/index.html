@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>
+      Tre år och 12 sci-fi-klassiker senare | David H
+    </title>
+    <meta name="author" content="David Högberg">
+    <meta name="description" content="Julen 2023 knåpade bror min och jag ihop en lista på tolv klassiska science-fiction-böcker som vi ville läsa. Tre år senare är jag äntligen klar.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="alternate" type="application/rss+xml" href="https://davidh.se/index.xml" title="David H">
+    <link rel="sitemap" type="application/xml" href="https://davidh.se/sitemap.xml">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="alternate" href="https://davidh.se/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/" hreflang="sv">
+    <style>
+    /* https://www.joshwcomeau.com/css/custom-css-reset/ */
+    *,
+    *::before,
+    *::after {
+    box-sizing: border-box;
+    }
+
+    * {
+    margin: 0;
+    padding: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+    }
+
+    body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    }
+
+    img,
+    picture,
+    video,
+    canvas,
+    svg {
+    display: block;
+    max-width: 100%;
+    }
+
+    input,
+    button,
+    textarea,
+    select {
+    font: inherit;
+    }
+
+    p,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    overflow-wrap: break-word;
+    }
+
+    p {
+    text-wrap: pretty;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    text-wrap: pretty;
+    }
+
+    /*
+    Layout
+    */
+
+    body {
+    font-family: 'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
+    /* font-family: 'Iowan Old Style'; */
+    /* font-family: system-ui, sans-serif; */
+    padding: 0 10px;
+    }
+
+    h2,
+    h3 {
+    /* font-family: Rockwell, 'Rockwell Nova', 'Roboto Slab', 'DejaVu Serif', 'Sitka Small', serif;  */
+    }
+
+    header {
+    max-width: 700px;
+    margin: 40px auto 25px auto;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+
+    .logo {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+        line-height: 1;
+    }
+
+    .main-nav {
+        grid-column: 1 / 3;
+        grid-row: 2 / 2;
+        justify-self: start;
+    }
+
+    .color-and-lang-nav {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+        justify-self: end;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+
+        select {
+            padding: 0 5px;
+        }
+
+        .lang-sel {
+            border-left: 1px solid #ccc;
+            margin-left: 10px;
+            padding-left: 10px;
+            display: flex;
+            gap: 7px;
+        }
+    }
+    }
+
+    @media screen and (width <=500px) {
+    header {
+        margin-top: 15px;
+        grid-template-rows: 1fr 1f 1fr;
+        grid-template-columns: 1fr;
+        gap: 10px;
+
+        .logo {
+            grid-column: 1 / 1;
+            grid-row: 2 / 3;
+        }
+
+        .main-nav {
+            grid-column: 1 / 1;
+            grid-row: 3 / 4;
+        }
+
+        .color-and-lang-nav {
+            grid-column: 1 / 1;
+            grid-row: 1 / 2;
+        }
+    }
+    }
+
+    main {
+    margin: 50px auto 25px auto;
+    max-width: 700px;
+    }
+
+    footer {
+    margin: 50px auto 25px auto;
+    max-width: 700px;
+    }
+
+    /*
+    Colors
+    */
+
+    html {
+    --light: #fefefe;
+    --dark: rgb(28, 27, 34);
+    --less-dark: #333;
+    --less-light: #ccc;
+    --link-light: #8D1C16;
+    --link-dark: #E3564F;
+
+    --text-color: light-dark(var(--dark), var(--light));
+    --muted-text-color: light-dark(var(--less-dark), var(--less-light));
+    --link-color: light-dark(var(--link-light), var(--link-dark));
+    }
+
+    body {
+    background: light-dark(var(--light), var(--dark));
+    color: var(--text-color);
+    }
+
+
+    /*
+    Text
+    */
+
+    h1 {
+    font-size: 2rem;
+    line-height: 1.4;
+    }
+
+    h2 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+    margin: 1.8rem 0 1rem 0;
+
+    &.section {
+        font-weight: normal;
+    }
+    }
+
+    h3 {
+    font-size: 1.1rem;
+    line-height: 1.3;
+    margin: 1.4rem 0 0.6rem 0;
+    }
+
+    h3+p {
+    margin-top: 0.8rem;
+    }
+
+    p {
+    margin: 1rem 0;
+    }
+
+    a {
+    color: var(--link-color);
+
+    &:hover {
+        color: inherit;
+        text-decoration: underline;
+    }
+
+    &[href^='http']:after {
+        content: '↗';
+        margin-left: 5px;
+        color: rgb(from var(--text-color) r g b / 0.5);
+        /* Removes underline (in some browsers?) */
+        display: inline-block;
+    }
+    }
+
+    time {
+    color: var(--muted-text-color);
+    }
+
+    /*
+    Common elements
+    */
+
+    li {
+    margin: 5px 0;
+    }
+
+    .posts {
+    list-style: none;
+
+    li {
+        display: flex;
+        align-items: baseline;
+        gap: 0.5rem;
+    }
+
+    time {
+        font-size: 0.8rem;
+        min-width: 7em;
+        max-width: 7em;
+        text-align: right;
+        margin: 0;
+    }
+    }
+
+    @media screen and (width <=600px) {
+    .posts {
+        li {
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        time {
+            display: block;
+            text-align: left;
+        }
+    }
+    }
+
+    /*
+    Header
+    */
+
+    header {
+    &>a {
+        font-size: 1.2rem;
+        text-decoration: none;
+        color: inherit;
+        font-weight: 500;
+    }
+
+    div {
+        font-size: 0.8rem;
+    }
+
+    label {
+        color: var(--muted-text-color);
+    }
+
+    .lang-sel {
+        list-style: none;
+    }
+    }
+
+    nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    }
+
+    /*
+    Footer
+    */
+
+    footer {
+    font-size: 0.9rem;
+    color: var(--muted-text-color);
+    text-align: center;
+    }
+
+    /*
+    Front page
+    */
+
+    .latest-post {
+    margin: 15px 0;
+
+    time {
+        font-size: 0.9rem;
+    }
+
+    time,
+    p {
+        margin: 5px 0;
+    }
+
+    .summary {
+        font-weight: normal;
+    }
+    }
+
+    /*
+    Article
+    */
+
+    .summary {
+    font-weight: 600;
+    }
+
+    img {
+    height: auto;
+    }
+
+    time {
+    display: block;
+    margin: 1rem 0;
+    color: light-dark(var(--less-dark), var(--less-light));
+    }
+
+    figure {
+    margin: 1rem 0;
+
+    a {
+        display: block;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+        padding: 10px;
+
+        &:hover {
+            border-color: rgb(from var(--text-color) r g b / 1);
+        }
+    }
+
+    iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        display: block;
+        padding: 10px;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+    }
+
+    figcaption {
+        font-size: 0.9rem;
+        text-align: center;
+        margin: 10px 0 1.5rem;
+    }
+    }
+
+    figure.small {
+    max-width: 400px;
+    margin: 0 auto;
+    }
+
+    blockquote {
+    padding-left: 35px;
+    font-style: italic;
+    font-size: 18px;
+    margin: 25px 0;
+
+    .note {
+        font-size: 14px;
+        font-style: normal;
+    }
+
+    footer {
+        text-align: right;
+        font-style: normal;
+        font-size: 14px;
+        padding-right: 15px;
+        margin-top: -15px;
+    }
+    }
+
+    article {
+
+    ul,
+    ol {
+        margin: 25px 0;
+        padding-left: 35px;
+    }
+    }
+
+    @media screen and (width > 600px) {
+    .two-col {
+        display: flex;
+        gap: 15px;
+        flex-direction: row;
+        align-items: top;
+
+        figure {
+            margin: 0;
+
+            a {
+                padding: 5px;
+            }
+        }
+
+        &>:first-child {
+            max-width: 200px;
+        }
+
+        p:first-child {
+            margin-top: 0;
+        }
+    }
+    }
+    </style>
+    <script>
+    const colorMeta = document.querySelector('meta[name="color-scheme"]');
+    function setColorMode(mode) {
+      colorMeta.setAttribute('content', mode);
+      localStorage.setItem('mode', mode);
+    }
+    addEventListener("DOMContentLoaded", function () {
+      if (mode = localStorage.getItem('mode')) {
+        document.getElementById('color-mode').value = mode
+        setColorMode(mode);
+      }
+    });
+    </script>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="/">David H</a>
+      <nav class="main-nav">
+        <ul>
+          <li>
+            <a href="/sv/">Hem</a>
+          </li>
+          <li>
+            <a href="/sv/laslogg/">Läslogg</a>
+          </li>
+          <li>
+            <a href="/sv/arkiv/">Arkiv</a>
+          </li>
+          <li>
+            <a href="/sv/om/">Om</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="color-and-lang-nav">
+        <label for="color-mode">Färgschema</label> <select id="color-mode" onchange="setColorMode(this.value)">
+          <option value="light dark">
+            Auto
+          </option>
+          <option value="light">
+            Ljust
+          </option>
+          <option value="dark">
+            Mörkt
+          </option>
+        </select>
+        <ul class="lang-sel">
+          <li>Svenska
+          </li>
+        </ul>
+      </div>
+    </header>
+    <main>
+      <article>
+        <h1>
+          Tre år och 12 sci-fi-klassiker senare
+        </h1><time datetime="2026-11-30T00:00:00+01:00">30 november 2026</time>
+        <div class="summary">
+          <p>
+            Julen 2023 knåpade bror min och jag ihop en lista på tolv klassiska science-fiction-böcker som vi ville läsa. Tre år senare är jag äntligen klar.
+          </p>
+        </div>
+        <p>
+          Jag har alltid gillat sci-fi, men ändå har jag inte läst speciellt många sci-fi böcker.
+        </p>
+        <p>
+          En situation som jag ärligt talat tyckte var lite pinsam. Så julen för tre år sedan satte jag och bror min ihop en lista med tolv sci-fi-böcker som vi ville läsa. Då var det julen 2023 alltså. Nu är det 2026, snart jul igen, och jag har ÄNTLIGEN tagit mig igenom de tolv böckerna. (Brorsan blev klar för länge sen såklart, men skam den som ger sig.)
+        </p>
+        <p>
+          Jag minns inte så noga vad vi tänkte när vi satte ihop listan, men jag vet att vi valde ut böcker som vi tyckte verkade vara viktiga inom genren. Klassikerna, helt enkelt. Eftersom vi begränsade det hela till tolv böcker var det förstås mycket som inte kom med — förlåt Ursula Le Guin! — men såhär i efterhand tycker jag nog att vi valde skapligt ändå.
+        </p>
+        <p>
+          Här följer kort mina kommentarer om de tolv böckerna, i kronologisk ordning (alla är läsvärda!)
+        </p>
+        <h2 id="1-frankenstein-or-the-modern-prometheus">
+          1. Frankenstein, or The Modern Prometheus
+        </h2>
+        <section class="two-col">
+          <figure class="">
+            <a href="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/frankenstein-cover.sv_hu_d56f649b505ddb12.avif"><img src="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/frankenstein-cover.sv_hu_d56f649b505ddb12.avif" width="2261" height="3373" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              <em>Frankenstein</em> från 1818 anses ofta som den första science-fiction-boken. Den skrevs dessutom av en kvinna, Mary Shelley, då bara 18 år gammal.
+            </p>
+            <p>
+              Boken handlar om den lika delar ambitiösa och naiva vetenskaps­mannen Viktor Frankenstein, som ger sig an att skapa en artificiell människa. Ambition överstiger dock hans hantverks­skicklighet, och herr Frankenstein flyr i avsmak och fasa när hans groteska varelse vaknar till liv.
+            </p>
+            <p>
+              Ärligt talat tyckte jag väl inte att det var speciellt spännande, och jag irriterade mig på Frankensteins ständiga offermentalitet. Men temat är intressant och frågorna som boken väcker är fortfarande aktuella.
+            </p>
+            <p>
+              <a href="/sv/2024/03/frankenstein/">Fler tankar här</a>
+            </p>
+          </div>
+        </section>
+        <h2 id="2-en-världsomsegling-under-havet">
+          2. En världsomsegling under havet
+        </h2>
+        <section class="two-col">
+          <figure class="">
+            <a href="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/en-vaerldsomsegling-under-havet-cover.sv_hu_40c8db1bdc83bd17.avif"><img src="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/en-vaerldsomsegling-under-havet-cover.sv_hu_40c8db1bdc83bd17.avif" width="2375" height="3578" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              Nästa nedslag blev dryga 50 år senare, med Jule Vernes <em>En världsomsegling under havet</em> från 1871.
+            </p>
+            <p>
+              Tre ofrivilliga men ändå äventyrslystna gäster får följa med kapten Nemo på undervattensfärd jorden runt i hans futuristiska undervattenfarkost Nautilus.
+            </p>
+            <p>
+              Jag gillade den här. Kapten Nemos karaktär har mycket mer djup än vad jag mindes från att jag läste boken som liten. Tyvärr förtogs min läsupplevelse av den usla svenska översättningen jag valde.
+            </p>
+          </div>
+        </section>
+        <h2 id="3-the-time-machine">
+          3. The Time Machine
+        </h2>
+        <section class="two-col">
+          <figure class="">
+            <a href="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/time-machine-cover.sv_hu_f3f842ffaf82f49f.avif"><img src="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/time-machine-cover.sv_hu_f3f842ffaf82f49f.avif" width="2309" height="3613" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              Näst på tur stod H. G. Wells <em>The Time Machine</em>, från 1895.
+            </p>
+            <p>
+              Viktoriansk gentleman och tillika amatörvetenskapsman uppfinner tidsmaskin och reser drygt åttahundra tusen år in i framtiden. Där upptäcker han en mänsklighet i långsamt men ganska angenämt förfall. Men vad som börjat som en lättsinnig upptäcktsfärd, övergår snabbt i fasa och avsmak efter en makaber upptäckt.
+            </p>
+            <p>
+              Enligt Wikipedia populariserade den här boken konceptet tidsresande meddelst tidsmaskin (Wells var för övrigt först med att använda ordet “time machine”).
+            </p>
+            <p>
+              En på sätt och vis rätt rolig och lättsam historia, som samtidigt också är rätt mörk och allvarlig, men utan att bli moraliserande.
+            </p>
+          </div>
+        </section>
+        <h2 id="4-brave-new-world">
+          4. Brave New World
+        </h2>
+        <section class="two-col">
+          <figure class="">
+            <a href="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/brave-new-world-cover.sv_hu_eb1e4fbb4fe22a92.avif"><img src="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/brave-new-world-cover.sv_hu_eb1e4fbb4fe22a92.avif" width="2239" height="3542" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              I <em>Brave New World</em> från 1932 målar Aldous Huxley upp en framtid där familjens roll helt har utplånats till förmån för kollektivet.
+            </p>
+            <p>
+              Människor föds upp i fabriker, specialdesignade att passa in i en av de fem klasserna: från Alpha i toppen till Epsilon i botten. Alla växer upp kollektivt, och indoktrineras i sömnen att passa in och trivas i sin tilldelade roll. Livet i präglas av ytliga nöjen och fri sexualitet. För att hålla alla lyckliga och tillfreds används “soma”, en slags lycko-drog som effektivt stänger ute oönskade känslor och tankar.
+            </p>
+            <p>
+              Jag tycker att det hela har åldrats bra. Många av bokens teman är till och med mer aktuella nu än när Huxley skrev boken för snart 100 år sedan.
+            </p>
+            <p>
+              <a href="/sv/2026/06/brave-new-world/">Fler tankar här</a>
+            </p>
+          </div>
+        </section>
+        <h2 id="5-nineteen-eighty-four">
+          5. Nineteen Eighty-Four
+        </h2>
+        <section class="two-col">
+          <figure class="">
+            <a href="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/nineteen-eighty-four-cover.sv_hu_de46dc30f6a6dc5f.avif"><img src="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/nineteen-eighty-four-cover.sv_hu_de46dc30f6a6dc5f.avif" width="2353" height="3706" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              George Orwells <em>1984</em> är förmodligen världens mest kända science-fiction-bok.
+            </p>
+            <p>
+              Jorden har delats upp i tre delar: Oceanien, Eurasien, och Östasien. Mellan de tre råder ett ständigt skiftande förhållande av krig och allians. I Oceanien styr det enväldiga Partiet med järnhand. Och det räcker inte med att man lyder i handling. Man måste lyda även i tanken. Människor lever i ständig övervakning, samtidigt som de översköljs av en konstant ström av Partiets propaganda.
+            </p>
+            <p>
+              Första gången jag läste 1984 tyckte jag inte om den. Den var för mörk, för dystopiskt. Men nu andra gången ser jag hur den måste vara nattsvart och totalt hopplös. Annars skulle den inte fylla sitt syfte, och inte vara det mästerverk som jag nu förstår att den är.
+            </p>
+            <p>
+              <a href="/sv/2026/07/1984/">Fler tankar här</a>
+            </p>
+          </div>
+        </section>
+        <h2 id="6-i-robot">
+          6. I, Robot
+        </h2>
+        <section class="two-col">
+          <figure class="">
+            <a href="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/i-robot-cover.sv_hu_79878587b271ccbd.avif"><img src="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/i-robot-cover.sv_hu_79878587b271ccbd.avif" width="2485" height="3589" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              <em>I, Robot</em> är en samling av nio korta berättelser, skrivna av Isaac Asimov mellan 1940 och 1950.
+            </p>
+            <p>
+              Det genomgående temat är robotar och de tre “robotlagar” som de alla programmeras med. De nio historierna knyts ihop av en enkel ramberättelse som kretsar kring Dr. Susan Calvin, en så kallad <em>robotpsykolog</em>. Flera av historierna är utformade som mysterier: något går fel med en robot, en gåta måste lösas, och man får som läsare försöka lista ut vad som kommer att hända.
+            </p>
+            <p>
+              Det här var faktiskt bättre än jag väntat mig. Främst för att fokus ligger på sociala och psykologiska dimensioner av robotar, inte teknologin.
+            </p>
+            <p>
+              <a href="/sv/2026/07/i-robot/">Fler tankar här</a>
+            </p>
+          </div>
+        </section>
+        <h2 id="7-solaris">
+          7. Solaris
+        </h2>
+        <section class="two-col">
+          <figure class="">
+            <a href="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/solaris-cover.sv_hu_deb84e773d22f67b.avif"><img src="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/solaris-cover.sv_hu_deb84e773d22f67b.avif" width="2403" height="3597" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              Stanisław Lems <em>Solaris</em> från 1961 handlar om mötet med en märklig utomjordisk intelligens.
+            </p>
+            <p>
+              Psykologen Kris Kelvin anländer till forskningsstationen som svävar ovanför planeten Solaris, vars yta är täckt av en gigantisk ocean som uppvisar intelligent beteende. Men inte ens efter årtionden av teoretiserande och experimenterande förstår man någonting om den. Kelvin inser snart att allt inte står rätt till på stationen — forskningsledaren Gibarian har nyss tagit livet av sig, hans två kolleger beter sig högst sagt märkligt, och underliga saker börjar dyka upp.
+            </p>
+            <p>
+              En psykologiskt djup bok om det fruktlösa i att försöka förstå, relatera till, och kommunicera med en intelligens som är radikalt annorlunda vår egen.
+            </p>
+            <p>
+              <a href="/sv/2026/08/solaris/">Fler tankar här</a>
+            </p>
+          </div>
+        </section>
+        <h2 id="8-the-moon-is-a-harsh-mistress">
+          8. The Moon Is a Harsh Mistress
+        </h2>
+        <section class="two-col">
+          <figure class="">
+            <a href="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/the-moon-is-a-harsh-mistress-cover.sv_hu_1ee3c114b3b93e5.avif"><img src="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/the-moon-is-a-harsh-mistress-cover.sv_hu_1ee3c114b3b93e5.avif" width="2233" height="3649" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              Libertariansk sci-fi från 1966 i <em>The Moon Is a Harsh Mistress</em> av amerikanen Robert A. Heinlein.
+            </p>
+            <p>
+              Året är 2075. Människor lever på månen, eller Luna som de kallar den. Efter att det lokala styret slagit ner ovanligt hårt på ett arbetarmöte leder en sak till en annan, och huvudpersonen Mannie finner sig själv planera en revolution, tillsammans med sin gamla lärare Prof, den nya bekantskapen Wyoh, och datorn Mike.
+            </p>
+            <p>
+              Libertariansk sci-fi med stil. Något platta karaktärer, men bättre än jag väntat mig, särskilt språkmässigt. Kommer läsa mer Heinlein.
+            </p>
+            <p>
+              <a href="/2026/09/the-moon-is-a-harsh-mistress/">Fler tankar här (på engelska)</a>
+            </p>
+          </div>
+        </section>
+        <h2 id="9-2001-a-space-odyssey">
+          9. 2001, A Space Odyssey
+        </h2>
+        <section class="two-col">
+          <figure class="">
+            <a href="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/2001-cover.sv_hu_5ab5f18975a8834e.avif"><img src="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/2001-cover.sv_hu_5ab5f18975a8834e.avif" width="2415" height="3621" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              <em>2001: A Space Oyssey</em> av Arthur C. Clarke, boken som ligger till grund för en av 1900-talets mest betydelsefulla filmer.
+            </p>
+            <p>
+              Medan filmen förklarar ytterst lite, förklarar boken allt. Från att den utomjordiska monoliten dyker upp och planterar fröet till det mänskliga medvetandet i den förhistoriska ap-människan Moon-Watchers hjärna. Till att astronauten Dave Bowman på rymdfärjan Discovery flyger igenom stjärnporten och blir “född” på nytt.
+            </p>
+            <p>
+              Jag gillade den. Mest för temat artificiell intelligens, och den oundvikliga oförutsägbarheten i komplexa system, som känns mycket aktuell just nu.
+            </p>
+            <p>
+              <a href="/sv/2026/11/2001-a-space-odyssey/">Fler tankar här</a>
+            </p>
+          </div>
+        </section>
+        <h2 id="10-do-androids-dream-of-electric-sheep">
+          10. Do Androids Dream of Electric Sheep?
+        </h2>
+        <section class="two-col">
+          <figure class="">
+            <a href="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/do-androids-dream-of-electric-sheep-cover.sv_hu_70c3f98459377b8f.avif"><img src="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/do-androids-dream-of-electric-sheep-cover.sv_hu_70c3f98459377b8f.avif" width="2156" height="3851" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              Boken som min favoritfilm <em>Blade Runner</em> är baserad på: Philip K. Dicks <em>Do Androids Dream of Electric Sheep?</em> från 1968.
+            </p>
+            <p>
+              Det framtida jorden har ödelagts av kärnvapenkrig. De flesta människorna har emigrerat till Mars, medan det tunga arbetet har överlåtits till androider, syntetiska människoliknande robotar. Rick Deckard är kvar på jorden. Anställd som prisjägare av polisen San Francisco har han till uppgift att söka upp och “pensionera” androider som rymt.
+            </p>
+            <p>
+              Det här är inte ett storslaget äventyr eller en mästerlig vision av en dystopisk framtid. Det finns inga skurkar och inga hjältar. Bara en vanlig människa som brottas med den yttersta frågan: vad betyder det att vara människa?
+            </p>
+            <p>
+              <a href="/sv/2026/11/do-androids-dream-of-electric-sheep/">Fler tankar här</a>
+            </p>
+          </div>
+        </section>
+        <h2 id="11-the-hitchhikers-guide-to-the-galaxy">
+          11. The Hitchhikers Guide to the Galaxy
+        </h2>
+        <section class="two-col">
+          <figure class="">
+            <a href="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/the-hitchhikers-guide-to-the-galaxy-cover.sv_hu_40fecd81c27fe9f7.avif"><img src="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/the-hitchhikers-guide-to-the-galaxy-cover.sv_hu_40fecd81c27fe9f7.avif" width="3840" height="6136" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              <em>The Hitchhiker’s Guide to the Galaxy</em>, Douglas Adams kultförklarade science-fiction-komedi från 1979.
+            </p>
+            <p>
+              Arthur Dent är en synnerligen icke anmärkningsvärd brittisk man som en morgon vaknar till beskedet att hans hus ska demoleras — idag. Detta visar sig dock bli ett trivialt problem, när Vogon-skeppen dyker upp och meddelar jorden att de ska bygga en expressrymdväg och att jorden därför omedelbart ska utplånas.
+            </p>
+            <p>
+              Sci-fi + humor och ja det funkar.
+            </p>
+          </div>
+        </section>
+        <h2 id="12-neuromancer">
+          12. Neuromancer
+        </h2>
+        <section class="two-col">
+          <figure class="">
+            <a href="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/neuromancer-cover.sv_hu_8c9583cea6fcf6f7.avif"><img src="/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/neuromancer-cover.sv_hu_8c9583cea6fcf6f7.avif" width="2269" height="3661" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              Boken som definierade genren cyberpunk: Williams Gibsons <em>Neuromancer</em> från 1984.
+            </p>
+            <p>
+              Case är en nedgången hacker i brant utförsbacke i Chibas Night City. Han är väl ungefär två dagar från att krossas mot den absoluta botten när han rekryteras av ex-militären Armitage för att hacka en AI, under mystiska omständigheter.
+            </p>
+            <p>
+              Handlingen är lite rörig med det spelar inte så stor roll. Det är stilen och atmosfären som gör den här boken till ett mästerverk — en neonfylld högteknologisk feberdröm; lika skräckinjagande som förförande.
+            </p>
+          </div>
+        </section>
+        <h2 id="det-var-det-hela">
+          Det var det hela
+        </h2>
+        <p>
+          Där var alltså de tolv böckerna, läsvärda allihop.
+        </p>
+        <p>
+          Skulle jag ta ut ett par favoriter så skulle det nog bli <em>1984</em> och <em>Neuromancer</em>. 1984 för att den vågar vara så brutalt mörk; som en känga som stampar dig i ansiktet, för evigt, som Orwell själv uttrycker det. Neuromancer för språket, stilen, atmosfären.
+        </p>
+        <p>
+          Ser nu fram emot nästa tolv, som förhoppningsvis kommer gå lite snabbare än tre år.
+        </p>
+      </article>
+    </main>
+    <footer>
+      Copyright 2025-2026. Licens: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC&nbsp;BY‑NC‑SA&nbsp;4.0</a>. <a href="/index.xml">RSS-flöde</a>.
+    </footer>
+  </body>
+</html>

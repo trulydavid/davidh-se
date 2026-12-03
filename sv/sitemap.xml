@@ -2,6 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://davidh.se/sv/2026/12/den-meningssokande-manniskan/</loc>
+    <lastmod>2026-12-03T00:00:00+01:00</lastmod>
+  </url><url>
     <loc>https://davidh.se/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/</loc>
     <lastmod>2026-11-30T00:00:00+01:00</lastmod>
   </url><url>
@@ -179,10 +182,10 @@
     <loc>https://davidh.se/sv/2026/07/vagmarken/</loc>
     <lastmod>2026-07-14T00:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://davidh.se/sv/2026/07/tankar-om-boo-dot-com-av-gunnar-lindstedt/</loc>
+    <loc>https://davidh.se/sv/2026/07/boo-dot-com-av-gunnar-lindstedt/</loc>
     <lastmod>2026-07-14T00:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://davidh.se/sv/2026/07/tankar-om-vagmarken-av-dag-hammarskjold/</loc>
+    <loc>https://davidh.se/sv/2026/07/vagmarken-av-dag-hammarskjold/</loc>
     <lastmod>2026-07-14T00:00:00+02:00</lastmod>
   </url><url>
     <loc>https://davidh.se/sv/2026/07/1984/</loc>
@@ -243,18 +246,8 @@
                 href="https://davidh.se/sv/2026/06/the-art-and-business-of-online-writing/"
                 />
   </url><url>
-    <loc>https://davidh.se/sv/2026/06/tankar-om-the-art-and-business-of-online-writing-av-nicolas-cole/</loc>
+    <loc>https://davidh.se/sv/2026/06/the-art-and-business-of-online-writing-av-nicolas-cole/</loc>
     <lastmod>2026-06-20T00:00:00+02:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://davidh.se/2026/06/thoughts-on-the-art-and-business-of-online-writing-by-nicolas-cole/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="sv-SE"
-                href="https://davidh.se/sv/2026/06/tankar-om-the-art-and-business-of-online-writing-av-nicolas-cole/"
-                />
   </url><url>
     <loc>https://davidh.se/sv/2026/06/brave-new-world/</loc>
     <lastmod>2026-06-19T00:00:00+02:00</lastmod>

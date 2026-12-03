@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0100</lastBuildDate>
+			<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://davidh.se/sv/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Den meningssökande människan av Peter Gärdenfors</title>
+				<link>https://davidh.se/sv/2026/12/den-meningssokande-manniskan/</link>
+				<pubDate>Thu, 03 Dec 2026 00:00:00 +0100</pubDate>
+				<guid>https://davidh.se/sv/2026/12/den-meningssokande-manniskan/</guid>
+				<description>&lt;p&gt;Varför strävar vi efter att finna mening i allt?&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Tre år och 12 sci-fi-klassiker senare</title>
 				<link>https://davidh.se/sv/2026/11/tre-ar-och-12-sci-fi-klassiker-senare/</link>
@@ -186,7 +193,7 @@
 				<link>https://davidh.se/sv/2026/07/boo-dot-com/</link>
 				<pubDate>Tue, 14 Jul 2026 00:00:00 +0200</pubDate>
 				<guid>https://davidh.se/sv/2026/07/boo-dot-com/</guid>
-				<description>&lt;p&gt;År 1995 noterades Netscape på den amerikanska börsen.&#xA;Det blev startskottet för IT-bubblan, som under de nästkommande fem åren skulle växa till en hysterisk hype innan den kollapsade våren 2000.&lt;/p&gt;&#xA;&lt;p&gt;Om detta handlar Gunnar Lindstedts suveräna &lt;em&gt;boo.com &amp;ndash; och IT-bubblan som sprack&lt;/em&gt;, utgiven 2001.&lt;/p&gt;&#xA;&lt;p&gt;Se &lt;a href=&#34;https://davidh.se/sv/2026/07/tankar-om-boo-dot-com-av-gunnar-lindstedt/&#34;&gt;Tankar om &amp;ldquo;boo.com&amp;rdquo; av Gunnar Lindstedt&lt;/a&gt;.&lt;/p&gt;</description>
+				<description>&lt;p&gt;År 1995 noterades Netscape på den amerikanska börsen.&#xA;Det blev startskottet för IT-bubblan, som under de nästkommande fem åren skulle växa till en hysterisk hype innan den kollapsade våren 2000.&lt;/p&gt;&#xA;&lt;p&gt;Om detta handlar Gunnar Lindstedts suveräna &lt;em&gt;boo.com &amp;ndash; och IT-bubblan som sprack&lt;/em&gt;, utgiven 2001.&lt;/p&gt;&#xA;&lt;p&gt;Se &lt;a href=&#34;../../posts/tankar-om-boo-dot-com-av-gunnar-lindstedt/index.sv.md&#34;&gt;Tankar om &amp;ldquo;boo.com&amp;rdquo; av Gunnar Lindstedt&lt;/a&gt;.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>&#34;Vägmärken&#34; av Dag Hammarskjöld</title>
@@ -196,17 +203,17 @@
 				<description>&lt;p&gt;En bok om Gud, arbetet, och naturen.&lt;/p&gt;&#xA;&lt;p&gt;Se &lt;a href=&#34;../../posts/tankar-om-v%C3%A4gm%C3%A4rken-av-dag-hammarskj%C3%B6ld/index.sv.md&#34;&gt;Tankar om &amp;ldquo;Vägmärken&amp;rdquo; av Dag Hammarskjöld&lt;/a&gt;.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Tankar om &#34;boo.com&#34; av Gunnar Lindstedt</title>
-				<link>https://davidh.se/sv/2026/07/tankar-om-boo-dot-com-av-gunnar-lindstedt/</link>
+				<title>boo.com av Gunnar Lindstedt</title>
+				<link>https://davidh.se/sv/2026/07/boo-dot-com-av-gunnar-lindstedt/</link>
 				<pubDate>Tue, 14 Jul 2026 00:00:00 +0200</pubDate>
-				<guid>https://davidh.se/sv/2026/07/tankar-om-boo-dot-com-av-gunnar-lindstedt/</guid>
+				<guid>https://davidh.se/sv/2026/07/boo-dot-com-av-gunnar-lindstedt/</guid>
 				<description>&lt;p&gt;År 1995 noterades Netscape på den amerikanska börsen.&#xA;Det blev startskottet för IT-bubblan, som under de nästkommande fem åren skulle växa till en hysterisk hype innan den slutligen kollapsade våren 2000.&#xA;Ett av de allra hetaste företagen framåt slutet av bubblan var svenska boo.com, och om just detta handlar Gunnar Lindsteds välskrivna bok &lt;em&gt;boo.com &amp;ndash; och IT-bubblan som sprack&lt;/em&gt;, utgiven 2001.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Tankar om &#34;Vägmärken&#34; av Dag Hammarskjöld</title>
-				<link>https://davidh.se/sv/2026/07/tankar-om-vagmarken-av-dag-hammarskjold/</link>
+				<title>Vägmärken av Dag Hammarskjöld</title>
+				<link>https://davidh.se/sv/2026/07/vagmarken-av-dag-hammarskjold/</link>
 				<pubDate>Tue, 14 Jul 2026 00:00:00 +0200</pubDate>
-				<guid>https://davidh.se/sv/2026/07/tankar-om-vagmarken-av-dag-hammarskjold/</guid>
+				<guid>https://davidh.se/sv/2026/07/vagmarken-av-dag-hammarskjold/</guid>
 				<description>&lt;p&gt;&lt;em&gt;&amp;ldquo;En sorts &amp;lsquo;vitbok&amp;rsquo; rörande mina förhandlingar med mig själv &amp;mdash; och Gud.&amp;quot;&lt;/em&gt;&#xA;Så beskriver Dag Hammarskjöld själv sina &lt;em&gt;Vägmärken&lt;/em&gt; &amp;mdash; den samling anteckningar som han påbörjade 1925 och skrev fram till sin plötsliga död 1961.&lt;/p&gt;</description>
 			</item>
 			<item>
@@ -249,13 +256,13 @@
 				<link>https://davidh.se/sv/2026/06/the-art-and-business-of-online-writing/</link>
 				<pubDate>Sat, 20 Jun 2026 00:00:00 +0200</pubDate>
 				<guid>https://davidh.se/sv/2026/06/the-art-and-business-of-online-writing/</guid>
-				<description>&lt;p&gt;En bok om att skriva online.&lt;/p&gt;&#xA;&lt;p&gt;Intressant innehåll, kass presentation.&lt;/p&gt;&#xA;&lt;p&gt;Se &lt;a href=&#34;https://davidh.se/sv/2026/06/tankar-om-the-art-and-business-of-online-writing-av-nicolas-cole/&#34;&gt;Tankar om &amp;ldquo;The Art and Business of Online Writing&amp;rdquo; av Nicolas Cole&lt;/a&gt;.&lt;/p&gt;</description>
+				<description>&lt;p&gt;En bok om att skriva online.&lt;/p&gt;&#xA;&lt;p&gt;Intressant innehåll, kass presentation.&lt;/p&gt;&#xA;&lt;p&gt;Se &lt;a href=&#34;../../posts/thoughts-on-the-art-and-business-of-online-writing-by-nicolas-cole/index.sv.md&#34;&gt;Tankar om &amp;ldquo;The Art and Business of Online Writing&amp;rdquo; av Nicolas Cole&lt;/a&gt;.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Tankar om  &#34;The Art and Business of Online Writing&#34; av Nicolas Cole</title>
-				<link>https://davidh.se/sv/2026/06/tankar-om-the-art-and-business-of-online-writing-av-nicolas-cole/</link>
+				<title>The Art and Business of Online Writing av Nicolas Cole</title>
+				<link>https://davidh.se/sv/2026/06/the-art-and-business-of-online-writing-av-nicolas-cole/</link>
 				<pubDate>Sat, 20 Jun 2026 00:00:00 +0200</pubDate>
-				<guid>https://davidh.se/sv/2026/06/tankar-om-the-art-and-business-of-online-writing-av-nicolas-cole/</guid>
+				<guid>https://davidh.se/sv/2026/06/the-art-and-business-of-online-writing-av-nicolas-cole/</guid>
 				<description>&lt;p&gt;&lt;em&gt;The Art and Business of Online Writing&lt;/em&gt; är en guide till nätskrivande av Nicolas Cole.&#xA;Innehållet är överlag bra, men språket är repetitivt, och strukturen är riktigt dålig.&lt;/p&gt;</description>
 			</item>
 			<item>

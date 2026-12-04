@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>
+      "Mentala modeller" av Cristofer Andersson | David H
+    </title>
+    <meta name="author" content="David Högberg">
+    <meta name="description" content="Mentala modeller — för investerare som vill slå aktiemarknaden av Cristofer Andersson, Pug förlag, 2023. En samling av tio mentala verktyg och perspektiv som kan hjälpa dig att ta bättre beslut på börsen eller i livet i allmänhet. Cristofer kallas dessa verktyg mentala modeller, en term som jag inte riktigt tycker passar. Men oavsett vad vi väljer att kalla dem är de mycket användbara. Mycket av det här är jag redan bekant med, men särskilt två av Cristofers “modeller” tyckte jag det var bra att bli påmind om: tvärtom-modellen och Feynmanmodellen.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="alternate" type="application/rss+xml" href="https://davidh.se/index.xml" title="David H">
+    <link rel="sitemap" type="application/xml" href="https://davidh.se/sitemap.xml">
+    <style>
+    /* https://www.joshwcomeau.com/css/custom-css-reset/ */
+    *,
+    *::before,
+    *::after {
+    box-sizing: border-box;
+    }
+
+    * {
+    margin: 0;
+    padding: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+    }
+
+    body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    }
+
+    img,
+    picture,
+    video,
+    canvas,
+    svg {
+    display: block;
+    max-width: 100%;
+    }
+
+    input,
+    button,
+    textarea,
+    select {
+    font: inherit;
+    }
+
+    p,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    overflow-wrap: break-word;
+    }
+
+    p {
+    text-wrap: pretty;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    text-wrap: pretty;
+    }
+
+    /*
+    Layout
+    */
+
+    body {
+    font-family: 'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
+    /* font-family: 'Iowan Old Style'; */
+    /* font-family: system-ui, sans-serif; */
+    padding: 0 10px;
+    }
+
+    h2,
+    h3 {
+    /* font-family: Rockwell, 'Rockwell Nova', 'Roboto Slab', 'DejaVu Serif', 'Sitka Small', serif;  */
+    }
+
+    header {
+    max-width: 700px;
+    margin: 40px auto 25px auto;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+
+    .logo {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+        line-height: 1;
+    }
+
+    .main-nav {
+        grid-column: 1 / 3;
+        grid-row: 2 / 2;
+        justify-self: start;
+    }
+
+    .color-and-lang-nav {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+        justify-self: end;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+
+        select {
+            padding: 0 5px;
+        }
+
+        .lang-sel {
+            border-left: 1px solid #ccc;
+            margin-left: 10px;
+            padding-left: 10px;
+            display: flex;
+            gap: 7px;
+        }
+    }
+    }
+
+    @media screen and (width <=500px) {
+    header {
+        margin-top: 15px;
+        grid-template-rows: 1fr 1f 1fr;
+        grid-template-columns: 1fr;
+        gap: 10px;
+
+        .logo {
+            grid-column: 1 / 1;
+            grid-row: 2 / 3;
+        }
+
+        .main-nav {
+            grid-column: 1 / 1;
+            grid-row: 3 / 4;
+        }
+
+        .color-and-lang-nav {
+            grid-column: 1 / 1;
+            grid-row: 1 / 2;
+        }
+    }
+    }
+
+    main {
+    margin: 50px auto 0 auto;
+    max-width: 700px;
+    }
+
+    footer {
+    margin: 75px auto 25px auto;
+    max-width: 700px;
+    }
+
+    /*
+    Colors
+    */
+
+    html {
+    --light: #fefefe;
+    --dark: rgb(28, 27, 34);
+    --less-dark: #333;
+    --less-light: #ccc;
+    --link-light: #8D1C16;
+    --link-dark: #E3564F;
+
+    --text-color: light-dark(var(--dark), var(--light));
+    --muted-text-color: light-dark(var(--less-dark), var(--less-light));
+    --link-color: light-dark(var(--link-light), var(--link-dark));
+    }
+
+    body {
+    background: light-dark(var(--light), var(--dark));
+    color: var(--text-color);
+    }
+
+
+    /*
+    Text
+    */
+
+    h1 {
+    font-size: 2rem;
+    line-height: 1.4;
+    }
+
+    h2 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+    margin: 1.8rem 0 1rem 0;
+
+    &.section {
+        font-weight: normal;
+    }
+    }
+
+    h3 {
+    font-size: 1.1rem;
+    line-height: 1.3;
+    margin: 1.4rem 0 0.6rem 0;
+    }
+
+    h3+p {
+    margin-top: 0.8rem;
+    }
+
+    p {
+    margin: 1rem 0;
+    }
+
+    a {
+    color: var(--link-color);
+
+    &:hover {
+        color: inherit;
+        text-decoration: underline;
+    }
+
+    &[href^='http']:after {
+        content: '↗';
+        margin-left: 5px;
+        color: rgb(from var(--text-color) r g b / 0.5);
+        /* Removes underline (in some browsers?) */
+        display: inline-block;
+    }
+    }
+
+    time {
+    color: var(--muted-text-color);
+    }
+
+    /*
+    Common elements
+    */
+
+    li {
+    margin: 5px 0;
+    }
+
+    .posts {
+    list-style: none;
+
+    li {
+        display: flex;
+        align-items: baseline;
+        gap: 0.5rem;
+    }
+
+    time {
+        font-size: 0.8rem;
+        min-width: 7em;
+        max-width: 7em;
+        text-align: right;
+        margin: 0;
+    }
+    }
+
+    @media screen and (width <=600px) {
+    .posts {
+        li {
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        time {
+            display: block;
+            text-align: left;
+        }
+    }
+    }
+
+    /*
+    Header
+    */
+
+    header {
+    &>a {
+        font-size: 1.2rem;
+        text-decoration: none;
+        color: inherit;
+        font-weight: 500;
+    }
+
+    div {
+        font-size: 0.8rem;
+    }
+
+    label {
+        color: var(--muted-text-color);
+    }
+
+    .lang-sel {
+        list-style: none;
+    }
+    }
+
+    nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    }
+
+    /*
+    Footer
+    */
+
+    footer {
+    font-size: 0.9rem;
+    color: var(--muted-text-color);
+    text-align: center;
+    }
+
+    /*
+    Front page
+    */
+
+    .latest-post {
+    margin: 15px 0;
+
+    time {
+        font-size: 0.9rem;
+    }
+
+    time,
+    p {
+        margin: 5px 0;
+    }
+
+    .summary {
+        font-weight: normal;
+    }
+    }
+
+    /*
+    Article
+    */
+
+    .summary {
+    font-weight: 600;
+    }
+
+    img {
+    height: auto;
+    }
+
+    time {
+    display: block;
+    margin: 1rem 0;
+    color: light-dark(var(--less-dark), var(--less-light));
+    }
+
+    hr {
+    border: 1px solid #999;
+    border-width: 1px 0 0;
+    width: 75%;
+    margin: 35px auto;
+    }
+
+    figure {
+    margin: 1rem 0;
+
+    a {
+        display: block;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+        padding: 10px;
+
+        &:hover {
+            border-color: rgb(from var(--text-color) r g b / 1);
+        }
+    }
+
+    iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        display: block;
+        padding: 10px;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+    }
+
+    figcaption {
+        font-size: 0.9rem;
+        text-align: center;
+        margin: 10px 0 1.5rem;
+    }
+    }
+
+    figure.small {
+    max-width: 400px;
+    margin: 0 auto;
+    }
+
+    blockquote {
+    padding-left: 35px;
+    font-style: italic;
+    font-size: 18px;
+    margin: 25px 0;
+
+    .note {
+        font-size: 14px;
+        font-style: normal;
+    }
+
+    footer {
+        text-align: right;
+        font-style: normal;
+        font-size: 14px;
+        padding-right: 15px;
+        margin-top: -15px;
+    }
+    }
+
+    article {
+
+    ul,
+    ol {
+        margin: 25px 0;
+        padding-left: 35px;
+    }
+    }
+
+    @media screen and (width > 600px) {
+    .two-col {
+        display: flex;
+        gap: 15px;
+        flex-direction: row;
+        align-items: top;
+
+        figure {
+            margin: 0;
+
+            a {
+                padding: 5px;
+            }
+        }
+
+        &>:first-child {
+            max-width: 200px;
+        }
+
+        p:first-child {
+            margin-top: 0;
+        }
+    }
+    }
+    </style>
+    <script>
+    const colorMeta = document.querySelector('meta[name="color-scheme"]');
+    function setColorMode(mode) {
+      colorMeta.setAttribute('content', mode);
+      localStorage.setItem('mode', mode);
+    }
+    addEventListener("DOMContentLoaded", function () {
+      if (mode = localStorage.getItem('mode')) {
+        document.getElementById('color-mode').value = mode
+        setColorMode(mode);
+      }
+    });
+    </script>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="/">David H</a>
+      <nav class="main-nav">
+        <ul>
+          <li>
+            <a href="/">Hem</a>
+          </li>
+          <li>
+            <a href="/arkiv/">Arkiv</a>
+          </li>
+          <li>
+            <a href="/om/">Om</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="color-and-lang-nav">
+        <label for="color-mode">Färgschema</label> <select id="color-mode" onchange="setColorMode(this.value)">
+          <option value="light dark">
+            Auto
+          </option>
+          <option value="light">
+            Ljust
+          </option>
+          <option value="dark">
+            Mörkt
+          </option>
+        </select>
+      </div>
+    </header>
+    <main>
+      <article>
+        <h1>
+          "Mentala modeller" av Cristofer Andersson
+        </h1><time datetime="2026-09-12T00:00:00+02:00">12 september 2026</time>
+        <div class="summary">
+          <p>
+            <em>Mentala modeller — för investerare som vill slå aktiemarknaden</em> av Cristofer Andersson, Pug förlag, 2023.
+          </p>
+          <p>
+            En samling av tio mentala verktyg och perspektiv som kan hjälpa dig att ta bättre beslut på börsen eller i livet i allmänhet.
+          </p>
+          <p>
+            Cristofer kallas dessa verktyg <em>mentala modeller</em>, en term som jag inte riktigt tycker passar. Men oavsett vad vi väljer att kalla dem är de mycket användbara. Mycket av det här är jag redan bekant med, men särskilt två av Cristofers “modeller” tyckte jag det var bra att bli påmind om: <em>tvärtom-modellen</em> och <em>Feynmanmodellen</em>.
+          </p>
+        </div>
+        <h2 id="tvärtom-modellen--hur-kan-jag-ha-fel">
+          Tvärtom-modellen — “hur kan jag ha fel?”
+        </h2>
+        <p>
+          <em>Tvärtom-modellen</em> innebär helt enkelt att du alltid ska komma ihåg att se andra sidan av myntet, att alltid fråga dig själv “hur kan jag ha fel här?”
+        </p>
+        <p>
+          Som investerare innebär det att du vänder på frågan “hur mycket kan jag tjäna här?”, och också frågar dig “hur mycket riskerar jag här?”. Cristofer poängterar mycket riktigt att bara genom att undvika misstag kommer du långt på vägen. Det här är något som jag definitivt behöver jobba på, hopplös optimist som jag är — jag förblindar ofta mig själv genom att bara se potential, utan att väga in risk tillräckligt. Så den här tvärtom-principen kommer jag försöka anamma mer.
+        </p>
+        <p>
+          Notera! Du blir inte en pessimist bara för att du också ser nackdelar och problem. Vad som händer är att du blir en realistisk optimist, vilket är mycket bättre än en naiv optimist.
+        </p>
+        <h2 id="lär-som-feynman">
+          Lär som Feynman
+        </h2>
+        <p>
+          I kapitlet om <em>Feynmanmodellen</em> beskriver Cristofer processen som Richard Feynman använde för att lära sig.
+        </p>
+        <p>
+          Kort sagt innebär den att du lär dig genom att förklara:
+        </p>
+        <ul>
+          <li>Välj något du vill lära dig mer om.
+          </li>
+          <li>Förklara det för en 12-åring.
+          </li>
+          <li>Reflektera, förfina, förenkla.
+          </li>
+          <li>Organisera och granska.
+          </li>
+        </ul>
+        <p>
+          Detta tar naturligtvis tid, men det skapar också en mycket stabil grund för dina beslut.
+        </p>
+        <h2 id="intressant-och-självutlämnande">
+          Intressant och självutlämnande
+        </h2>
+        <p>
+          Jag gillade den här boken.
+        </p>
+        <p>
+          Den blir lite pratig och långrandig ibland men det är okej. För det är intressant, och språket flyter skapligt vilket gör det hela lättläst.
+        </p>
+        <p>
+          Men vad som fick mig att verkligen gilla boken var att Cristofer skriver mycket utlämnande om den ätstörning (eller “hjärnspöke” som han kallar det) som han brottats med under lång tid, och som nästan förtog honom. Han analyserar sin sjukdom med hjälp av de olika modellerna han beskriver, och berättar hur de hjälpte honom att hitta vägen tillbaka.
+        </p>
+        <p>
+          Det var nog inte lätt att lämna ut sig så, men det gjorde boken bättre, och jag uppskattade det som läsare. Man kanske tänker att sånt inte passar i en bok om börshandel och investering.
+        </p>
+        <p>
+          Men det gör det.
+        </p>
+      </article>
+    </main>
+    <footer>
+      Copyright 2025-2026. Licens: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC&nbsp;BY‑NC‑SA&nbsp;4.0</a>. <a href="/index.xml">RSS-flöde</a>.
+    </footer>
+  </body>
+</html>

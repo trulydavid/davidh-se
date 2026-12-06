@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0100</lastBuildDate>
+			<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://davidh.se/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Kungsgatan av Ivar Lo-Johansson</title>
+				<link>https://davidh.se/2026/12/kungsgatan/</link>
+				<pubDate>Sun, 06 Dec 2026 00:00:00 +0100</pubDate>
+				<guid>https://davidh.se/2026/12/kungsgatan/</guid>
+				<description>&lt;p&gt;I mitten av 1920-talet växer Stockholm så att det knakar.&#xA;Människor flyttar in till staden i hopp om ett bättre liv.&#xA;Ivar Lo-Johanssons &lt;em&gt;Kungsgatan&lt;/em&gt; från 1935 handlar om två av dessa människor, bondsonen Adrian och statardottern Marta.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Cashvertising av Drew Eric Whitman</title>
 				<link>https://davidh.se/2026/12/cashvertising/</link>
@@ -35,11 +42,11 @@
 				<description>&lt;p&gt;Julen 2023 knåpade bror min och jag ihop en lista på tolv klassiska science-fiction-böcker som vi ville läsa.&#xA;Tre år senare är jag äntligen klar.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>&#34;Do Androids Dream of Electric Sheep?&#34; av Philip K. Dick</title>
-				<link>https://davidh.se/readings-to-convert/2026/do-androids-dream-of-electric-sheep/</link>
+				<title>Do Androids Dream of Electric Sheep? av Philip K. Dick</title>
+				<link>https://davidh.se/2026/11/do-androids-dream-of-electric-sheep/</link>
 				<pubDate>Sat, 28 Nov 2026 00:00:00 +0100</pubDate>
-				<guid>https://davidh.se/readings-to-convert/2026/do-androids-dream-of-electric-sheep/</guid>
-				<description>&lt;p&gt;Det framtida jorden har ödelagts av kärnvapenkrig; radioaktivt damm är överallt.&#xA;De flesta människorna har emigrerat till Mars, medan det tunga arbetet har överlåtits till androider &amp;mdash; syntetiska människoliknande robotar.&lt;/p&gt;&#xA;&lt;p&gt;Kvar på jorden finns de som inte får lämna den &amp;mdash; de &amp;ldquo;speciella&amp;rdquo;, mentalt skadade av strålningen &amp;mdash; och de vars yrken kräver att de stannar kvar.&lt;/p&gt;&#xA;&lt;p&gt;Rick Deckard tillhör den senare kategorin; bunden till jorden av sitt jobb.&#xA;Anställd som prisjägare av polisen San Francisco har han till uppgift att söka upp och &amp;ldquo;pensionera&amp;rdquo; (d.v.s. döda) androider som rymt.&lt;/p&gt;</description>
+				<guid>https://davidh.se/2026/11/do-androids-dream-of-electric-sheep/</guid>
+				<description>&lt;p&gt;Det framtida jorden har ödelagts av kärnvapenkrig; radioaktivt damm är överallt.&#xA;De flesta människorna har emigrerat till Mars, medan det tunga arbetet har överlåtits till androider &amp;mdash; syntetiska människoliknande robotar.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>&#34;Torka aldrig tårar utan handskar&#34; av Jonas Gardell</title>
@@ -49,11 +56,11 @@
 				<description>&lt;p&gt;En trilogi:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Kärleken&lt;/li&gt;&#xA;&lt;li&gt;Sjukdomen&lt;/li&gt;&#xA;&lt;li&gt;Döden&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Allvarligt rörande med humor och kärlek om en mörk tid.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>&#34;Neuromancer&#34; av William Gibson</title>
-				<link>https://davidh.se/readings-to-convert/2026/neuromancer/</link>
+				<title>Neuromancer av William Gibson</title>
+				<link>https://davidh.se/2026/11/neuromancer/</link>
 				<pubDate>Tue, 24 Nov 2026 00:00:00 +0100</pubDate>
-				<guid>https://davidh.se/readings-to-convert/2026/neuromancer/</guid>
-				<description>&lt;p&gt;Det här var den tredje eller fjärde gången jag läste William Gibsons &lt;em&gt;Neuromancer&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Jag minns att den gjorde ett starkt intryck på mig första gången jag läste den, de måste varit nån gång i tonåren. Jag tror inte att jag förstod speciellt mycket av handlingen då. Men det spelade som ingen roll, det var stilen, atmosfären som var det viktiga.&lt;/p&gt;&#xA;&lt;p&gt;Den här gången förstod jag handlingen också, och den är okej. Men det är fortfarande atmosfären och stilen som gör den här boken till ett mästerverk.&lt;/p&gt;</description>
+				<guid>https://davidh.se/2026/11/neuromancer/</guid>
+				<description>&lt;p&gt;Case är en nedgången hacker i brant utförsbacke i Chibas Night City. Han är väl ungefär två dagar från att krossas mot den absoluta botten när han rekryteras av ex-militären Armitage för att hacka en AI, under mystiska omständigheter.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>&#34;Thinking, Fast and Slow&#34; av Daniel Kahneman</title>
@@ -266,11 +273,11 @@
 				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;En ren rutinstart utan äventyr,&lt;br&gt;&#xA;en vanlig gyromatisk fältavlösning.&lt;br&gt;&#xA;Vem kunde ana att just denna färd&lt;br&gt;&#xA;var dömd att bli en rymdfärd helt för sig&lt;br&gt;&#xA;som skulle skilja oss från sol och jord,&lt;br&gt;&#xA;från Mars och Venus och från Doris dal.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
 			</item>
 			<item>
-				<title>&#34;I, Robot&#34; av Isaac Asimov</title>
-				<link>https://davidh.se/readings-to-convert/2026/i-robot/</link>
+				<title>I, Robot av Isaac Asimov</title>
+				<link>https://davidh.se/2026/07/i-robot/</link>
 				<pubDate>Thu, 02 Jul 2026 00:00:00 +0200</pubDate>
-				<guid>https://davidh.se/readings-to-convert/2026/i-robot/</guid>
-				<description>&lt;p&gt;&lt;em&gt;I, Robot&lt;/em&gt; är en samling av nio science-fiction-noveller, skrivna av Isaac Asimov mellan 1940 och 1950.&lt;/p&gt;&#xA;&lt;p&gt;Det genomgående temat är robotar och de tre lagar som de alla programmeras med:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;En robot får inte skada människor, eller låta människor komma till skada genom att ej handla.&lt;/li&gt;&#xA;&lt;li&gt;En robot måste lyda människor, så länge detta inte strider mot lag 1.&lt;/li&gt;&#xA;&lt;li&gt;En robot måste bevara sig själv, så länge detta inte strider mot lag 1 och 2.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;De olika historierna handlar antingen om robotars relation till människor och mänskligheten, eller om olika situationer där de tre lagarna leder till oväntade problem.&lt;/p&gt;</description>
+				<guid>https://davidh.se/2026/07/i-robot/</guid>
+				<description>&lt;p&gt;&lt;em&gt;I, Robot&lt;/em&gt; är en samling av nio science-fiction-noveller, skrivna av Isaac Asimov mellan 1940 och 1950.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>&#34;Writing That Works&#34; av Kenneth Roman och Joel Raphaelson</title>
@@ -287,11 +294,11 @@
 				<description>&lt;p&gt;&lt;em&gt;The Art and Business of Online Writing&lt;/em&gt; är en guide till nätskrivande av Nicolas Cole.&#xA;Innehållet är överlag bra, men språket är repetitivt, och strukturen är riktigt dålig.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>&#34;Brave New World&#34; av Aldous Huxley</title>
-				<link>https://davidh.se/readings-to-convert/2026/brave-new-world/</link>
+				<title>Brave New World av Aldous Huxley</title>
+				<link>https://davidh.se/2026/06/brave-new-world/</link>
 				<pubDate>Fri, 19 Jun 2026 00:00:00 +0200</pubDate>
-				<guid>https://davidh.se/readings-to-convert/2026/brave-new-world/</guid>
-				<description>&lt;p&gt;Kommer inte ihåg så mycket ärligt talat, eftersom jag läste boken för nästan två år sedan.&lt;/p&gt;&#xA;&lt;p&gt;Men då för två år sen kom jag mig aldrig för att skriva en kommentar, så det får bli nu istället.&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Brave New World&lt;/em&gt;, utgiven 1932, utspelar sig i ett &amp;ldquo;utopiskt&amp;rdquo; samhälle, kring år 2500 e.kr.&#xA;Eller år 632 AF (= After Ford), som tideräkningen ändrats till.&lt;/p&gt;&#xA;&lt;p&gt;Det hela är en dystopisk skildring av en &amp;ldquo;utopisk&amp;rdquo; social ordning som maximerar social stabilitet och en slags naiv lycka, på bekostnad av både teknologisk, kulturell, och personlig utveckling.&lt;/p&gt;</description>
+				<guid>https://davidh.se/2026/06/brave-new-world/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Brave New World&lt;/em&gt;, utgiven 1932, utspelar sig i ett &amp;ldquo;utopiskt&amp;rdquo; samhälle, kring år 2500 e.kr.&#xA;Eller år 632 AF (= After Ford), som tideräkningen ändrats till.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>&#34;Technical Analysis and Stock Market Profits&#34; av Richard W. Schabacker</title>

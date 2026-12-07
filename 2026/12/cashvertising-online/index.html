@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>
+      Cashvertising Online av Drew Eric Whitman | David H
+    </title>
+    <meta name="author" content="David Högberg">
+    <meta name="description" content="Förra veckan började jag glänta på dörren till den fascinerande världen av reklampsykologi med Drew Eric Whitmans Cashvertising från 2009. Den här veckan fortsatte jag med uppföljaren Cashvertising Online från 2023.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="alternate" type="application/rss+xml" href="https://davidh.se/index.xml" title="David H">
+    <link rel="sitemap" type="application/xml" href="https://davidh.se/sitemap.xml">
+    <style>
+    /* https://www.joshwcomeau.com/css/custom-css-reset/ */
+    *,
+    *::before,
+    *::after {
+    box-sizing: border-box;
+    }
+
+    * {
+    margin: 0;
+    padding: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+    }
+
+    body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    }
+
+    img,
+    picture,
+    video,
+    canvas,
+    svg {
+    display: block;
+    max-width: 100%;
+    }
+
+    input,
+    button,
+    textarea,
+    select {
+    font: inherit;
+    }
+
+    p,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    overflow-wrap: break-word;
+    }
+
+    p {
+    text-wrap: pretty;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    text-wrap: pretty;
+    }
+
+    /*
+    Layout
+    */
+
+    body {
+    font-family: 'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
+    /* font-family: 'Iowan Old Style'; */
+    /* font-family: system-ui, sans-serif; */
+    padding: 0 10px;
+    }
+
+    h2,
+    h3 {
+    /* font-family: Rockwell, 'Rockwell Nova', 'Roboto Slab', 'DejaVu Serif', 'Sitka Small', serif;  */
+    }
+
+    header {
+    max-width: 700px;
+    margin: 40px auto 25px auto;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+
+    .logo {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+        line-height: 1;
+    }
+
+    .main-nav {
+        grid-column: 1 / 3;
+        grid-row: 2 / 2;
+        justify-self: start;
+    }
+
+    .color-and-lang-nav {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+        justify-self: end;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+
+        select {
+            padding: 0 5px;
+        }
+
+        .lang-sel {
+            border-left: 1px solid #ccc;
+            margin-left: 10px;
+            padding-left: 10px;
+            display: flex;
+            gap: 7px;
+        }
+    }
+    }
+
+    @media screen and (width <=500px) {
+    header {
+        margin-top: 15px;
+        grid-template-rows: 1fr 1f 1fr;
+        grid-template-columns: 1fr;
+        gap: 10px;
+
+        .logo {
+            grid-column: 1 / 1;
+            grid-row: 2 / 3;
+        }
+
+        .main-nav {
+            grid-column: 1 / 1;
+            grid-row: 3 / 4;
+        }
+
+        .color-and-lang-nav {
+            grid-column: 1 / 1;
+            grid-row: 1 / 2;
+        }
+    }
+    }
+
+    main {
+    margin: 50px auto 0 auto;
+    max-width: 700px;
+    }
+
+    footer {
+    margin: 75px auto 25px auto;
+    max-width: 700px;
+    }
+
+    /*
+    Colors
+    */
+
+    html {
+    --light: #fefefe;
+    --dark: rgb(28, 27, 34);
+    --less-dark: #333;
+    --less-light: #ccc;
+    --link-light: #8D1C16;
+    --link-dark: #E3564F;
+
+    --text-color: light-dark(var(--dark), var(--light));
+    --muted-text-color: light-dark(var(--less-dark), var(--less-light));
+    --link-color: light-dark(var(--link-light), var(--link-dark));
+    }
+
+    body {
+    background: light-dark(var(--light), var(--dark));
+    color: var(--text-color);
+    }
+
+
+    /*
+    Text
+    */
+
+    h1 {
+    font-size: 2rem;
+    line-height: 1.4;
+    }
+
+    h2 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+    margin: 1.8rem 0 1rem 0;
+
+    &.section {
+        font-weight: normal;
+    }
+    }
+
+    h3 {
+    font-size: 1.1rem;
+    line-height: 1.3;
+    margin: 1.4rem 0 0.6rem 0;
+    }
+
+    h3+p {
+    margin-top: 0.8rem;
+    }
+
+    p {
+    margin: 1rem 0;
+    }
+
+    a {
+    color: var(--link-color);
+
+    &:hover {
+        color: inherit;
+        text-decoration: underline;
+    }
+
+    &[href^='http']:after {
+        content: '↗';
+        margin-left: 5px;
+        color: rgb(from var(--text-color) r g b / 0.5);
+        /* Removes underline (in some browsers?) */
+        display: inline-block;
+    }
+    }
+
+    time {
+    color: var(--muted-text-color);
+    }
+
+    /*
+    Common elements
+    */
+
+    li {
+    margin: 5px 0;
+    }
+
+    .posts {
+    list-style: none;
+
+    li {
+        display: flex;
+        align-items: baseline;
+        gap: 0.5rem;
+    }
+
+    time {
+        font-size: 0.8rem;
+        min-width: 7em;
+        max-width: 7em;
+        text-align: right;
+        margin: 0;
+    }
+    }
+
+    @media screen and (width <=600px) {
+    .posts {
+        li {
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        time {
+            display: block;
+            text-align: left;
+        }
+    }
+    }
+
+    /*
+    Header
+    */
+
+    header {
+    &>a {
+        font-size: 1.2rem;
+        text-decoration: none;
+        color: inherit;
+        font-weight: 500;
+    }
+
+    div {
+        font-size: 0.8rem;
+    }
+
+    label {
+        color: var(--muted-text-color);
+    }
+
+    .lang-sel {
+        list-style: none;
+    }
+    }
+
+    nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    }
+
+    /*
+    Footer
+    */
+
+    footer {
+    font-size: 0.9rem;
+    color: var(--muted-text-color);
+    text-align: center;
+    }
+
+    /*
+    Front page
+    */
+
+    .latest-post {
+    margin: 15px 0;
+
+    time {
+        font-size: 0.9rem;
+    }
+
+    time,
+    p {
+        margin: 5px 0;
+    }
+
+    .summary {
+        font-weight: normal;
+    }
+    }
+
+    /*
+    Article
+    */
+
+    .summary {
+    font-weight: 600;
+    }
+
+    img {
+    height: auto;
+    }
+
+    time {
+    display: block;
+    margin: 1rem 0;
+    color: light-dark(var(--less-dark), var(--less-light));
+    }
+
+    hr {
+    border: 1px solid #999;
+    border-width: 1px 0 0;
+    width: 75%;
+    margin: 35px auto;
+    }
+
+    figure {
+    margin: 1rem 0;
+
+    a {
+        display: block;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+        padding: 10px;
+
+        &:hover {
+            border-color: rgb(from var(--text-color) r g b / 1);
+        }
+    }
+
+    iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        display: block;
+        padding: 10px;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+    }
+
+    figcaption {
+        font-size: 0.9rem;
+        text-align: center;
+        margin: 10px 0 1.5rem;
+    }
+    }
+
+    figure.small {
+    max-width: 400px;
+    margin: 0 auto;
+    }
+
+    blockquote {
+    padding-left: 35px;
+    font-style: italic;
+    font-size: 18px;
+    margin: 25px 0;
+
+    .note {
+        font-size: 14px;
+        font-style: normal;
+    }
+
+    footer {
+        text-align: right;
+        font-style: normal;
+        font-size: 14px;
+        padding-right: 15px;
+        margin-top: -15px;
+    }
+    }
+
+    article {
+
+    ul,
+    ol {
+        margin: 25px 0;
+        padding-left: 35px;
+    }
+    }
+
+    @media screen and (width > 600px) {
+    .two-col {
+        display: flex;
+        gap: 15px;
+        flex-direction: row;
+        align-items: top;
+
+        figure {
+            margin: 0;
+
+            a {
+                padding: 5px;
+            }
+        }
+
+        &>:first-child {
+            max-width: 200px;
+        }
+
+        p:first-child {
+            margin-top: 0;
+        }
+    }
+    }
+    </style>
+    <script>
+    const colorMeta = document.querySelector('meta[name="color-scheme"]');
+    function setColorMode(mode) {
+      colorMeta.setAttribute('content', mode);
+      localStorage.setItem('mode', mode);
+    }
+    addEventListener("DOMContentLoaded", function () {
+      if (mode = localStorage.getItem('mode')) {
+        document.getElementById('color-mode').value = mode
+        setColorMode(mode);
+      }
+    });
+    </script>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="/">David H</a>
+      <nav class="main-nav">
+        <ul>
+          <li>
+            <a href="/">Hem</a>
+          </li>
+          <li>
+            <a href="/arkiv/">Arkiv</a>
+          </li>
+          <li>
+            <a href="/om/">Om</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="color-and-lang-nav">
+        <label for="color-mode">Färgschema</label> <select id="color-mode" onchange="setColorMode(this.value)">
+          <option value="light dark">
+            Auto
+          </option>
+          <option value="light">
+            Ljust
+          </option>
+          <option value="dark">
+            Mörkt
+          </option>
+        </select>
+      </div>
+    </header>
+    <main>
+      <article>
+        <h1>
+          Cashvertising Online av Drew Eric Whitman
+        </h1><time datetime="2026-12-07T00:00:00+01:00">7 december 2026</time>
+        <div class="summary">
+          <p>
+            Förra veckan började jag glänta på dörren till den fascinerande världen av reklampsykologi med Drew Eric Whitmans <em>Cashvertising</em> från 2009. Den här veckan fortsatte jag med uppföljaren <em>Cashvertising Online</em> från 2023.
+          </p>
+        </div>
+        <p>
+          Medan <a href="/2026/12/cashvertising/"><em>Cashvertising</em></a> handlar mer om tryckt reklam, handlar <em>Cashvertising Online</em> till 100% om hur man säljer online, framför allt på sociala medier.
+        </p>
+        <p>
+          Ett kapitel som jag tyckte var särskilt intressant handlade om hur du kan sälja mot dina konkurrenter genom att i dina egna annonser så att säga “installera” kriterier i huvudet på mottagaren. Vilket kanske låter lite abstrakt, så jag ska förklara problemet och sen ge ett exempel på hur du kan använda den här metoden för att få kunder att välja dig.
+        </p>
+        <p>
+          De flesta som handlar online jämför ju många olika produkter eller tjänster innan de bestämmer sig. Så efter att din potentiella kund har läst din säljande text så går hen vidare och läser om dina konkurrenters produkter och erbjudanden. Frågan är då, hur kan du få den potentiella kunden att hålla kvar just din produkt i minnet, på ett sätt som gör att ditt erbjudande verkar överlägset dina konkurrenters, så att personen kommer tillbaka och köper av dig?
+        </p>
+        <p>
+          Svaret är att du undervisar kunden i vad hen ska titta efter. Du förklarar varför din produkt är utformad på ett visst sätt och varför det gör dig mycket bättre än dina konkurrenter.
+        </p>
+        <p>
+          Så säg till exempel att du har en pizzeria. Då kan du berätta hur de flesta pizzerior köper in fryst deg och tomatsås på burk, men du bakar din deg från scratch varje morgon på färskt vetemjöl och använder solmogna ekologiska körsbärs tomater. Och du använder inte billig färdigstrimlad mozarella utan äkta färsk italiensk buffelmozarella, som du dessutom inte river utan lägger i bitar, annars blir pizzan torr och seg. Du bryr dig om kvalitét och en genuin smakupplevelse, medan de flesta andra bara bryr sig om att producera så billiga pizzor som möjligt.
+        </p>
+        <p>
+          Du har nu förklarat vad som gör dina pizzor så bra, och när kunden sen går vidare till att undersöka nästa pizzeria så kommer hen att döma deras erbjudande efter de kriterier som du precis lärt henne. “Bakar den här pizzerian också från scratch på färskt vetemjöl och ekologiska solmogna körsbärstomater? Jaså inte, nej det var ju inte bra. Vad använder de för ost egentligen? Jaså, färdigriven.” Och så vidare.
+        </p>
+        <p>
+          Genialt.
+        </p>
+        <p>
+          Vad tyckte jag om resten av boken då? Bra. Den är fullproppad av intressant information och tips. Fast i slutändan måste en praktisk bok ju ändå värderas efter dess nytta. Alltså: om du följer tipsen i den här boken, kommer dina annonser att sälja bättre? Och det är en fråga som jag tyvärr inte kan svara på. Jag inte har testat några av teknikerna än, och dessutom vet jag nästan ingenting om reklam och marknadsföring. Vad jag kan säga är att allt verkar vettigt, och att boken har en lång lista referenser som stöd.
+        </p>
+        <p>
+          Mitt egentliga intresse just nu är ju inte att sälja produkter, utan att lära mig skriva bättre på sociala medier. Så jag är inte helt säker på vad jag fick ut av den här boken.
+        </p>
+        <p>
+          Kärnpunkten för mig kanske är att på sociala medier så gäller det att vara personlig. Att kalla läsaren för “du” och tänka sig att man bara pratar med en person i taget. Se det mer som ett samtal alltså, inte som att man ger en presentation. Social media är väldigt intimt på det sättet.
+        </p>
+        <p>
+          Kanske också insikten att det som säljer ofta inte är det som jag tycker är smakfullt.
+        </p>
+        <hr>
+        <section class="two-col">
+          <figure class="">
+            <a href="/2026/12/cashvertising-online/cover_hu_7d09cd0b4ae53f87.avif"><img src="/2026/12/cashvertising-online/cover_hu_7d09cd0b4ae53f87.avif" width="2499" height="3756" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              <a href="https://redwheelweiser.com/book/cashvertising-online-9781632652058/"><strong>Cashvertising Online</strong></a>
+            </p>
+            <p>
+              Drew Eric Whitman, 2023.
+            </p>
+            <p>
+              Career Press, 2023, 227 sidor.
+            </p>
+            <p>
+              ISBN 978-1-63265-205-8
+            </p>
+          </div>
+        </section>
+        <hr>
+      </article>
+    </main>
+    <footer>
+      Copyright 2025-2026. Licens: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC&nbsp;BY‑NC‑SA&nbsp;4.0</a>. <a href="/index.xml">RSS-flöde</a>.
+    </footer>
+  </body>
+</html>

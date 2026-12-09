@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>
+      Vävarnas barn av Per Anders Fogelström | David H
+    </title>
+    <meta name="author" content="David Högberg">
+    <meta name="description" content="På Barnängens klädesfabrik på Södermalm jobbar Johannes, Maja och deras två barn. Det är i 1700-talets mitt, och tillsammans med tusentals andra arbetare sliter de hårt för mycket liten lön. Det är smutsigt, kallt och trångt och fabriksarbetarna behandlas mer som djur än som människor.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="alternate" type="application/rss+xml" href="https://davidh.se/index.xml" title="David H">
+    <link rel="sitemap" type="application/xml" href="https://davidh.se/sitemap.xml">
+    <style>
+    /* https://www.joshwcomeau.com/css/custom-css-reset/ */
+    *,
+    *::before,
+    *::after {
+    box-sizing: border-box;
+    }
+
+    * {
+    margin: 0;
+    padding: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+    }
+
+    body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    }
+
+    img,
+    picture,
+    video,
+    canvas,
+    svg {
+    display: block;
+    max-width: 100%;
+    }
+
+    input,
+    button,
+    textarea,
+    select {
+    font: inherit;
+    }
+
+    p,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    overflow-wrap: break-word;
+    }
+
+    p {
+    text-wrap: pretty;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    text-wrap: pretty;
+    }
+
+    /*
+    Layout
+    */
+
+    body {
+    font-family: 'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
+    /* font-family: 'Iowan Old Style'; */
+    /* font-family: system-ui, sans-serif; */
+    padding: 0 10px;
+    }
+
+    h2,
+    h3 {
+    /* font-family: Rockwell, 'Rockwell Nova', 'Roboto Slab', 'DejaVu Serif', 'Sitka Small', serif;  */
+    }
+
+    header {
+    max-width: 700px;
+    margin: 40px auto 25px auto;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+
+    .logo {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+        line-height: 1;
+    }
+
+    .main-nav {
+        grid-column: 1 / 3;
+        grid-row: 2 / 2;
+        justify-self: start;
+    }
+
+    .color-and-lang-nav {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+        justify-self: end;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+
+        select {
+            padding: 0 5px;
+        }
+
+        .lang-sel {
+            border-left: 1px solid #ccc;
+            margin-left: 10px;
+            padding-left: 10px;
+            display: flex;
+            gap: 7px;
+        }
+    }
+    }
+
+    @media screen and (width <=500px) {
+    header {
+        margin-top: 15px;
+        grid-template-rows: 1fr 1f 1fr;
+        grid-template-columns: 1fr;
+        gap: 10px;
+
+        .logo {
+            grid-column: 1 / 1;
+            grid-row: 2 / 3;
+        }
+
+        .main-nav {
+            grid-column: 1 / 1;
+            grid-row: 3 / 4;
+        }
+
+        .color-and-lang-nav {
+            grid-column: 1 / 1;
+            grid-row: 1 / 2;
+        }
+    }
+    }
+
+    main {
+    margin: 50px auto 0 auto;
+    max-width: 700px;
+    }
+
+    footer {
+    margin: 75px auto 25px auto;
+    max-width: 700px;
+    }
+
+    /*
+    Colors
+    */
+
+    html {
+    --light: #fefefe;
+    --dark: rgb(28, 27, 34);
+    --less-dark: #333;
+    --less-light: #ccc;
+    --link-light: #8D1C16;
+    --link-dark: #E3564F;
+
+    --text-color: light-dark(var(--dark), var(--light));
+    --muted-text-color: light-dark(var(--less-dark), var(--less-light));
+    --link-color: light-dark(var(--link-light), var(--link-dark));
+    }
+
+    body {
+    background: light-dark(var(--light), var(--dark));
+    color: var(--text-color);
+    }
+
+
+    /*
+    Text
+    */
+
+    h1 {
+    font-size: 2rem;
+    line-height: 1.4;
+    }
+
+    h2 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+    margin: 1.8rem 0 1rem 0;
+
+    &.section {
+        font-weight: normal;
+    }
+    }
+
+    h3 {
+    font-size: 1.1rem;
+    line-height: 1.3;
+    margin: 1.4rem 0 0.6rem 0;
+    }
+
+    h3+p {
+    margin-top: 0.8rem;
+    }
+
+    p {
+    margin: 1rem 0;
+    }
+
+    a {
+    color: var(--link-color);
+
+    &:hover {
+        color: inherit;
+        text-decoration: underline;
+    }
+
+    &[href^='http']:after {
+        content: '↗';
+        margin-left: 5px;
+        color: rgb(from var(--text-color) r g b / 0.5);
+        /* Removes underline (in some browsers?) */
+        display: inline-block;
+    }
+    }
+
+    time {
+    color: var(--muted-text-color);
+    }
+
+    /*
+    Common elements
+    */
+
+    li {
+    margin: 5px 0;
+    }
+
+    .posts {
+    list-style: none;
+
+    li {
+        display: flex;
+        align-items: baseline;
+        gap: 0.5rem;
+    }
+
+    time {
+        font-size: 0.8rem;
+        min-width: 7em;
+        max-width: 7em;
+        text-align: right;
+        margin: 0;
+    }
+    }
+
+    @media screen and (width <=600px) {
+    .posts {
+        li {
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        time {
+            display: block;
+            text-align: left;
+        }
+    }
+    }
+
+    /*
+    Header
+    */
+
+    header {
+    &>a {
+        font-size: 1.2rem;
+        text-decoration: none;
+        color: inherit;
+        font-weight: 500;
+    }
+
+    div {
+        font-size: 0.8rem;
+    }
+
+    label {
+        color: var(--muted-text-color);
+    }
+
+    .lang-sel {
+        list-style: none;
+    }
+    }
+
+    nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    }
+
+    /*
+    Footer
+    */
+
+    footer {
+    font-size: 0.9rem;
+    color: var(--muted-text-color);
+    text-align: center;
+    }
+
+    /*
+    Front page
+    */
+
+    .latest-post {
+    margin: 15px 0;
+
+    time {
+        font-size: 0.9rem;
+    }
+
+    time,
+    p {
+        margin: 5px 0;
+    }
+
+    .summary {
+        font-weight: normal;
+    }
+    }
+
+    /*
+    Article
+    */
+
+    .summary {
+    font-weight: 600;
+    }
+
+    img {
+    height: auto;
+    }
+
+    time {
+    display: block;
+    margin: 1rem 0;
+    color: light-dark(var(--less-dark), var(--less-light));
+    }
+
+    hr {
+    border: 1px solid #999;
+    border-width: 1px 0 0;
+    width: 75%;
+    margin: 35px auto;
+    }
+
+    figure {
+    margin: 1rem 0;
+
+    a {
+        display: block;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+        padding: 10px;
+
+        &:hover {
+            border-color: rgb(from var(--text-color) r g b / 1);
+        }
+    }
+
+    iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        display: block;
+        padding: 10px;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+    }
+
+    figcaption {
+        font-size: 0.9rem;
+        text-align: center;
+        margin: 10px 0 1.5rem;
+    }
+    }
+
+    figure.small {
+    max-width: 400px;
+    margin: 0 auto;
+    }
+
+    blockquote {
+    padding-left: 35px;
+    font-style: italic;
+    font-size: 18px;
+    margin: 25px 0;
+
+    .note {
+        font-size: 14px;
+        font-style: normal;
+    }
+
+    footer {
+        text-align: right;
+        font-style: normal;
+        font-size: 14px;
+        padding-right: 15px;
+        margin-top: -15px;
+    }
+    }
+
+    article {
+
+    ul,
+    ol {
+        margin: 25px 0;
+        padding-left: 35px;
+    }
+    }
+
+    @media screen and (width > 600px) {
+    .two-col {
+        display: flex;
+        gap: 15px;
+        flex-direction: row;
+        align-items: top;
+
+        figure {
+            margin: 0;
+
+            a {
+                padding: 5px;
+            }
+        }
+
+        &>:first-child {
+            max-width: 200px;
+        }
+
+        p:first-child {
+            margin-top: 0;
+        }
+    }
+    }
+    </style>
+    <script>
+    const colorMeta = document.querySelector('meta[name="color-scheme"]');
+    function setColorMode(mode) {
+      colorMeta.setAttribute('content', mode);
+      localStorage.setItem('mode', mode);
+    }
+    addEventListener("DOMContentLoaded", function () {
+      if (mode = localStorage.getItem('mode')) {
+        document.getElementById('color-mode').value = mode
+        setColorMode(mode);
+      }
+    });
+    </script>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="/">David H</a>
+      <nav class="main-nav">
+        <ul>
+          <li>
+            <a href="/">Hem</a>
+          </li>
+          <li>
+            <a href="/arkiv/">Arkiv</a>
+          </li>
+          <li>
+            <a href="/om/">Om</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="color-and-lang-nav">
+        <label for="color-mode">Färgschema</label> <select id="color-mode" onchange="setColorMode(this.value)">
+          <option value="light dark">
+            Auto
+          </option>
+          <option value="light">
+            Ljust
+          </option>
+          <option value="dark">
+            Mörkt
+          </option>
+        </select>
+      </div>
+    </header>
+    <main>
+      <article>
+        <h1>
+          Vävarnas barn av Per Anders Fogelström
+        </h1><time datetime="2026-12-09T00:00:00+01:00">9 december 2026</time>
+        <div class="summary">
+          <p>
+            På Barnängens klädesfabrik på Södermalm jobbar Johannes, Maja och deras två barn. Det är i 1700-talets mitt, och tillsammans med tusentals andra arbetare sliter de hårt för mycket liten lön. Det är smutsigt, kallt och trångt och fabriksarbetarna behandlas mer som djur än som människor.
+          </p>
+        </div>
+        <p>
+          Vid den här tiden hade Stockolm omkring sjuttio tusen invånare. Av dessa arbetade ungefär tio tusen vid de så kallade <em>manufakturerna</em> i den begynnande industrin. Den största manufakturen var Barnängens fabrik på östra Södermalm, och det är kring den Per Anders Fogelströms <em>Vävarnas barn</em> från 1981 kretsar.
+        </p>
+        <p>
+          Johannes Krohn jobbade tidigare som vävare, men efter ett benbrott som inte behandlades ordentligt kan han inte längre hantera vävstolens pedaler. Han får nu istället arbeta med att tvätta ullen som senare i processen ska plysas, kardas, spinnas och till slut vävas till tyg. Det är slitsamt, men i all misär lyckas Johannes ändå hålla humöret uppe och hitta små lyckliga stunder då och då.
+        </p>
+        <p>
+          Hans hustru, Maja, arbetar som plyserska tillsammans med en grupp andra kvinnor. Efter att ullen tvättats måste den luckras upp innan den ska kardas, och det är alltså det som sker vid den så kallade <em>plysningen</em>. Som det flesta arbetsuppgifterna vid fabriken är det enformigt arbete, dag ut och dag in.
+        </p>
+        <p>
+          Johannes och Maja har två barn. Sonen Per som är tio år gammal, och dottern Sofia som är alldeles nyfödd. Barnadödligheten är stor, paret har redan förlorat tre barn. Men Per och Sofia har tur, de klarar sig båda. Som alla barn vid fabriken får de börja arbeta när de är sex eller sju år gamla, någon skola kommer inte på fråga.
+        </p>
+        <p>
+          Familjen Krohn bor tillsammans med två andra familjer i det lilla rum där Maja också jobbar. De är totalt tio personer, och de får trängas så gott det går i de tre sängarna som finns. Livet är hårt, men det är också allt de känner till, och de finner sig så gott det går i tillvaron.
+        </p>
+        <p>
+          <em>Vävarnas barn</em> är den första boken i en serie av åtta böcker om Stockholms historia, som tillsammans täcker tiden från 1750 fram till 1968. Det här var min första bok av Fogelström och jag tycker den var fantastisk. De flesta karaktärerna är såklart fiktiva, men det är så välskrivet och fullt av historiska kommentarer och utstuderade detaljer att det hela känns mycket trovärdigt. Förutom att det är en gripande berättelse så lär jag mig samtidigt detaljer om Sveriges historia som jag inte kände till. Till exempel att potatisen kom hit först på 1760-talet, efter kriget mot Preussen.
+        </p>
+        <p>
+          Jag gillar historiska romaner, särskilt när de handlar om vanliga människors vardagsliv. Förutom att det är intressant och underhållande så hjälper det mig också att förstå hur förbannat bra vi faktiskt har det just nu, och hur miserabelt livet ofta var för vanliga människor för inte mer än ett par hundra år sedan. Det får mig att uppskatta nutiden, trots alla problem samhället har, och trots allt jag kämpar med personligt.
+        </p>
+        <p>
+          Det får mig också att inse hur otypisk tiden som vi lever i just nu historiskt sett är. Det är lätt att tänka sig att demokrati och mänskliga rättigheter är ett slags grundtillstånd. Men historiskt är det ju helt tvärtom — vi lever just nu i ett undantag i en lång historia av förtryck och brutalitet. Vilket får mig att inte bara uppskatta det vi har, utan att också värna om det djupare.
+        </p>
+        <p>
+          Nu står nästa sju böcker i serien på tur, vilket jag ser fram emot!
+        </p>
+        <hr>
+        <section class="two-col">
+          <figure class="">
+            <a href="/2026/12/vavarnas-barn/cover_hu_86c513e1c7d2105d.avif"><img src="/2026/12/vavarnas-barn/cover_hu_86c513e1c7d2105d.avif" width="2308" height="3640" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              <a href="https://www.albertbonniersforlag.se/bocker/163544/vavarnas-barn/"><strong>Vävarnas barn</strong></a>
+            </p>
+            <p>
+              Per Anders Fogelström, 1981.
+            </p>
+            <p>
+              Bonniers, 1981, 404 sidor.
+            </p>
+            <p>
+              ISBN 91-0-045227-0
+            </p>
+          </div>
+        </section>
+        <hr>
+      </article>
+    </main>
+    <footer>
+      Copyright 2025-2026. Licens: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC&nbsp;BY‑NC‑SA&nbsp;4.0</a>. <a href="/index.xml">RSS-flöde</a>.
+    </footer>
+  </body>
+</html>

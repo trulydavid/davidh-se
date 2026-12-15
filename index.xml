@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0100</lastBuildDate>
+			<lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://davidh.se/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Lusten att förstå av Peter Gärdenfors</title>
+				<link>https://davidh.se/2026/12/lusten-att-forsta/</link>
+				<pubDate>Tue, 15 Dec 2026 00:00:00 +0100</pubDate>
+				<guid>https://davidh.se/2026/12/lusten-att-forsta/</guid>
+				<description>&lt;p&gt;Människan är unik bland djuren i hur vi lär oss.&#xA;Andra djur lär sig naturligtvis också, men inte i den grad som människan gör, och framför allt &lt;em&gt;undervisar&lt;/em&gt; de inte.&#xA;Peter Gärdenfors&amp;rsquo; förklaring till detta är att människans &lt;em&gt;inre värld&lt;/em&gt; är mycket mer avancerad än andra djurs.&#xA;I vår hjärna skapar vi avbilder eller &lt;em&gt;mönster&lt;/em&gt; som speglar den yttre världen, vilka skapar ett slags &lt;em&gt;mentala modeller&lt;/em&gt; som vi kan använda för att förstå och hantera världen omkring oss.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Vävarnas barn av Per Anders Fogelström</title>
 				<link>https://davidh.se/2026/12/vavarnas-barn/</link>
@@ -63,11 +70,11 @@
 				<description>&lt;p&gt;Det framtida jorden har ödelagts av kärnvapenkrig; radioaktivt damm är överallt.&#xA;De flesta människorna har emigrerat till Mars, medan det tunga arbetet har överlåtits till androider &amp;mdash; syntetiska människoliknande robotar.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>&#34;Torka aldrig tårar utan handskar&#34; av Jonas Gardell</title>
-				<link>https://davidh.se/readings-to-convert/2026/torka-aldrig-tarar-utan-handskar/</link>
+				<title>Torka aldrig tårar utan handskar av Jonas Gardell</title>
+				<link>https://davidh.se/2026/11/torka-aldrig-tarar-utan-handskar/</link>
 				<pubDate>Thu, 26 Nov 2026 00:00:00 +0100</pubDate>
-				<guid>https://davidh.se/readings-to-convert/2026/torka-aldrig-tarar-utan-handskar/</guid>
-				<description>&lt;p&gt;En trilogi:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Kärleken&lt;/li&gt;&#xA;&lt;li&gt;Sjukdomen&lt;/li&gt;&#xA;&lt;li&gt;Döden&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Allvarligt rörande med humor och kärlek om en mörk tid.&lt;/p&gt;</description>
+				<guid>https://davidh.se/2026/11/torka-aldrig-tarar-utan-handskar/</guid>
+				<description>&lt;p&gt;En trilogi om Kärleken, Sjukdomen, Döden.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Neuromancer av William Gibson</title>
@@ -161,11 +168,11 @@
 				<description>&lt;p&gt;What do I say about this?&#xA;Libertarian sci-fi with style.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>&#34;What Is ChatGPT Doing... and Why Does It Work?&#34; by Stephen Wolfram</title>
-				<link>https://davidh.se/readings-to-convert/2026/what-is-chatgpt-doing/</link>
+				<title>What Is ChatGPT Doing... and Why Does It Work? by Stephen Wolfram</title>
+				<link>https://davidh.se/2026/09/what-is-chatgpt-doing/</link>
 				<pubDate>Mon, 28 Sep 2026 00:00:00 +0200</pubDate>
-				<guid>https://davidh.se/readings-to-convert/2026/what-is-chatgpt-doing/</guid>
-				<description>&lt;p&gt;&lt;em&gt;What Is ChatGPT Doing&amp;hellip; and Why Does It Work?&lt;/em&gt; by Stephen Wolfram, published 2023.&lt;/p&gt;&#xA;&lt;p&gt;I feel horribly behind on AI in general and LLMs in particular.&lt;/p&gt;&#xA;&lt;p&gt;And by that I mean mostly on the technical side, because I just never took the time to try to understand how LLMs actually work.&#xA;While I&amp;rsquo;m not terribly interested in &lt;em&gt;using&lt;/em&gt; LLMs right now, I would like to know how they work. So it&amp;rsquo;s been irking me for years now that I have no clue about what&amp;rsquo;s going on inside them.&lt;/p&gt;</description>
+				<guid>https://davidh.se/2026/09/what-is-chatgpt-doing/</guid>
+				<description>&lt;p&gt;I feel horribly behind on AI in general and LLMs in particular.&#xA;And by that I mean mostly on the technical side, because I just never took the time to try to understand how LLMs actually work.&#xA;While I&amp;rsquo;m not terribly interested in &lt;em&gt;using&lt;/em&gt; LLMs right now, I would like to know how they work, and it&amp;rsquo;s been irking me for years now that I have no clue about what&amp;rsquo;s going on inside them.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Mentala modeller av Cristofer Andersson</title>
@@ -175,11 +182,11 @@
 				<description>&lt;p&gt;Christofer Andersons bok &lt;em&gt;Mentala modeller&lt;/em&gt; är en samling av tio mentala verktyg och perspektiv som kan hjälpa dig att ta bättre beslut på börsen, eller i livet i allmänhet.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>&#34;Skrivboken&#34; av Siv Strömquist</title>
-				<link>https://davidh.se/readings-to-convert/2026/skrivboken/</link>
+				<title>Skrivboken av Siv Strömquist</title>
+				<link>https://davidh.se/2026/09/skrivboken/</link>
 				<pubDate>Wed, 09 Sep 2026 00:00:00 +0200</pubDate>
-				<guid>https://davidh.se/readings-to-convert/2026/skrivboken/</guid>
-				<description>&lt;p&gt;&lt;em&gt;Skrivboken &amp;mdash; skrivråd, skrivprocess och skrivstrategier&lt;/em&gt; av Siv Strömquist, nionde upplagan, 2023.&lt;/p&gt;&#xA;&lt;p&gt;En handbok om hur du skriver faktatexter (inte skönlitteratur alltså).&lt;/p&gt;&#xA;&lt;p&gt;Boken börjar med att gå igenom &lt;em&gt;skrivprocessen&lt;/em&gt;.&#xA;Skrivande är nämligen inte bara att plita ner ord på ett papper eller knappa in dem i datorn.&#xA;Att skriva &amp;mdash; att skapa text &amp;mdash; är en &lt;em&gt;icke-linjär rekursiv problemlösningsprocess&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Vilket med enklare ord betyder är att skrivande är en aktivitet som omfattar många olika delar, som alla ger återkoppling till varandra.&lt;/p&gt;</description>
+				<guid>https://davidh.se/2026/09/skrivboken/</guid>
+				<description>&lt;p&gt;Siv Strömquists &lt;em&gt;Skrivboken&lt;/em&gt; boken börjar med att gå igenom &lt;em&gt;skrivprocessen&lt;/em&gt;.&#xA;Att skriva faktatexter är nämligen inte bara att plita ner ord på ett papper eller knappa in dem i datorn.&#xA;Att skriva &amp;mdash; att skapa text &amp;mdash; är en &lt;em&gt;icke-linjär rekursiv problemlösningsprocess&lt;/em&gt;.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Brändövägen 8 av Henrik Tikkanen</title>
@@ -266,13 +273,6 @@
 				<description>&lt;p&gt;&lt;em&gt;&amp;ldquo;En sorts &amp;lsquo;vitbok&amp;rsquo; rörande mina förhandlingar med mig själv &amp;mdash; och Gud.&amp;quot;&lt;/em&gt;&#xA;Så beskriver Dag Hammarskjöld själv sina &lt;em&gt;Vägmärken&lt;/em&gt; &amp;mdash; den samling anteckningar som han påbörjade 1925 och skrev fram till sin plötsliga död 1961.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>&#34;Snölegend&#34; av Werner Aspenström</title>
-				<link>https://davidh.se/readings-to-convert/2026/snoelegend/</link>
-				<pubDate>Sat, 04 Jul 2026 00:00:00 +0200</pubDate>
-				<guid>https://davidh.se/readings-to-convert/2026/snoelegend/</guid>
-				<description>&lt;p&gt;&lt;em&gt;Snölegend&lt;/em&gt; är namnet på en diktsamling som Werner Aspenström skrev 1949.&lt;/p&gt;&#xA;&lt;p&gt;Wikipedia talar om för mig att det var hans genombrott, och att den innehåller flera av hans mest kända dikter.&lt;/p&gt;&#xA;&lt;p&gt;Jag vet inte vad jag ska tycka.&lt;/p&gt;&#xA;&lt;p&gt;Å ena sidan känner jag att det mesta inte berör mig direkt.&#xA;Å andra sidan har jag också en känsla av att det mesta flyger ovanför mitt huvud.&lt;/p&gt;&#xA;&lt;p&gt;Jag gillar en del av naturspråket, och några av de mer raktframma dikterna som jag faktiskt förstår.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>1984 av George Orwell</title>
 				<link>https://davidh.se/2026/07/1984/</link>
 				<pubDate>Sat, 04 Jul 2026 00:00:00 +0200</pubDate>
@@ -287,6 +287,13 @@
 				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;En ren rutinstart utan äventyr,&lt;br&gt;&#xA;en vanlig gyromatisk fältavlösning.&lt;br&gt;&#xA;Vem kunde ana att just denna färd&lt;br&gt;&#xA;var dömd att bli en rymdfärd helt för sig&lt;br&gt;&#xA;som skulle skilja oss från sol och jord,&lt;br&gt;&#xA;från Mars och Venus och från Doris dal.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
 			</item>
 			<item>
+				<title>Snölegend av Werner Aspenström</title>
+				<link>https://davidh.se/2026/07/snolegend/</link>
+				<pubDate>Sat, 04 Jul 2026 00:00:00 +0200</pubDate>
+				<guid>https://davidh.se/2026/07/snolegend/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Snölegend&lt;/em&gt; är namnet på en diktsamling som Werner Aspenström skrev 1949.&#xA;Wikipedia talar om för mig att det var hans genombrott, och att den innehåller flera av hans mest kända dikter.&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>I, Robot av Isaac Asimov</title>
 				<link>https://davidh.se/2026/07/i-robot/</link>
 				<pubDate>Thu, 02 Jul 2026 00:00:00 +0200</pubDate>
@@ -294,11 +301,11 @@
 				<description>&lt;p&gt;&lt;em&gt;I, Robot&lt;/em&gt; är en samling av nio science-fiction-noveller, skrivna av Isaac Asimov mellan 1940 och 1950.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>&#34;Writing That Works&#34; av Kenneth Roman och Joel Raphaelson</title>
-				<link>https://davidh.se/readings-to-convert/2026/writing-that-works/</link>
+				<title>Writing That Works av Kenneth Roman och Joel Raphaelson</title>
+				<link>https://davidh.se/2026/07/writing-that-works/</link>
 				<pubDate>Wed, 01 Jul 2026 00:00:00 +0200</pubDate>
-				<guid>https://davidh.se/readings-to-convert/2026/writing-that-works/</guid>
-				<description>&lt;p&gt;&lt;em&gt;Writing That Works&lt;/em&gt; är en bok av amerikanerna Kenneth Roman och Joel Raphaelson, båda från reklambyrån Ogilvy &amp;amp; Mather Worldwide.&lt;/p&gt;&#xA;&lt;p&gt;Boken handlar om hur man skriver i affärsvärlden, så att man får fram det man vill säga, och så att kommunikationen blir klar och tydlig.&#xA;Författarna har båda lång erfarenhet inom reklambranschen.&#xA;De har en bra känsla för effektiv kommunikation, och det hela känns trovärdigt.&lt;/p&gt;&#xA;&lt;p&gt;Den senaste (och sista) upplagan är från år 2000, och det var den jag läste.&lt;/p&gt;</description>
+				<guid>https://davidh.se/2026/07/writing-that-works/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Writing That Works&lt;/em&gt; är en bok av amerikanerna Kenneth Roman och Joel Raphaelson, båda från reklambyrån Ogilvy &amp;amp; Mather Worldwide.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>The Art and Business of Online Writing av Nicolas Cole</title>
@@ -315,11 +322,11 @@
 				<description>&lt;p&gt;&lt;em&gt;Brave New World&lt;/em&gt;, utgiven 1932, utspelar sig i ett &amp;ldquo;utopiskt&amp;rdquo; samhälle, kring år 2500 e.kr.&#xA;Eller år 632 AF (= After Ford), som tideräkningen ändrats till.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>&#34;Technical Analysis and Stock Market Profits&#34; av Richard W. Schabacker</title>
-				<link>https://davidh.se/readings-to-convert/2026/technical-analysis-and-stock-market-profits/</link>
+				<title>Technical Analysis and Stock Market Profits av Richard W. Schabacker</title>
+				<link>https://davidh.se/2026/06/technical-analysis-and-stock-market-profits/</link>
 				<pubDate>Sat, 13 Jun 2026 00:00:00 +0200</pubDate>
-				<guid>https://davidh.se/readings-to-convert/2026/technical-analysis-and-stock-market-profits/</guid>
-				<description>&lt;p&gt;&lt;em&gt;Technical Analysis and Stock Market Profits&lt;/em&gt; (1932) skrevs av den amerikanske författaren &lt;em&gt;Richard W. Schabacker&lt;/em&gt; (1899-1935).&#xA;Schabacker arbetade bland annat som redaktör på Forbes Magazine, och hann publicera flera böcker om investering, innan han dog endast 36 år gammal.&lt;/p&gt;&#xA;&lt;p&gt;Denna bok anses vara &amp;ldquo;bibeln av teknisk analys&amp;rdquo;, och de principer Schabacker presenterar i boken la grunden för hela fältet.&lt;/p&gt;&#xA;&lt;p&gt;Kortfattat är teknisk analys är ett system för att köpa och sälja aktier och andra tillgångar enbart genom att analysera själva marknaden.&#xA;Man identifierar vissa mönster i dynamiken mellan köpare och säljare på en öppen marknad, och kan på så vis hitta gynnsamma lägen att köpa eller sälja.&#xA;Man tittar alltså inte på ett företags balansräkning, vinstmarginal, prognos, etc., utan bara på själva aktiekursen.&lt;/p&gt;</description>
+				<guid>https://davidh.se/2026/06/technical-analysis-and-stock-market-profits/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Technical Analysis and Stock Market Profits&lt;/em&gt; från 1932 skrevs av den amerikanske författaren &lt;em&gt;Richard W. Schabacker&lt;/em&gt;.&#xA;Schabacker arbetade bland annat som redaktör på Forbes Magazine, och hann publicera flera böcker om investering innan han dog endast 36 år gammal.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Hans nådes tid av Eyvind Johnson</title>
@@ -355,6 +362,27 @@
 				<pubDate>Sun, 03 Mar 2024 00:00:00 +0100</pubDate>
 				<guid>https://davidh.se/2024/03/frankenstein/</guid>
 				<description>&lt;p&gt;Den lika delar ambitiösa och naiva vetenskapsmannen Viktor Frankenstein ger sig an att skapa en artificiell människa.&#xA;Ambition överstiger dock hantverksskicklighet, och herr Frankenstein flyr i avsmak och fasa när hans groteska varelse vaknar till liv.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Eufemiavisorna</title>
+				<link>https://davidh.se/2020/09/eufemiavisorna/</link>
+				<pubDate>Tue, 22 Sep 2020 00:00:00 +0200</pubDate>
+				<guid>https://davidh.se/2020/09/eufemiavisorna/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Eufemiavisorna&lt;/em&gt; är samlingsnamnet på de tre tidigaste svenska skönlitterära verken: &lt;em&gt;Flores och Blanzeflor&lt;/em&gt;, &lt;em&gt;Hertig Fredrik av Normandie&lt;/em&gt;, och &lt;em&gt;Ivan lejonriddaren&lt;/em&gt;. De översattes till fornsvenska någon gång i början av 1300–talet. Den version jag har läst är utgiven 2018 av Svenska Akademien, i deras serie Svenska Klassiker.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Trollvinter  av Tove Jansson</title>
+				<link>https://davidh.se/2020/09/trollvinter/</link>
+				<pubDate>Fri, 04 Sep 2020 00:00:00 +0200</pubDate>
+				<guid>https://davidh.se/2020/09/trollvinter/</guid>
+				<description>&lt;p&gt;Muminfamiljen brukar alltid sova hela vintern rakt igenom.&#xA;De går och lägger sig på hösten, in­nan den första snön kommit, och vaknar inte förrän till våren, då snön smält bort igen.&#xA;Men den här vintern händer något märkligt: mumintrollet vaknar plötsligt!&#xA;Det är fortfarande mitt i vintern, men han kan inte somna om.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ondskan av Jan Guillou</title>
+				<link>https://davidh.se/2020/09/ondskan/</link>
+				<pubDate>Thu, 03 Sep 2020 00:00:00 +0200</pubDate>
+				<guid>https://davidh.se/2020/09/ondskan/</guid>
+				<description>&lt;p&gt;Erik är kring 14 år gammal.&#xA;Går i mellanstadiet i Vasastan.&#xA;I skolan är han ledare för gänget.&#xA;Han är smart, men hamnar ofta i bråk, både med lärare och andra elever.&#xA;Ingen i skolan vet hur han har det hemma, där han misshandlas av sin sadistiske farsa varje dag.&#xA;Erik tycker väl egentligen inte om våld, men ofta ser han ingen annan utväg.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

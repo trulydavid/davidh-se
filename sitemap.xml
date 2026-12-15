@@ -2,6 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://davidh.se/2026/12/lusten-att-forsta/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
     <loc>https://davidh.se/2026/12/vavarnas-barn/</loc>
     <lastmod>2026-12-09T00:00:00+01:00</lastmod>
   </url><url>
@@ -23,10 +26,7 @@
     <loc>https://davidh.se/2026/11/do-androids-dream-of-electric-sheep/</loc>
     <lastmod>2026-11-28T00:00:00+01:00</lastmod>
   </url><url>
-    <loc>https://davidh.se/readings-to-convert/2026/torka-aldrig-tarar-utan-handskar/</loc>
-    <lastmod>2026-11-26T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>https://davidh.se/readings-to-convert/</loc>
+    <loc>https://davidh.se/2026/11/torka-aldrig-tarar-utan-handskar/</loc>
     <lastmod>2026-11-26T00:00:00+01:00</lastmod>
   </url><url>
     <loc>https://davidh.se/2026/11/neuromancer/</loc>
@@ -68,13 +68,13 @@
     <loc>https://davidh.se/2026/09/the-moon-is-a-harsh-mistress/</loc>
     <lastmod>2026-09-30T00:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://davidh.se/readings-to-convert/2026/what-is-chatgpt-doing/</loc>
+    <loc>https://davidh.se/2026/09/what-is-chatgpt-doing/</loc>
     <lastmod>2026-09-28T00:00:00+02:00</lastmod>
   </url><url>
     <loc>https://davidh.se/2026/09/mentala-modeller/</loc>
     <lastmod>2026-09-12T00:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://davidh.se/readings-to-convert/2026/skrivboken/</loc>
+    <loc>https://davidh.se/2026/09/skrivboken/</loc>
     <lastmod>2026-09-09T00:00:00+02:00</lastmod>
   </url><url>
     <loc>https://davidh.se/2026/09/brandovagen-8/</loc>
@@ -119,19 +119,19 @@
     <loc>https://davidh.se/2026/07/vagmarken/</loc>
     <lastmod>2026-07-14T00:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://davidh.se/readings-to-convert/2026/snoelegend/</loc>
-    <lastmod>2026-07-04T00:00:00+02:00</lastmod>
-  </url><url>
     <loc>https://davidh.se/2026/07/1984/</loc>
     <lastmod>2026-07-04T00:00:00+02:00</lastmod>
   </url><url>
     <loc>https://davidh.se/2026/07/aniara/</loc>
     <lastmod>2026-07-04T00:00:00+02:00</lastmod>
   </url><url>
+    <loc>https://davidh.se/2026/07/snolegend/</loc>
+    <lastmod>2026-07-04T00:00:00+02:00</lastmod>
+  </url><url>
     <loc>https://davidh.se/2026/07/i-robot/</loc>
     <lastmod>2026-07-02T00:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://davidh.se/readings-to-convert/2026/writing-that-works/</loc>
+    <loc>https://davidh.se/2026/07/writing-that-works/</loc>
     <lastmod>2026-07-01T00:00:00+02:00</lastmod>
   </url><url>
     <loc>https://davidh.se/2026/06/the-art-and-business-of-online-writing/</loc>
@@ -140,7 +140,7 @@
     <loc>https://davidh.se/2026/06/brave-new-world/</loc>
     <lastmod>2026-06-19T00:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://davidh.se/readings-to-convert/2026/technical-analysis-and-stock-market-profits/</loc>
+    <loc>https://davidh.se/2026/06/technical-analysis-and-stock-market-profits/</loc>
     <lastmod>2026-06-13T00:00:00+02:00</lastmod>
   </url><url>
     <loc>https://davidh.se/2026/06/hans-nades-tid/</loc>
@@ -157,5 +157,14 @@
   </url><url>
     <loc>https://davidh.se/2024/03/frankenstein/</loc>
     <lastmod>2024-03-03T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://davidh.se/2020/09/eufemiavisorna/</loc>
+    <lastmod>2020-09-22T00:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://davidh.se/2020/09/trollvinter/</loc>
+    <lastmod>2020-09-04T00:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://davidh.se/2020/09/ondskan/</loc>
+    <lastmod>2020-09-03T00:00:00+02:00</lastmod>
   </url>
 </urlset>

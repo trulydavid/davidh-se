@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0100</lastBuildDate>
+			<lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://davidh.se/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Hunger Games-trilogin av Suzanne Collins</title>
+				<link>https://davidh.se/2026/12/the-hunger-games-trilogy/</link>
+				<pubDate>Wed, 16 Dec 2026 00:00:00 +0100</pubDate>
+				<guid>https://davidh.se/2026/12/the-hunger-games-trilogy/</guid>
+				<description>&lt;p&gt;När Effie Trinket från huvudstaden drar lotten ur skålen med alla namn händer det som inte får hända.&#xA;På lotten står Primrose Everdeens namn.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Lusten att förstå av Peter Gärdenfors</title>
 				<link>https://davidh.se/2026/12/lusten-att-forsta/</link>

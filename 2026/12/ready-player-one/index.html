@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>
+      Ready Player One av Ernest Cline | David H
+    </title>
+    <meta name="author" content="David Högberg">
+    <meta name="description" content="Året är 2045 och Wade “Parzival” Watts är besatt av nördkultur från 80-talet. Han är nämligen en så kallad gunter, kort för egg hunter (äggjägare). Ägget som han jagar är det slutgiltiga priset i en tävling som James Halliday, grundaren av OASIS, aktiverade efter sin död.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="alternate" type="application/rss+xml" href="https://davidh.se/index.xml" title="David H">
+    <link rel="sitemap" type="application/xml" href="https://davidh.se/sitemap.xml">
+    <style>
+    /* https://www.joshwcomeau.com/css/custom-css-reset/ */
+    *,
+    *::before,
+    *::after {
+    box-sizing: border-box;
+    }
+
+    * {
+    margin: 0;
+    padding: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+    }
+
+    body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    }
+
+    img,
+    picture,
+    video,
+    canvas,
+    svg {
+    display: block;
+    max-width: 100%;
+    }
+
+    input,
+    button,
+    textarea,
+    select {
+    font: inherit;
+    }
+
+    p,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    overflow-wrap: break-word;
+    }
+
+    p {
+    text-wrap: pretty;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    text-wrap: pretty;
+    }
+
+    /*
+    Layout
+    */
+
+    body {
+    font-family: 'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
+    /* font-family: 'Iowan Old Style'; */
+    /* font-family: system-ui, sans-serif; */
+    padding: 0 10px;
+    }
+
+    h2,
+    h3 {
+    /* font-family: Rockwell, 'Rockwell Nova', 'Roboto Slab', 'DejaVu Serif', 'Sitka Small', serif;  */
+    }
+
+    header {
+    max-width: 700px;
+    margin: 40px auto 25px auto;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+
+    .logo {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+        line-height: 1;
+    }
+
+    .main-nav {
+        grid-column: 1 / 3;
+        grid-row: 2 / 2;
+        justify-self: start;
+    }
+
+    .color-and-lang-nav {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+        justify-self: end;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+
+        select {
+            padding: 0 5px;
+        }
+
+        .lang-sel {
+            border-left: 1px solid #ccc;
+            margin-left: 10px;
+            padding-left: 10px;
+            display: flex;
+            gap: 7px;
+        }
+    }
+    }
+
+    @media screen and (width <=500px) {
+    header {
+        margin-top: 15px;
+        grid-template-rows: 1fr 1f 1fr;
+        grid-template-columns: 1fr;
+        gap: 10px;
+
+        .logo {
+            grid-column: 1 / 1;
+            grid-row: 2 / 3;
+        }
+
+        .main-nav {
+            grid-column: 1 / 1;
+            grid-row: 3 / 4;
+        }
+
+        .color-and-lang-nav {
+            grid-column: 1 / 1;
+            grid-row: 1 / 2;
+        }
+    }
+    }
+
+    main {
+    margin: 50px auto 0 auto;
+    max-width: 700px;
+    }
+
+    footer {
+    margin: 75px auto 25px auto;
+    max-width: 700px;
+    }
+
+    /*
+    Colors
+    */
+
+    html {
+    --light: #fefefe;
+    --dark: rgb(28, 27, 34);
+    --less-dark: #333;
+    --less-light: #ccc;
+    --link-light: #8D1C16;
+    --link-dark: #E3564F;
+
+    --text-color: light-dark(var(--dark), var(--light));
+    --muted-text-color: light-dark(var(--less-dark), var(--less-light));
+    --link-color: light-dark(var(--link-light), var(--link-dark));
+    }
+
+    body {
+    background: light-dark(var(--light), var(--dark));
+    color: var(--text-color);
+    }
+
+
+    /*
+    Text
+    */
+
+    h1 {
+    font-size: 2rem;
+    line-height: 1.4;
+    }
+
+    h2 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+    margin: 1.8rem 0 1rem 0;
+
+    &.section {
+        font-weight: normal;
+    }
+    }
+
+    h3 {
+    font-size: 1.1rem;
+    line-height: 1.3;
+    margin: 1.4rem 0 0.6rem 0;
+    }
+
+    h3+p {
+    margin-top: 0.8rem;
+    }
+
+    p {
+    margin: 1rem 0;
+    }
+
+    a {
+    color: var(--link-color);
+
+    &:hover {
+        color: inherit;
+        text-decoration: underline;
+    }
+
+    &[href^='http']:after {
+        content: '↗';
+        margin-left: 5px;
+        color: rgb(from var(--text-color) r g b / 0.5);
+        /* Removes underline (in some browsers?) */
+        display: inline-block;
+    }
+    }
+
+    time {
+    color: var(--muted-text-color);
+    }
+
+    /*
+    Common elements
+    */
+
+    li {
+    margin: 5px 0;
+    }
+
+    .posts {
+    list-style: none;
+
+    li {
+        display: flex;
+        align-items: baseline;
+        gap: 0.5rem;
+    }
+
+    time {
+        font-size: 0.8rem;
+        min-width: 7em;
+        max-width: 7em;
+        text-align: right;
+        margin: 0;
+    }
+    }
+
+    @media screen and (width <=600px) {
+    .posts {
+        li {
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        time {
+            display: block;
+            text-align: left;
+        }
+    }
+    }
+
+    /*
+    Header
+    */
+
+    header {
+    &>a {
+        font-size: 1.2rem;
+        text-decoration: none;
+        color: inherit;
+        font-weight: 500;
+    }
+
+    div {
+        font-size: 0.8rem;
+    }
+
+    label {
+        color: var(--muted-text-color);
+    }
+
+    .lang-sel {
+        list-style: none;
+    }
+    }
+
+    nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    }
+
+    /*
+    Footer
+    */
+
+    footer {
+    font-size: 0.9rem;
+    color: var(--muted-text-color);
+    text-align: center;
+    }
+
+    /*
+    Front page
+    */
+
+    .latest-post {
+    margin: 15px 0;
+
+    time {
+        font-size: 0.9rem;
+    }
+
+    time,
+    p {
+        margin: 5px 0;
+    }
+
+    .summary {
+        font-weight: normal;
+    }
+    }
+
+    /*
+    Article
+    */
+
+    .summary {
+    font-weight: 600;
+    }
+
+    img {
+    height: auto;
+    }
+
+    time {
+    display: block;
+    margin: 1rem 0;
+    color: light-dark(var(--less-dark), var(--less-light));
+    }
+
+    hr {
+    border: 1px solid #999;
+    border-width: 1px 0 0;
+    width: 75%;
+    margin: 35px auto;
+    }
+
+    figure {
+    margin: 1rem 0;
+
+    a {
+        display: block;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+        padding: 10px;
+
+        &:hover {
+            border-color: rgb(from var(--text-color) r g b / 1);
+        }
+    }
+
+    iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        display: block;
+        padding: 10px;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+    }
+
+    figcaption {
+        font-size: 0.9rem;
+        text-align: center;
+        margin: 10px 0 1.5rem;
+    }
+    }
+
+    figure.small {
+    max-width: 400px;
+    margin: 0 auto;
+    }
+
+    blockquote {
+    padding-left: 35px;
+    font-style: italic;
+    font-size: 18px;
+    margin: 25px 0;
+
+    .note {
+        font-size: 14px;
+        font-style: normal;
+    }
+
+    footer {
+        text-align: right;
+        font-style: normal;
+        font-size: 14px;
+        padding-right: 15px;
+        margin-top: -15px;
+    }
+    }
+
+    article {
+
+    ul,
+    ol {
+        margin: 25px 0;
+        padding-left: 35px;
+    }
+    }
+
+    @media screen and (width > 600px) {
+    .two-col {
+        display: flex;
+        gap: 15px;
+        flex-direction: row;
+        align-items: top;
+
+        figure {
+            margin: 0;
+
+            a {
+                padding: 5px;
+            }
+        }
+
+        &>:first-child {
+            max-width: 200px;
+        }
+
+        p:first-child {
+            margin-top: 0;
+        }
+    }
+    }
+    </style>
+    <script>
+    const colorMeta = document.querySelector('meta[name="color-scheme"]');
+    function setColorMode(mode) {
+      colorMeta.setAttribute('content', mode);
+      localStorage.setItem('mode', mode);
+    }
+    addEventListener("DOMContentLoaded", function () {
+      if (mode = localStorage.getItem('mode')) {
+        document.getElementById('color-mode').value = mode
+        setColorMode(mode);
+      }
+    });
+    </script>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="/">David H</a>
+      <nav class="main-nav">
+        <ul>
+          <li>
+            <a href="/">Hem</a>
+          </li>
+          <li>
+            <a href="/arkiv/">Arkiv</a>
+          </li>
+          <li>
+            <a href="/om/">Om</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="color-and-lang-nav">
+        <label for="color-mode">Färgschema</label> <select id="color-mode" onchange="setColorMode(this.value)">
+          <option value="light dark">
+            Auto
+          </option>
+          <option value="light">
+            Ljust
+          </option>
+          <option value="dark">
+            Mörkt
+          </option>
+        </select>
+      </div>
+    </header>
+    <main>
+      <article>
+        <h1>
+          Ready Player One av Ernest Cline
+        </h1><time datetime="2026-12-21T00:00:00+01:00">21 december 2026</time>
+        <div class="summary">
+          <p>
+            Året är 2045 och Wade “Parzival” Watts är besatt av nördkultur från 80-talet. Han är nämligen en så kallad <em>gunter</em>, kort för <em>egg hunter</em> (äggjägare). Ägget som han jagar är det slutgiltiga priset i en tävling som James Halliday, grundaren av OASIS, aktiverade efter sin död.
+          </p>
+        </div>
+        <p>
+          OASIS är den virtuella värld som i princip alla på hela planeten är konstant inloggade i. Mestadels för att distrahera sig från det bedrövliga läget i den verkliga världen, med krashad ekonomi, miljöförstöring, och allmän misär.
+        </p>
+        <p>
+          I sitt testamente har Halliday bestämt att vinnaren i tävlingen får hela hans förmögenhet på hundratals miljarder dollar, plus kontroll över både själva OASIS och det megaföretag som ligger bakom systemet. Eftersom Halliday var en riktig datanörd, handlar tävlingen naturligtvis om dataspel, filmer, musik, serier, böcker och dylikt som han växte upp med och älskade. Man måste med andra ord vara en expert på 80-talstrivia för att ha en chans att plocka hem vinsten.
+        </p>
+        <p>
+          Wade är en utfattig föräldralös tonåring som bor i en rutten husvagnspark med sin ogästvänliga moster och hennes skithuvud till pojkvän. För Wade blir den här tävlingen hans chans i livet. Han dedikerar sig totalt, och efter flera år utan framgång hittar han så till slut den första nyckeln, och kampen om både Wades och OASIS’ framtid är i gång.
+        </p>
+        <p>
+          <em>Ready Player One</em> är underhållande tonårsdrama med precis lagom 80-talsnostalgi.
+        </p>
+        <p>
+          Ernest Clines framtidsvärld är inte speciellt nyskapande men den är ändå hyfsat teknologiskt rimlig och den funkar som miljö för den här berättelsen. Karaktärerna är rätt platta — särskilt skurkarna som är pannkaksplatta — men jag känner ändå tillräckligt med underdoggen Wade för att bry mig om hur det hela ska sluta.
+        </p>
+        <p>
+          Idémässigt är det inte speciellt djupt heller.
+        </p>
+        <p>
+          Visst kan man se frågan om en virtuell värld bara är ett sätt att fly från verkligheten, eller om det finns positiva aspekter också. Med andra ord, är något som OASIS i slutändan en del av lösningen på mänsklighetens problem, eller är det rent opium för massorna? Här landar boken väl åt det positiva hållet, men det blir aldrig speciellt djupt.
+        </p>
+        <p>
+          Man kan också se frågan om identitet online kontra offline, om den virtuella världen ger möjlighet att bättre uttrycka sig själv och överkomma fördomar. Men inte heller här blir det speciellt djupt. Överlag känns det inte som att Cline bygger världen för att undersöka sociala och psykologiska aspekter, utan mest bara för att berätta en historia och nörda ut på 80-talsreferenser.
+        </p>
+        <p>
+          Så för mig blir det här ren underhållning, men som sådan funkar det helt klart. Cline har hittat ett roligt sätt att berätta en historia som utspelar sig i framtiden, men som ändå totalt nördar in på 80-talskultur. Referenserna funkar och det blir aldrig för obskyrt.
+        </p>
+        <p>
+          Om du har växt upp med tv-spels- och datorkultur så kommer du gilla det här.
+        </p>
+        <hr>
+        <section class="two-col">
+          <figure class="">
+            <a href="/2026/12/ready-player-one/cover_hu_d777c8cf8fe80b41.avif"><img src="/2026/12/ready-player-one/cover_hu_d777c8cf8fe80b41.avif" width="2141" height="3352" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              <a href="https://www.penguinrandomhouse.ca/books/209887/ready-player-one-by-ernest-cline/9780307887443"><strong>Ready Player One</strong></a>
+            </p>
+            <p>
+              Ernest Cline, 2011.
+            </p>
+            <p>
+              Arrow Books, 2018, 372 sidor.
+            </p>
+            <p>
+              ISBN 9781784754792
+            </p>
+          </div>
+        </section>
+        <hr>
+      </article>
+    </main>
+    <footer>
+      Copyright 2025-2026. Licens: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC&nbsp;BY‑NC‑SA&nbsp;4.0</a>. <a href="/index.xml">RSS-flöde</a>.
+    </footer>
+  </body>
+</html>

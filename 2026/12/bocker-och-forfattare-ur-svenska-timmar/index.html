@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>
+      Lista: Böcker och författare ur Svenska Timmar | David H
+    </title>
+    <meta name="author" content="David Högberg">
+    <meta name="description" content="När jag läste svenska på gymnasiet för en evighet sedan minns jag att vi hade en bok som hette Svenska Timmar som handlade om litteratur. Kan väl inte säga att jag minns speciellt mycket av vad som stod i den (eller av svenskaundervisningen heller för den delen). Men när jag blev intresserad av att läsa igen för 5-6 år sedan så letade jag rätt på en kopia.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="alternate" type="application/rss+xml" href="https://davidh.se/index.xml" title="David H">
+    <link rel="sitemap" type="application/xml" href="https://davidh.se/sitemap.xml">
+    <style>
+    /* https://www.joshwcomeau.com/css/custom-css-reset/ */
+    *,
+    *::before,
+    *::after {
+    box-sizing: border-box;
+    }
+
+    * {
+    margin: 0;
+    padding: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+    }
+
+    body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    }
+
+    img,
+    picture,
+    video,
+    canvas,
+    svg {
+    display: block;
+    max-width: 100%;
+    }
+
+    input,
+    button,
+    textarea,
+    select {
+    font: inherit;
+    }
+
+    p,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    overflow-wrap: break-word;
+    }
+
+    p {
+    text-wrap: pretty;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    text-wrap: pretty;
+    }
+
+    /*
+    Layout
+    */
+
+    body {
+    font-family: 'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
+    /* font-family: 'Iowan Old Style'; */
+    /* font-family: system-ui, sans-serif; */
+    padding: 0 10px;
+    }
+
+    h2,
+    h3 {
+    /* font-family: Rockwell, 'Rockwell Nova', 'Roboto Slab', 'DejaVu Serif', 'Sitka Small', serif;  */
+    }
+
+    header {
+    max-width: 700px;
+    margin: 40px auto 25px auto;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+
+    .logo {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+        line-height: 1;
+    }
+
+    .main-nav {
+        grid-column: 1 / 3;
+        grid-row: 2 / 2;
+        justify-self: start;
+    }
+
+    .color-and-lang-nav {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+        justify-self: end;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+
+        select {
+            padding: 0 5px;
+        }
+
+        .lang-sel {
+            border-left: 1px solid #ccc;
+            margin-left: 10px;
+            padding-left: 10px;
+            display: flex;
+            gap: 7px;
+        }
+    }
+    }
+
+    @media screen and (width <=500px) {
+    header {
+        margin-top: 15px;
+        grid-template-rows: 1fr 1f 1fr;
+        grid-template-columns: 1fr;
+        gap: 10px;
+
+        .logo {
+            grid-column: 1 / 1;
+            grid-row: 2 / 3;
+        }
+
+        .main-nav {
+            grid-column: 1 / 1;
+            grid-row: 3 / 4;
+        }
+
+        .color-and-lang-nav {
+            grid-column: 1 / 1;
+            grid-row: 1 / 2;
+        }
+    }
+    }
+
+    main {
+    margin: 50px auto 0 auto;
+    max-width: 700px;
+    }
+
+    footer {
+    margin: 75px auto 25px auto;
+    max-width: 700px;
+    }
+
+    /*
+    Colors
+    */
+
+    html {
+    --light: #fefefe;
+    --dark: rgb(28, 27, 34);
+    --less-dark: #333;
+    --less-light: #ccc;
+    --link-light: #8D1C16;
+    --link-dark: #E3564F;
+
+    --text-color: light-dark(var(--dark), var(--light));
+    --muted-text-color: light-dark(var(--less-dark), var(--less-light));
+    --link-color: light-dark(var(--link-light), var(--link-dark));
+    }
+
+    body {
+    background: light-dark(var(--light), var(--dark));
+    color: var(--text-color);
+    }
+
+
+    /*
+    Text
+    */
+
+    h1 {
+    font-size: 2rem;
+    line-height: 1.4;
+    }
+
+    h2 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+    margin: 1.8rem 0 1rem 0;
+
+    &.section {
+        font-weight: normal;
+    }
+    }
+
+    h3 {
+    font-size: 1.1rem;
+    line-height: 1.3;
+    margin: 1.4rem 0 0.6rem 0;
+    }
+
+    h3+p {
+    margin-top: 0.8rem;
+    }
+
+    p {
+    margin: 1rem 0;
+    }
+
+    a {
+    color: var(--link-color);
+
+    &:hover {
+        color: inherit;
+        text-decoration: underline;
+    }
+
+    &[href^='http']:after {
+        content: '↗';
+        margin-left: 5px;
+        color: rgb(from var(--text-color) r g b / 0.5);
+        /* Removes underline (in some browsers?) */
+        display: inline-block;
+    }
+    }
+
+    time {
+    color: var(--muted-text-color);
+    }
+
+    .smallcaps {
+    font-variant-caps: small-caps;
+    }
+
+    /*
+    Common elements
+    */
+
+    li {
+    margin: 5px 0;
+    }
+
+    .posts {
+    list-style: none;
+
+    li {
+        display: flex;
+        align-items: baseline;
+        gap: 0.5rem;
+    }
+
+    time {
+        font-size: 0.8rem;
+        min-width: 7em;
+        max-width: 7em;
+        text-align: right;
+        margin: 0;
+    }
+    }
+
+    @media screen and (width <=600px) {
+    .posts {
+        li {
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        time {
+            display: block;
+            text-align: left;
+        }
+    }
+    }
+
+    /*
+    Header
+    */
+
+    header {
+    &>a {
+        font-size: 1.2rem;
+        text-decoration: none;
+        color: inherit;
+        font-weight: 500;
+    }
+
+    div {
+        font-size: 0.8rem;
+    }
+
+    label {
+        color: var(--muted-text-color);
+    }
+
+    .lang-sel {
+        list-style: none;
+    }
+    }
+
+    nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    }
+
+    /*
+    Footer
+    */
+
+    footer {
+    font-size: 0.9rem;
+    color: var(--muted-text-color);
+    text-align: center;
+    }
+
+    /*
+    Front page
+    */
+
+    .latest-post {
+    margin: 15px 0;
+
+    time {
+        font-size: 0.9rem;
+    }
+
+    time,
+    p {
+        margin: 5px 0;
+    }
+
+    .summary {
+        font-weight: normal;
+    }
+    }
+
+    /*
+    Article
+    */
+
+    .summary {
+    font-weight: 600;
+    }
+
+    img {
+    height: auto;
+    }
+
+    time {
+    display: block;
+    margin: 1rem 0;
+    color: light-dark(var(--less-dark), var(--less-light));
+    }
+
+    hr {
+    border: 1px solid #999;
+    border-width: 1px 0 0;
+    width: 75%;
+    margin: 35px auto;
+    }
+
+    figure {
+    margin: 1rem 0;
+
+    a {
+        display: block;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+        padding: 10px;
+
+        &:hover {
+            border-color: rgb(from var(--text-color) r g b / 1);
+        }
+    }
+
+    iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        display: block;
+        padding: 10px;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+    }
+
+    figcaption {
+        font-size: 0.9rem;
+        text-align: center;
+        margin: 10px 0 1.5rem;
+    }
+    }
+
+    figure.small {
+    max-width: 400px;
+    margin: 0 auto;
+    }
+
+    blockquote {
+    padding-left: 35px;
+    font-style: italic;
+    font-size: 18px;
+    margin: 25px 0;
+
+    .note {
+        font-size: 14px;
+        font-style: normal;
+    }
+
+    footer {
+        text-align: right;
+        font-style: normal;
+        font-size: 14px;
+        padding-right: 15px;
+        margin-top: -15px;
+    }
+    }
+
+    article {
+
+    ul,
+    ol {
+        margin: 25px 0;
+        padding-left: 35px;
+    }
+    }
+
+    @media screen and (width > 600px) {
+    .two-col {
+        display: flex;
+        gap: 15px;
+        flex-direction: row;
+        align-items: top;
+
+        figure {
+            margin: 0;
+
+            a {
+                padding: 5px;
+            }
+        }
+
+        &>:first-child {
+            max-width: 200px;
+        }
+
+        p:first-child {
+            margin-top: 0;
+        }
+    }
+    }
+    </style>
+    <script>
+    const colorMeta = document.querySelector('meta[name="color-scheme"]');
+    function setColorMode(mode) {
+      colorMeta.setAttribute('content', mode);
+      localStorage.setItem('mode', mode);
+    }
+    addEventListener("DOMContentLoaded", function () {
+      if (mode = localStorage.getItem('mode')) {
+        document.getElementById('color-mode').value = mode
+        setColorMode(mode);
+      }
+    });
+    </script>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="/">David H</a>
+      <nav class="main-nav">
+        <ul>
+          <li>
+            <a href="/">Hem</a>
+          </li>
+          <li>
+            <a href="/arkiv/">Arkiv</a>
+          </li>
+          <li>
+            <a href="/om/">Om</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="color-and-lang-nav">
+        <label for="color-mode">Färgschema</label> <select id="color-mode" onchange="setColorMode(this.value)">
+          <option value="light dark">
+            Auto
+          </option>
+          <option value="light">
+            Ljust
+          </option>
+          <option value="dark">
+            Mörkt
+          </option>
+        </select>
+      </div>
+    </header>
+    <main>
+      <article>
+        <h1>
+          Lista: Böcker och författare ur Svenska Timmar
+        </h1><time datetime="2026-12-28T00:00:00+01:00">28 december 2026</time>
+        <div class="summary">
+          <p>
+            När jag läste svenska på gymnasiet för en evighet sedan minns jag att vi hade en bok som hette Svenska Timmar som handlade om litteratur. Kan väl inte säga att jag minns speciellt mycket av vad som stod i den (eller av svenskaundervisningen heller för den delen). Men när jag blev intresserad av att läsa igen för 5-6 år sedan så letade jag rätt på en kopia.
+          </p>
+        </div>
+        <p>
+          Eftersom jag har en sån soft spot för listor, kunde jag inte hålla mig från att lista alla författare och böcker som nämns i boken.
+        </p>
+        <p>
+          Lite overkill kanske, men jag gillar att sammanfatta böcker så här ibland. Det tvingar mig att verkligen gå igenom dem, och så får jag all information samlad på ett ställe så att den blir lätt att kolla upp senare. Efteråt använde jag sedan den här listan för att välja ut böcker till <a href="/2026/12/25-svenska-bocker-senare/">mitt första läsprojekt</a>.
+        </p>
+        <p>
+          Hur som helst, här är listan — alla författare och böcker som nämns i boken <a href="/2020/10/svenska-timmar/">Svenska Timmar</a>, grovt sorterade i kronologisk ordning.
+        </p>
+        <h2 id="bibelns-berättelser">
+          Bibelns berättelser
+        </h2>
+        <ul>
+          <li>
+            <em>Gamla testamentet</em> (sammanställd c:a 200).
+          </li>
+          <li>
+            <em>Nya testamentet</em> (c:a 200).
+          </li>
+        </ul>
+        <h2 id="antikens-grekland">
+          Antikens Grekland
+        </h2>
+        <ul>
+          <li>
+            <span class="smallcaps">Homeros</span> (c:a 800 f Kr). <em>Iliaden</em> (c:a 800 f Kr), <em>Odyséen</em> (c:a 800 f Kr).
+          </li>
+          <li>
+            <span class="smallcaps">Sapho</span> (c:a 630–570 f Kr).
+          </li>
+          <li>
+            <span class="smallcaps">Aischylos</span> (c:a 525–456 f Kr).
+          </li>
+          <li>
+            <span class="smallcaps">Sofokles</span> (c:a 497–406 f Kr). <em>Kung Oidipus</em> (425 f Kr).
+          </li>
+          <li>
+            <span class="smallcaps">Euripides</span> (c:a 480–406).
+          </li>
+          <li>
+            <span class="smallcaps">Aristofanes</span> (c:a 446–386 f Kr). <em>Lysistrate</em> (411 f Kr).
+          </li>
+          <li>Grekiska myter: <em>Herakles</em>, <em>Daidalos och Ikaros</em>.
+          </li>
+        </ul>
+        <h2 id="antikens-rom">
+          Antikens Rom
+        </h2>
+        <ul>
+          <li>
+            <span class="smallcaps">Publius Ovidius Naso</span> (43 f Kr–17 e Kr). <em>Konsten att älska</em> (kring år 0).
+          </li>
+          <li>
+            <span class="smallcaps">Gajus Petronius</span> (–66). <em>Satyricon</em>.
+          </li>
+        </ul>
+        <h2 id="medeltiden">
+          Medeltiden
+        </h2>
+        <ul>
+          <li>
+            <span class="smallcaps">Mohammad</span> (c:a 570–632). <em>Koranen</em> (610–632).
+          </li>
+          <li>
+            <em>Tusen och en natt</em> (800–talet).
+          </li>
+          <li>
+            <em>Tristan och Isolde</em>.
+          </li>
+          <li>Kristna <em>helgonlegender</em>.
+          </li>
+          <li>
+            <span class="smallcaps">Marco Polo</span> (1254–1324). <em>Marco Polos resor</em> (c:a 1300).
+          </li>
+          <li>
+            <span class="smallcaps">Dante Alighieri</span> (1265–1321). <em>Den gudomliga komedien</em> (1320).
+          </li>
+          <li>
+            <span class="smallcaps">Boccaccio</span> (1313–1375). <em>Decamerone</em> (1353).
+          </li>
+          <li>
+            <span class="smallcaps">Christine De Pisan</span> (c:a 1364–1430).
+          </li>
+        </ul>
+        <h2 id="nordisk-forntid-och-medeltid">
+          Nordisk forntid och medeltid
+        </h2>
+        <ul>
+          <li>
+            <em>Hávamál</em> (c:a 900).
+          </li>
+          <li>
+            <em>Landnamabok</em> (1200–tal).
+          </li>
+          <li>
+            <em>Njals saga</em> och andra isländska sagor (1200–tal)
+          </li>
+          <li>
+            <span class="smallcaps">Snorre Sturlason</span> (1179–1241). <em>Snorres Edda</em> (c:a 1220).
+          </li>
+          <li>
+            <em>Äldre Västgötalagen</em> (1200–tal), <em>Östgötalagen</em>, <em>Dalalagen</em>.
+          </li>
+          <li>
+            <span class="smallcaps">Den heliga Birgitta</span> (1303–1373). <em>Himmelska uppenbarelser</em>.
+          </li>
+        </ul>
+        <h2 id="från-renässans-till-frankklassicism">
+          Från renässans till frankklassicism
+        </h2>
+        <ul>
+          <li>
+            <span class="smallcaps">Thomas Mores</span> (1478–1535). <em>Utopia</em> (1516)
+          </li>
+          <li>
+            <span class="smallcaps">François Rabelais</span> (1494–1553). <em>Den store Gargantuas förskräckliga leverne</em> (1534)
+          </li>
+          <li>
+            <span class="smallcaps">Miguel de Cervantes</span> (1547–1616). <em>Don Quijote</em> (1605).
+          </li>
+          <li>
+            <span class="smallcaps">William Shakespeare</span> (1563–1616). <em>Romeo och Julia</em>, <em>Hamlet</em>, <em>Othello,</em> <em>Macbeth</em>, <em>Trettondagsafton,</em> <em>En midsommarnattsdröm</em>.
+          </li>
+          <li>
+            <span class="smallcaps">Tommaso Campanella</span> (1568–1639). <em>Solstaten</em> (1623).
+          </li>
+          <li>
+            <span class="smallcaps">Molière</span> (1622–1673). <em>Misantropen</em> (1666), <em>Den girige</em> (1668).
+          </li>
+        </ul>
+        <h2 id="svensk-litteratur-15001700">
+          Svensk litteratur 1500–1700
+        </h2>
+        <ul>
+          <li>
+            <em>Gustav Vasas Bibel</em> (1541).
+          </li>
+          <li>
+            <span class="smallcaps">Johannes Magnus</span> (1488–1544).
+          </li>
+          <li>
+            <span class="smallcaps">Olaus Magnus</span> (1490–1557). <em>Historien om de nordiska folken</em> (1555).
+          </li>
+          <li>
+            <span class="smallcaps">Agneta Horn</span> (1629–1672). <em>Agneta Horns Leverne</em> (c:a 1650).
+          </li>
+          <li>
+            <span class="smallcaps">Georg Stiernhielm</span> (1598–1672). <em>Herkules</em> (1658).
+          </li>
+        </ul>
+        <h2 id="upplysningen">
+          Upplysningen
+        </h2>
+        <ul>
+          <li>
+            <span class="smallcaps">John Locke</span> (1632–1704).
+          </li>
+          <li>
+            <span class="smallcaps">Daniel Defoe</span> (1660–1671). Lovsjunger den förnuftiga människan i <em>Robinson Crusoe</em> (1719).
+          </li>
+          <li>
+            <span class="smallcaps">Jonathan Swift</span> (1667–1745). Satirisk samhällskritik. <em>Ett anspråkslöst förslag</em> (1729), <em>Gullivers resor</em> (1726).
+          </li>
+          <li>
+            <span class="smallcaps">François Voltaire</span> (1694–1778). Kritik av förnuftet, skriven vid 65 års ålder i <em>Candide</em> (1759).
+          </li>
+          <li>
+            <span class="smallcaps">Jean-Jacques Rosseau</span> (1712–1778). Om barnuppfostran i <em>Emile</em> (1762).
+          </li>
+          <li>
+            <span class="smallcaps">Denis Diderot</span> (1713–1784). Ville samla allt mänskligt vetande i <em>Den stora Encyclopedien</em> (påbörjades 1751).
+          </li>
+          <li>
+            <span class="smallcaps">Mary Wollstonecraft</span> (1759–1797). <em>Försvar för kvinnans rättigheter</em> (1792).
+          </li>
+        </ul>
+        <h2 id="svensk-1700talslitteratur">
+          Svensk 1700–talslitteratur
+        </h2>
+        <ul>
+          <li>
+            <span class="smallcaps">Carl von Linné</span> (1707–1778). <em>Linnés Lappländska resa</em> (1732).
+          </li>
+          <li>
+            <span class="smallcaps">Olof von Dalin</span> (1708–1763). <em>Den Svenska Argus</em> (1732).
+          </li>
+          <li>
+            <span class="smallcaps">Carl Michael Bellman</span> (1740–1795). <em>Fredmans epistlar</em> (1790), <em>Fredmans sånger</em> (1791).
+          </li>
+          <li>
+            <span class="smallcaps">Johan Henric Kjellgren</span> (1751–1795). <em>Man äger ej snille för det man är galen</em> (1787), <em>Ur dumboms leverne</em> (1791).
+          </li>
+          <li>
+            <span class="smallcaps">Anna Maria Lenngren</span> (1754–1817). <em>Porträtterne</em> (dikt).
+          </li>
+        </ul>
+        <h2 id="från-romantik-till-realism">
+          Från romantik till realism
+        </h2>
+        <h3 id="romantik-sent-1700-till-början-1800">
+          Romantik (sent 1700 till början 1800)
+        </h3>
+        <ul>
+          <li>
+            <span class="smallcaps">Johann Wolfgang von Goethe</span> (1749–1832). <em>Den unge Werthers lidanden</em> (1774).
+          </li>
+          <li>
+            <span class="smallcaps">Friedrich Hölderlin</span> (1770–1843).
+          </li>
+          <li>
+            <span class="smallcaps">William Wordsworth</span> (1770–1850). Poet.
+          </li>
+          <li>
+            <span class="smallcaps">Thomas de Quincey</span> (1785–1859). <em>En opieätares bekännelser</em> (självbiografi, 1822).
+          </li>
+          <li>
+            <span class="smallcaps">Jacob och Wilhelm Grimm</span> (1785–1863, 1786–1859) <em>Bröderna Grimms sagor</em> (1812).
+          </li>
+          <li>
+            <span class="smallcaps">John Keats</span> (1795–1821). Poet.
+          </li>
+          <li>
+            <span class="smallcaps">Mary Shelley</span> (1797–1851). <em>Frankenstein</em> (1818).
+          </li>
+          <li>
+            <span class="smallcaps">H C Andersen</span> (1805–1875). <em>Kejsarens nya kläder</em> (1837), <em>Prinsessan på ärten</em> (1835), <em>Den fula ankungen</em> (1844).
+          </li>
+          <li>
+            <span class="smallcaps">Edgar Allan Poe</span> (1809–1849). <em>Den svarta katten</em> (1843), <em>Morden på Rue Morgue</em> (1841). Skräck.
+          </li>
+        </ul>
+        <h3 id="realism-1800tal">
+          Realism (1800–tal)
+        </h3>
+        <ul>
+          <li>
+            <span class="smallcaps">Honoré de Balzac</span> (1799–1850). Om Paris mörkare sidor. Extremt produktiv. <em>Eugenie Grandet</em> (1833), <em>Pappa Goriot</em> (1835), <em>Förlorade illusioner</em> (1837–43).
+          </li>
+          <li>
+            <span class="smallcaps">Alexandre Dumas</span> (1802–1870). Kallad “följetongsfursten”. <em>De tre musketörerna</em> (1844).
+          </li>
+          <li>
+            <span class="smallcaps">Charles Dickens</span> (1812–1870). Samhällskritik. Olyckliga barn. <em>Oliver Twist</em> (1839), <em>David Copperfield</em> (1850).
+          </li>
+          <li>
+            <span class="smallcaps">Emile Zola</span> (1840–1902). Naturalism. Samhällskritik. <em>Thérèse Raquin</em> (1867), <em>Gruvstrejken</em> (1885).
+          </li>
+        </ul>
+        <h2 id="svensk-1800talslitteratur">
+          Svensk 1800–talslitteratur
+        </h2>
+        <ul>
+          <li>
+            <span class="smallcaps">Esaias Tegnér</span> (1782–1846). Romantik. Götiska förbundet. <em>Frithiofs Saga</em> (1820), <em>Det eviga</em> (dikt).
+          </li>
+          <li>
+            <span class="smallcaps">Erik Gustaf Geijer</span> (1783–1847). Romantik. Götiska förbundet. <em>Vikingen</em> (1811).
+          </li>
+          <li>
+            <span class="smallcaps">Carl Jonas Love Almqvist</span> (1792–1866). Romantik, senare realism. <em>Drottningens juvelsmycke</em> (1834), <em>Det går an</em> (1939).
+          </li>
+          <li>
+            <span class="smallcaps">Erik Johan Stagnelius</span> (1793–1823). Romantik. <em>Till förruttnelsen</em> (c:a 1818).
+          </li>
+          <li>
+            <span class="smallcaps">August Strindberg</span> (1849–1912) Åttiotalist. <em>Röda rummet</em> (1879), <em>Giftas</em> (1884), <em>Hemsöborna</em> (1887), <em>Fröken Julie (drama, 1889)</em>, <em>Ett drömspel</em> (drama, 1901).
+          </li>
+          <li>
+            <span class="smallcaps">Victoria Benedictsson</span> (1850–1888). <em>Pengar</em> (1885).
+          </li>
+          <li>
+            <span class="smallcaps">Erik Axel Karlfeldt</span> (1864–1931). Nittiotalist.
+          </li>
+          <li>
+            <span class="smallcaps">Selma Lagerlöf</span> (1858–1940). Romantiskt lagd. Tema kärlekens kraft. <em>Gösta Berlings saga</em> (1891), <em>Nils Holgerssons underbara resa genom Sverige</em> (1907), <em>Kejsarn av Portugallien</em> (1914).
+          </li>
+          <li>
+            <span class="smallcaps">Verner von Heidenstam</span> (1859–1940). Nittiotalist.
+          </li>
+          <li>
+            <span class="smallcaps">Gustaf Fröding</span> (1860–1911). Nittiotalist. <em>Gitarr och dragharmonika</em> (1891), <em>Stänk och flikar</em> (1896).
+          </li>
+        </ul>
+        <h2 id="modernismen">
+          Modernismen
+        </h2>
+        <ul>
+          <li>
+            <span class="smallcaps">Franz Kafka</span> (1883–1924). <em>Förvandlingen (1915)</em>, <em>Processen</em> (1925).
+          </li>
+          <li>
+            <span class="smallcaps">D H Lawrence</span> (1885–1920). <em>Lady Chatterleys älskare</em> (1928).
+          </li>
+          <li>
+            <span class="smallcaps">T S Eliot</span> (1888–1965). <em>De ihåliga männen</em> (dikt).
+          </li>
+          <li>
+            <span class="smallcaps">Vladimir Malakovskij</span> (1893–1930). Futurist.
+          </li>
+          <li>
+            <span class="smallcaps">André Breton</span> (1896–1966) Surrealist. <em>Den vithåriga revolvern</em> (1932).
+          </li>
+          <li>
+            <span class="smallcaps">Pär Lagerkvist</span> (1891–1974). Stora frågor: Har livet mening? Finns Gud? Varför ondska? Enkelt språk. <em>Ångest</em> (1916).
+          </li>
+          <li>
+            <span class="smallcaps">Edith Södergran</span> (1892–1923). Livslust. Först i Sverige att skriva katalogstil (= varje rad inleds med samma ord).
+          </li>
+          <li>
+            <span class="smallcaps">Karin Boye</span> (1900–1941). Från dikter med framtidstro sent 1920–tal till dystopi vid andra världskriget början. <em>Kallocain</em> (1940).
+          </li>
+          <li>
+            <span class="smallcaps">Gunnar Ekelöf</span> (1907–1968). Fyrtiotalist. Språkligt avancerad. <em>sent på jorden</em> (1935).
+          </li>
+          <li>
+            <span class="smallcaps">Erik Lindegren</span> (1910–1968). Fyrtiotalist. Djärvt bildspråk. Om splittring och vanmakt i <em>mannen utan väg</em> (1942).
+          </li>
+          <li>
+            <span class="smallcaps">Werner Aspenström</span> (1918–1997). Fyrtiotalist, men mer verklighetsnära. Om det märkvärdiga i enkelheten i <em>Du och jag världen (dikt)</em>.
+          </li>
+        </ul>
+        <h2 id="svensk-arbetarlitteratur">
+          Svensk arbetarlitteratur
+        </h2>
+        <ul>
+          <li>
+            <span class="smallcaps">Moa Martinson</span> (1890-1964). Om kvinnors kamp för ett värdigt liv. <em>Mor gifter sig</em> (1936).
+          </li>
+          <li>
+            <span class="smallcaps">Jan Fridegård</span> (1897-1968). <em>Jag, Lars Hård</em> (1935).
+          </li>
+          <li>
+            <span class="smallcaps">Vilhelm Moberg</span> (1898–1973). <em>Utvandrarna</em> (1939), <em>Din stund på jorden</em> (1963).
+          </li>
+          <li>
+            <span class="smallcaps">Ivar Lo-Johansson</span> (1901–1990). <em>Bara en mor</em> (1939).
+          </li>
+        </ul>
+        <h2 id="krigens-1900tal">
+          Krigens 1900–tal
+        </h2>
+        <ul>
+          <li>
+            <span class="smallcaps">Erich Maria Remarque</span> (1898–1970). <em>På västfronten intet nytt</em> (1929).
+          </li>
+          <li>
+            <span class="smallcaps">Ernest Hemingway</span> (1899–1961). <em>Farväl till vapnen</em> (1929), <em>Den gamle och havet</em> (1952).
+          </li>
+          <li>
+            <span class="smallcaps">Dalton Trumbo</span> (1905–1976). <em>Johnny var en ung soldat</em> (1939).
+          </li>
+          <li>
+            <span class="smallcaps">Jean-Paul Sartre</span> (1905–1980). Existentialism. <em>Muren</em> (1939).
+          </li>
+          <li>
+            <span class="smallcaps">Primo Levi</span> (1919–1987). <em>Är detta en människa?</em> (1947).
+          </li>
+          <li>
+            <span class="smallcaps">Elie Wiesel</span> (1928–2016). <em>Natten</em> (1955).
+          </li>
+        </ul>
+        <h2 id="svenska-vispoeter">
+          Svenska vispoeter
+        </h2>
+        <ul>
+          <li>
+            <span class="smallcaps">Dan Andersson</span> (1888–1920). Svenskt vemod. Naturnära, ofta religös ton. Arbetarrörelsens vispoet.
+          </li>
+          <li>
+            <span class="smallcaps">Nils Ferlin</span> (1890–1961). Frän, bitande humor. Även sorg. Tog parti för de i samhällets utkanter.
+          </li>
+          <li>
+            <span class="smallcaps">Evert Taube</span> (1890–1976). Levde till sjöss som ung. Svensk sommar. Lättsamt om livets glädjeämnen, men även finstämda kärleksvisor.
+          </li>
+          <li>
+            <span class="smallcaps">Cornelis Vreeswijk</span> (1937–1987). Fina ballader och oförskämda låtar, ofta uppbyggda som små berättelser. Liksom Ferlin med sympati för de på botten.
+          </li>
+        </ul>
+        <h2 id="ungdomsuppror-och-kvinnorörelse">
+          Ungdomsuppror och kvinnorörelse
+        </h2>
+        <ul>
+          <li>
+            <span class="smallcaps">J D Salinger</span> (1919–2010). <em>The Catcher in the Rye (Räddaren i nöden)</em> (1951).
+          </li>
+          <li>
+            <span class="smallcaps">Jack Kerouac</span> (1922–1969). <em>On the Road (På drift)</em> (1957).
+          </li>
+          <li>
+            <span class="smallcaps">Leif Panduro</span> (1923–1977). <em>Skit i traditionerna</em> (1958).
+          </li>
+          <li>
+            <span class="smallcaps">Kerstin Thorvall</span> (1925–2010).
+          </li>
+          <li>
+            <span class="smallcaps">Inger Alfvén</span> (1940–). <em>Dotter till en dotter</em> (1977), <em>s/y Glädjen</em> (1979).
+          </li>
+          <li>
+            <span class="smallcaps">Märta Tikkanen</span> (1935–). <em>Män kan inte våldtas</em> (1975), <em>Århundradets kärlekssaga</em> (1978).
+          </li>
+          <li>
+            <span class="smallcaps">Gerd Brantenberg</span> (1941–). <em>Egalias döttrar</em> (1977).
+          </li>
+          <li>
+            <span class="smallcaps">Suzanne Brøgger</span> (1944–). <em>Fräls oss ifrån kärleken</em> (1973), <em>Crème Fraîche</em> (1978).
+          </li>
+          <li>
+            <span class="smallcaps">Ulf Lundell</span> (1949–). <em>Jack</em> (1973).
+          </li>
+        </ul>
+        <h2 id="från-fogelström-till-gardell">
+          Från Fogelström till Gardell
+        </h2>
+        <ul>
+          <li>
+            <span class="smallcaps">Per Anders Fogelström</span> (1917–1998). <em>Stadserien</em> (1960–68), <em>Barnserien</em> (1981–87).
+          </li>
+          <li>
+            <span class="smallcaps">Sara Lidman</span> (1923–2004). <em>Jernbanan (serie)</em> (1977–99).
+          </li>
+          <li>
+            <span class="smallcaps">Sven Delblanc</span> (1931–1992). <em>Hedebysviten (serie)</em> (1970–76).
+          </li>
+          <li>
+            <span class="smallcaps">Marianne Fredriksson</span> (1927–2007). <em>Paradisets barn (serie)</em> (1980–85), <em>Den som vandrar om natten…</em> (1988).
+          </li>
+          <li>
+            <span class="smallcaps">Jan Myrdal</span> (1927–). <em>Resa till Afghanistan</em> (1960), <em>Sidenvägen</em> (1977), <em>Indien väntar</em> (1980), <em>Barndom</em> (1982), <em>En annan värld</em> (1984), <em>Tolv på det trettonde</em> (1989).
+          </li>
+          <li>
+            <span class="smallcaps">Kerstin Ekman</span> (1933–). <em>Trettio meter mord</em> (1959), <em>Katrineholmsromanerna (serie)</em> (1974–83), <em>Hunden</em> (1986).
+          </li>
+          <li>
+            <span class="smallcaps">P C Jersild</span> (1935–). <em>Barnens ö</em> (1976), <em>Babels hus</em> (1978), <em>En levande själ</em> (1980), <em>Efter floden</em> (1982).
+          </li>
+          <li>
+            <span class="smallcaps">Torgny Lindgren</span> (1938–2017). <em>Ormens väg på hälleberget</em> (1982), <em>Bat Seba</em> (1984).
+          </li>
+          <li>
+            <span class="smallcaps">Bodil Malmsten</span> (1944–2016). <em>Paddan & branden</em> (1987), <em>Nåd & onåd — idioternas bok</em> (1989).
+          </li>
+          <li>(<span class="smallcaps">Salman Rushdie</span> (1947–). <em>The Satanic Verses (Satansverserna)</em> (1988).)
+          </li>
+          <li>
+            <span class="smallcaps">Kristina Lugn</span> (1948–2020). <em>Döda honom!</em> (1978), <em>om ni hör ett skott…</em> (1979), <em>Percy Wennerfors</em> (1982).
+          </li>
+          <li>
+            <span class="smallcaps">Jonas Gardell</span> (1963–). <em>Vill gå hem</em> (1988), <em>Fru Björks öden och äventyr</em> (1990).
+          </li>
+        </ul>
+        <h2 id="populärlitteratur">
+          Populärlitteratur
+        </h2>
+        <h3 id="romaner-om-brott">
+          Romaner om brott
+        </h3>
+        <ul>
+          <li>
+            <span class="smallcaps">Edgar Allan Poe</span> (1809–1849).
+          </li>
+          <li>
+            <span class="smallcaps">Arthur Conan Doyle</span> (1859–1930). <em>Baskervilles hund</em> (1902).
+          </li>
+          <li>
+            <span class="smallcaps">Raymond Chandler</span> (1888–1958). <em>Den lilla systern</em> (1959), <em>Långt farväl</em> (1953).
+          </li>
+          <li>
+            <span class="smallcaps">Agatha Christie</span> (1890–1976). <em>Dolken från Tunis</em> (1926). <em>Tio små negerpojkar</em> (1939).
+          </li>
+          <li>
+            <span class="smallcaps">Georges Simenon</span> (1903–1989). <em>Mannen som såg tågen gå förbi</em> (1938).
+          </li>
+          <li>
+            <span class="smallcaps">P D James</span> (1920–2014), <span class="smallcaps">Ruth Rendell</span> (1930–2015), <span class="smallcaps">Margaret Yorke</span> (1924–2012).
+          </li>
+          <li>
+            <span class="smallcaps">Patricia Highsmith</span> (1921–1995). <em>En man med många talanger</em> (1955).
+          </li>
+          <li>
+            <span class="smallcaps">Ed McBain</span> (1926–2005).
+          </li>
+          <li>
+            <span class="smallcaps">Maj Sjöwall & Per Wahlöö</span> (1935–2020, 1926–1975). <em>Den skrattande polisen</em> (1968) och de andra böckerna om Martin Beck.
+          </li>
+          <li>
+            <span class="smallcaps">John Le Carré</span> (1931–). <em>Spionen som kom in från kylan</em> (1963), <em>Ryska huset</em> (1989).
+          </li>
+          <li>
+            <span class="smallcaps">Frederick Forsyth</span> (1938). <em>Schakalen</em> (1970).
+          </li>
+          <li>
+            <span class="smallcaps">Jan Guillou</span> (1944–). Böckerna om Carl Hamilton (1986–1995).
+          </li>
+          <li>
+            <span class="smallcaps">Leif G W Persson</span> (1945–). <em>Grisfesten (trilogi)</em> (1978–1982).
+          </li>
+        </ul>
+        <h3 id="skräckromaner">
+          Skräckromaner
+        </h3>
+        <ul>
+          <li>
+            <span class="smallcaps">Edgar Allan Poe</span> (1809–1949).
+          </li>
+          <li>
+            <span class="smallcaps">Mary Shelley</span> (1797–1851). <em>Frankensteins monster</em> (1818).
+          </li>
+          <li>
+            <span class="smallcaps">Bram Stoker</span> (1847–1912). <em>Dracula</em> (1897).
+          </li>
+          <li>
+            <span class="smallcaps">R L Stevenson</span> (1850–1894). <em>Dr Jekyll och Mr Hyde</em> (1886).
+          </li>
+          <li>
+            <span class="smallcaps">Stephen King</span> (1947–). <em>Carrie</em> (1974), <em>Lida</em> (1987).
+          </li>
+        </ul>
+        <h3 id="science-fiction">
+          Science fiction
+        </h3>
+        <ul>
+          <li>
+            <span class="smallcaps">Jules Verne</span> (1828–1905). <em>En världsomsegling under havet</em> (1870), <em>En resa till månen</em> (1865).
+          </li>
+          <li>
+            <span class="smallcaps">H G Wells</span> (1866–1946). <em>Världarnas krig</em> (1898).
+          </li>
+          <li>
+            <span class="smallcaps">Isaac Asimov</span> (1920–1992). <em>Stiftelsetrilogin</em> (1951–1953).
+          </li>
+          <li>
+            <span class="smallcaps">Ray Bradbury</span> (1920–2012). <em>Invasion på Mars</em> (1950).
+          </li>
+          <li>
+            <span class="smallcaps">Douglas Adams</span> (1952–2001). <em>Liftarens guide till galaxen</em> (1979–1992).
+          </li>
+          <li>
+            <span class="smallcaps">Lars Gustafsson</span> (1936–2016). <em>Det sällsamma djuret från Norr och andra Science Fiction-berättelser</em> (1989).
+          </li>
+        </ul>
+        <h3 id="fantasy">
+          Fantasy
+        </h3>
+        <ul>
+          <li>
+            <span class="smallcaps">L Frank Baum</span> (1856–1919).
+          </li>
+          <li>
+            <span class="smallcaps">J R R Tolkien</span> (1892–1973). <em>Sagan om ringen (trilogi)</em> (1954–1055).
+          </li>
+          <li>
+            <span class="smallcaps">C S Lewis</span> (1898–1963).
+          </li>
+          <li>
+            <span class="smallcaps">Astrid Lindgren</span> (1907–2002).
+          </li>
+          <li>
+            <span class="smallcaps">Ursula K Le Guin</span> (1929–2018). <em>Trollkarlen från Övärlden (trilogi)</em> (1968–1972).
+          </li>
+          <li>
+            <span class="smallcaps">L G Alexander</span> (1932–2002).
+          </li>
+          <li>
+            <span class="smallcaps">Jean M Auel</span> (1936–). <em>Grottbjörnens folk (serie)</em> (1980–2011).
+          </li>
+        </ul>
+        <h3 id="flärd-lidelse-njutning">
+          Flärd, Lidelse, Njutning
+        </h3>
+        <ul>
+          <li>
+            <span class="smallcaps">Judith Kranz</span> (1928–2019). <em>Scruples</em> (1978).
+          </li>
+          <li>
+            <span class="smallcaps">Jackie Collins</span> (1937–2015).
+          </li>
+        </ul>
+      </article>
+    </main>
+    <footer>
+      Copyright 2025-2026. Licens: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC&nbsp;BY‑NC‑SA&nbsp;4.0</a>. <a href="/index.xml">RSS-flöde</a>.
+    </footer>
+  </body>
+</html>

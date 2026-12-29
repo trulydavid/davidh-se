@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>
+      Agneta Horns leverne av Agneta Horn | David H
+    </title>
+    <meta name="author" content="David Högberg">
+    <meta name="description" content="Agneta Horns lefverne är 1600–talskvinnan Agneta Horns återfunna memoarer. De gavs ut 1908, med tillägg av Sigrid Leijonhufvud.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="alternate" type="application/rss+xml" href="https://davidh.se/index.xml" title="David H">
+    <link rel="sitemap" type="application/xml" href="https://davidh.se/sitemap.xml">
+    <style>
+    /* https://www.joshwcomeau.com/css/custom-css-reset/ */
+    *,
+    *::before,
+    *::after {
+    box-sizing: border-box;
+    }
+
+    * {
+    margin: 0;
+    padding: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+    }
+
+    body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    }
+
+    img,
+    picture,
+    video,
+    canvas,
+    svg {
+    display: block;
+    max-width: 100%;
+    }
+
+    input,
+    button,
+    textarea,
+    select {
+    font: inherit;
+    }
+
+    p,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    overflow-wrap: break-word;
+    }
+
+    p {
+    text-wrap: pretty;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    text-wrap: pretty;
+    }
+
+    /*
+    Layout
+    */
+
+    body {
+    font-family: 'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
+    /* font-family: 'Iowan Old Style'; */
+    /* font-family: system-ui, sans-serif; */
+    padding: 0 10px;
+    }
+
+    h2,
+    h3 {
+    /* font-family: Rockwell, 'Rockwell Nova', 'Roboto Slab', 'DejaVu Serif', 'Sitka Small', serif;  */
+    }
+
+    header {
+    max-width: 700px;
+    margin: 40px auto 25px auto;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+
+    .logo {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+        line-height: 1;
+    }
+
+    .main-nav {
+        grid-column: 1 / 3;
+        grid-row: 2 / 2;
+        justify-self: start;
+    }
+
+    .color-and-lang-nav {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+        justify-self: end;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+
+        select {
+            padding: 0 5px;
+        }
+
+        .lang-sel {
+            border-left: 1px solid #ccc;
+            margin-left: 10px;
+            padding-left: 10px;
+            display: flex;
+            gap: 7px;
+        }
+    }
+    }
+
+    @media screen and (width <=500px) {
+    header {
+        margin-top: 15px;
+        grid-template-rows: 1fr 1f 1fr;
+        grid-template-columns: 1fr;
+        gap: 10px;
+
+        .logo {
+            grid-column: 1 / 1;
+            grid-row: 2 / 3;
+        }
+
+        .main-nav {
+            grid-column: 1 / 1;
+            grid-row: 3 / 4;
+        }
+
+        .color-and-lang-nav {
+            grid-column: 1 / 1;
+            grid-row: 1 / 2;
+        }
+    }
+    }
+
+    main {
+    margin: 50px auto 0 auto;
+    max-width: 700px;
+    }
+
+    footer {
+    margin: 75px auto 25px auto;
+    max-width: 700px;
+    }
+
+    /*
+    Colors
+    */
+
+    html {
+    --light: #fefefe;
+    --dark: rgb(28, 27, 34);
+    --less-dark: #333;
+    --less-light: #ccc;
+    --link-light: #8D1C16;
+    --link-dark: #E3564F;
+
+    --text-color: light-dark(var(--dark), var(--light));
+    --muted-text-color: light-dark(var(--less-dark), var(--less-light));
+    --link-color: light-dark(var(--link-light), var(--link-dark));
+    }
+
+    body {
+    background: light-dark(var(--light), var(--dark));
+    color: var(--text-color);
+    }
+
+
+    /*
+    Text
+    */
+
+    h1 {
+    font-size: 2rem;
+    line-height: 1.4;
+    }
+
+    h2 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+    margin: 1.8rem 0 1rem 0;
+
+    &.section {
+        font-weight: normal;
+    }
+    }
+
+    h3 {
+    font-size: 1.1rem;
+    line-height: 1.3;
+    margin: 1.4rem 0 0.6rem 0;
+    }
+
+    h3+p {
+    margin-top: 0.8rem;
+    }
+
+    p {
+    margin: 1rem 0;
+    }
+
+    a {
+    color: var(--link-color);
+
+    &:hover {
+        color: inherit;
+        text-decoration: underline;
+    }
+
+    &[href^='http']:after {
+        content: '↗';
+        margin-left: 5px;
+        color: rgb(from var(--text-color) r g b / 0.5);
+        /* Removes underline (in some browsers?) */
+        display: inline-block;
+    }
+    }
+
+    time {
+    color: var(--muted-text-color);
+    }
+
+    .smallcaps {
+    font-variant-caps: small-caps;
+    }
+
+    /*
+    Common elements
+    */
+
+    li {
+    margin: 5px 0;
+    }
+
+    .posts {
+    list-style: none;
+
+    li {
+        display: flex;
+        align-items: baseline;
+        gap: 0.5rem;
+    }
+
+    time {
+        font-size: 0.8rem;
+        min-width: 7em;
+        max-width: 7em;
+        text-align: right;
+        margin: 0;
+    }
+    }
+
+    @media screen and (width <=600px) {
+    .posts {
+        li {
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        time {
+            display: block;
+            text-align: left;
+        }
+    }
+    }
+
+    /*
+    Header
+    */
+
+    header {
+    &>a {
+        font-size: 1.2rem;
+        text-decoration: none;
+        color: inherit;
+        font-weight: 500;
+    }
+
+    div {
+        font-size: 0.8rem;
+    }
+
+    label {
+        color: var(--muted-text-color);
+    }
+
+    .lang-sel {
+        list-style: none;
+    }
+    }
+
+    nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    }
+
+    /*
+    Footer
+    */
+
+    footer {
+    font-size: 0.9rem;
+    color: var(--muted-text-color);
+    text-align: center;
+    }
+
+    /*
+    Front page
+    */
+
+    .latest-post {
+    margin: 15px 0;
+
+    time {
+        font-size: 0.9rem;
+    }
+
+    time,
+    p {
+        margin: 5px 0;
+    }
+
+    .summary {
+        font-weight: normal;
+    }
+    }
+
+    /*
+    Article
+    */
+
+    .summary {
+    font-weight: 600;
+    }
+
+    img {
+    height: auto;
+    }
+
+    time {
+    display: block;
+    margin: 1rem 0;
+    color: light-dark(var(--less-dark), var(--less-light));
+    }
+
+    hr {
+    border: 1px solid #999;
+    border-width: 1px 0 0;
+    width: 75%;
+    margin: 35px auto;
+    }
+
+    figure {
+    margin: 1rem 0;
+
+    a {
+        display: block;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+        padding: 10px;
+
+        &:hover {
+            border-color: rgb(from var(--text-color) r g b / 1);
+        }
+    }
+
+    iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        display: block;
+        padding: 10px;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+    }
+
+    figcaption {
+        font-size: 0.9rem;
+        text-align: center;
+        margin: 10px 0 1.5rem;
+    }
+    }
+
+    figure.small {
+    max-width: 400px;
+    margin: 0 auto;
+    }
+
+    blockquote {
+    padding-left: 35px;
+    font-style: italic;
+    font-size: 18px;
+    margin: 25px 0;
+
+    .note {
+        font-size: 14px;
+        font-style: normal;
+    }
+
+    footer {
+        text-align: right;
+        font-style: normal;
+        font-size: 14px;
+        padding-right: 15px;
+        margin-top: -15px;
+    }
+    }
+
+    article {
+
+    ul,
+    ol {
+        margin: 25px 0;
+        padding-left: 35px;
+    }
+    }
+
+    @media screen and (width > 600px) {
+    .two-col {
+        display: flex;
+        gap: 15px;
+        flex-direction: row;
+        align-items: top;
+
+        figure {
+            margin: 0;
+
+            a {
+                padding: 5px;
+            }
+        }
+
+        &>:first-child {
+            max-width: 200px;
+        }
+
+        p:first-child {
+            margin-top: 0;
+        }
+    }
+    }
+    </style>
+    <script>
+    const colorMeta = document.querySelector('meta[name="color-scheme"]');
+    function setColorMode(mode) {
+      colorMeta.setAttribute('content', mode);
+      localStorage.setItem('mode', mode);
+    }
+    addEventListener("DOMContentLoaded", function () {
+      if (mode = localStorage.getItem('mode')) {
+        document.getElementById('color-mode').value = mode
+        setColorMode(mode);
+      }
+    });
+    </script>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="/">David H</a>
+      <nav class="main-nav">
+        <ul>
+          <li>
+            <a href="/">Hem</a>
+          </li>
+          <li>
+            <a href="/arkiv/">Arkiv</a>
+          </li>
+          <li>
+            <a href="/om/">Om</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="color-and-lang-nav">
+        <label for="color-mode">Färgschema</label> <select id="color-mode" onchange="setColorMode(this.value)">
+          <option value="light dark">
+            Auto
+          </option>
+          <option value="light">
+            Ljust
+          </option>
+          <option value="dark">
+            Mörkt
+          </option>
+        </select>
+      </div>
+    </header>
+    <main>
+      <article>
+        <h1>
+          Agneta Horns leverne av Agneta Horn
+        </h1><time datetime="2020-10-07T00:00:00+02:00">7 oktober 2020</time>
+        <div class="summary">
+          <p>
+            <em>Agneta Horns lefverne</em> är 1600–talskvinnan Agneta Horns återfunna memoarer. De gavs ut 1908, med tillägg av <em>Sigrid Leijonhufvud</em>.
+          </p>
+        </div>
+        <p>
+          Agneta Horn föddes i Riga sommaren 1629. Hennes far <em>Gustaf Horn</em> var överbefälhavare, och hennes mor <em>Kristina Oxenstierna</em> hade följt sin make ut i fält. Detta var alltså under Sverige stormaktstid och mitt under det 30-åriga kriget. Agneta var dotterdotter till riksrådet <em>Axel Oxenstierna</em>, som i sin position som rikskansler i princip var Sveriges regent fram tills drottning Kristina blev myndig.
+        </p>
+        <p>
+          Agnetas egen titel på sitt verk är betydligt längre:
+        </p>
+        <blockquote>
+          <p>
+            Beskrivning över min elända och mycket vedervärdiga vandrings tid samt alla mina mycket stora olyckor och hjärtans hårda sorger och vedervärdighet som mig därunder hopetals har mött alltifrån min första barndom, och hur Gud alltid har hjälpt mig med ett gott tålamod igenomgå alla mina vedervärdigheter.
+          </p>
+        </blockquote>
+        <p>
+          Hon tycker alltså själv att hennes liv har varit kämpigt. Och det verkar stämma rätt bra. Hon får en hård uppväxt, trots sin fina börd. Blott två år gammal dör hennes mor i pesten, och efter barnpigornas vanvård som följde, dör även hennes yngre bror. Hennes far blir tillfångatagen i kriget, varpå Agneta hamnar hos sin stränga styvfaster, som hon inte alls gillar. Vid 13 år ålder friges hennes far, och hon får det lite bättre.
+        </p>
+        <p>
+          Agneta verkar ha varit ett livfullt barn med stark vilja, och var nog inte alltid så lätt att ta hand om. Redan tidigt lovas hon bort till <em>Erik Sparre</em>, som hon avskyr. Det verkar som att hon framförallt inte står ut med hans vekhet — hon vill ha en stark man, en riktig man. Till slut får hon också som hon vill, och gifter sig av kärlek med soldaten <em>Lars Cruus</em>.
+        </p>
+        <p>
+          Snart efter giftermålet, väntande sitt första barn, och mot familjens inrådan, följer hon sin make ut i fält. Hon vill inte lämna honom, och ser det som sin plikt att stå honom vid. De blir i kriget i dryga året, innan de återvänder till sitt nya hem, makens gods <em>Sätuna</em>, strax norr om Uppsala. Agneta föder sitt första barn under tiden i fält.
+        </p>
+        <p>
+          Efter återkomsten till Sverige blir Agnetas anteckningar sparsamma. Hon föder ytterligare fyra barn, varav två överlever. Några år senare blir maken återigen nedkallad till Tyskland, och återigen följer Agneta med.
+        </p>
+        <p>
+          Här slutar Agnetas egna berättande, och resten av hennes liv redogörs i ett tillägg av Sigrid Leijonhufvud.
+        </p>
+        <p>
+          Andra gången går det inte lika bra nere i Tyskland: efter en tid i fält dör maken i sjukdom. Det är naturligtvis ett hårt slag mot Agneta, som då bara är 26 år gammal. Hon återvänder till Sverige, där hon lever resten av sitt liv, tar hand om barnen och sina gods. Tidens vana till trots väljer hon att inte gifta om sig, och förblir änka tills hon dör i sjukdom, 42 år gammal — alla de slitsamma åren i fält hade förmodligen tärt på hennes hälsa.
+        </p>
+        <p>
+          Och där slutar berättelsen. I ytterligare ett tillägg samlas kommentarer, bakgrundsinformation, och utvalda brev, som ger lite mer insikt i Agneta och personerna kring henne.
+        </p>
+        <p>
+          Bilden som träder fram är av en viljestark kvinna som inte riktigt passar in i den rådande kvinnorollen. Med moderns död, faderns frånvaro, den stränga uppfostran, åren i fält, och makens död, kan man helt klart säga att Agnetas liv var tufft. Ändå, eller kanske just därför, tappar hon aldrig hoppet på den Gud, som hon ständigt vänder sig till för styrka i de prövningar som han utsätter henne för.
+        </p>
+        <hr>
+        <section class="two-col">
+          <figure class="">
+            <a href="/2020/10/agneta-horns-leverne/cover_hu_e3e94401bed6f1fb.avif"><img src="/2020/10/agneta-horns-leverne/cover_hu_e3e94401bed6f1fb.avif" width="2293" height="3651" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              <a href="https://runeberg.org/halefverne/"><strong>Agneta Horns leverne</strong></a>
+            </p>
+            <p>
+              Agneta Horn, 1600-tal.<br>
+              Sammanställd med tillägg av Sigrid Leijonhufvud, 1908.
+            </p>
+            <p>
+              P. A. Nordstedt & Söner, 1908, 210 sidor.
+            </p>
+          </div>
+        </section>
+        <hr>
+      </article>
+    </main>
+    <footer>
+      Copyright 2025-2026. Licens: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC&nbsp;BY‑NC‑SA&nbsp;4.0</a>. <a href="/index.xml">RSS-flöde</a>.
+    </footer>
+  </body>
+</html>

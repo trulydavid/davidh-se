@@ -7,16 +7,24 @@
 		<language>sv-SE</language>
         <copyright>Copyright 2025-2026. Licens: CC BY‑NC‑SA 4.0.</copyright>
 		
-			<lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0100</lastBuildDate>
+			<lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://davidh.se/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Nytt läsprojekt: 100 svenska böcker från 1900-talet</title>
-				<link>https://davidh.se/2026/12/100-svenska-bocker/</link>
-				<pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate>
+				<title>25 svenska böcker senare</title>
+				<link>https://davidh.se/2026/12/25-svenska-bocker-senare/</link>
+				<pubDate>Tue, 29 Dec 2026 00:00:00 +0100</pubDate>
                 <author>David H</author>
-				<guid>https://davidh.se/2026/12/100-svenska-bocker/</guid>
-				<description>&lt;p&gt;Nu är det dags för nästa läsprojekt.&#xA;Det är ju snart ett nytt år och det är väl lika bra att ta tillfället i akt och stanna upp och reflektera lite över vad jag vill ta mig an härnäst.&#xA;Mer svensk litteratur, det blir slutsatsen.&#xA;100 svenska böcker från 1900-talet närmare bestämt.&lt;/p&gt;</description>
+				<guid>https://davidh.se/2026/12/25-svenska-bocker-senare/</guid>
+				<description>&lt;p&gt;Puh!&lt;/p&gt;&#xA;&lt;p&gt;Mitt projekt att läsa 25 &amp;ldquo;viktiga&amp;rdquo; svenska böcker är äntligen klart.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Lista: Böcker och författare ur Svenska Timmar</title>
+				<link>https://davidh.se/2026/12/bocker-och-forfattare-ur-svenska-timmar/</link>
+				<pubDate>Mon, 28 Dec 2026 00:00:00 +0100</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2026/12/bocker-och-forfattare-ur-svenska-timmar/</guid>
+				<description>&lt;p&gt;När jag läste svenska på gymnasiet för en evighet sedan minns jag att vi hade en bok som hette Svenska Timmar som handlade om litteratur.&#xA;Kan väl inte säga att jag minns speciellt mycket av vad som stod i den (eller av svenskaundervisningen heller för den delen).&#xA;Men när jag blev intresserad av att läsa igen för 5-6 år sedan så letade jag rätt på en kopia.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Ready Player Two av Ernest Cline</title>
@@ -435,12 +443,36 @@
 				<description>Hello there.</description>
 			</item>
 			<item>
+				<title>Babels hus av P. C. Jersild</title>
+				<link>https://davidh.se/2024/08/babels-hus/</link>
+				<pubDate>Fri, 16 Aug 2024 00:00:00 +0200</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2024/08/babels-hus/</guid>
+				<description>&lt;p&gt;76-åriga Primus Svensson rensar vinbär på sin kolonilott när hjärtinfarkten slår.&#xA;Han vaknar upp på Enskede sjukhus, och påbörjar sin resa som patient i den moderna vårdapparaten.&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>En världsomsegling under havet av Jules Verne</title>
 				<link>https://davidh.se/2024/08/en-varldsomsegling-under-havet/</link>
 				<pubDate>Thu, 08 Aug 2024 00:00:00 +0200</pubDate>
                 <author>David H</author>
 				<guid>https://davidh.se/2024/08/en-varldsomsegling-under-havet/</guid>
 				<description>&lt;p&gt;Tre ofrivilliga men ändå äventyrslystna gäster får följa med kapten Nemo på undervattensfärd jorden runt i hans Nautilus, en häpnadsväckande undervattenfarkost.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Kallocain av Karin Boye</title>
+				<link>https://davidh.se/2024/03/kallocain/</link>
+				<pubDate>Fri, 29 Mar 2024 00:00:00 +0100</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2024/03/kallocain/</guid>
+				<description>&lt;p&gt;Mörk skildring av ett totalitärt samhälle i ständigt krig.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Bara en mor av Ivar Lo-Johansson</title>
+				<link>https://davidh.se/2024/03/bara-en-mor/</link>
+				<pubDate>Sat, 23 Mar 2024 00:00:00 +0100</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2024/03/bara-en-mor/</guid>
+				<description>&lt;p&gt;Gripande porträtt av Rya-Ryas väg från hoppfull ung kvinna till sliten statarhustru.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>The Time Machine av H.G. Wells</title>
@@ -457,6 +489,110 @@
                 <author>David H</author>
 				<guid>https://davidh.se/2024/03/frankenstein/</guid>
 				<description>&lt;p&gt;Den lika delar ambitiösa och naiva vetenskapsmannen Viktor Frankenstein ger sig an att skapa en artificiell människa.&#xA;Ambition överstiger dock hantverksskicklighet, och herr Frankenstein flyr i avsmak och fasa när hans groteska varelse vaknar till liv.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Århundradets kärlekssaga av Märta Tikkanen</title>
+				<link>https://davidh.se/2024/01/arhundradets-karlekssaga/</link>
+				<pubDate>Sun, 14 Jan 2024 00:00:00 +0100</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2024/01/arhundradets-karlekssaga/</guid>
+				<description>&lt;p&gt;Självbiografiskt om att försöka förstå och hantera situationen att leva med en alkoholiserad make som man av någon anledning ändå älskar och inte vill eller kan lämna.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Mia-serien av Moa Martinson</title>
+				<link>https://davidh.se/2021/08/mia-serien/</link>
+				<pubDate>Wed, 25 Aug 2021 00:00:00 +0200</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2021/08/mia-serien/</guid>
+				<description>&lt;p&gt;Självbiografiskt om den unga Mias uppväxt i ett fattigt och struligt Norrköping kring sekelskiftet 1900.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ångest av Per Lagerkvist</title>
+				<link>https://davidh.se/2021/07/angest/</link>
+				<pubDate>Sat, 17 Jul 2021 00:00:00 +0200</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2021/07/angest/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Ångest&lt;/em&gt; är en kort diktsamling av Per Lagerkvist, från 1916.&#xA;Titeln stämmer: det hela kretsar kring kall ångest, i en hård och fientlig värld.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Dikter av Edith Södergran</title>
+				<link>https://davidh.se/2021/07/dikter-av-sodergran/</link>
+				<pubDate>Thu, 01 Jul 2021 00:00:00 +0200</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2021/07/dikter-av-sodergran/</guid>
+				<description>&lt;p&gt;Dikter om trotsande livslust.&#xA;Kvinnlig individualitet, styrka, sexualitet.&#xA;Falsk lycka, smärta.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Dikter av Verner von Heidenstam</title>
+				<link>https://davidh.se/2021/06/dikter-av-heidenstam/</link>
+				<pubDate>Mon, 28 Jun 2021 00:00:00 +0200</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2021/06/dikter-av-heidenstam/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Dikter&lt;/em&gt;, från 1895, är en diktsamling av Verner von Heidenstam (1859-1940).&#xA;Det är det första jag läst av Heidenstam.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Gösta Berlings saga av Selma Lagerlöf</title>
+				<link>https://davidh.se/2021/06/gosta-berlings-saga/</link>
+				<pubDate>Wed, 16 Jun 2021 00:00:00 +0200</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2021/06/gosta-berlings-saga/</guid>
+				<description>&lt;p&gt;Det är 1820–tal, i bygden kring Lövens sjö, längs klarälven, några mil strax norr om Karlstad.&#xA;Där finner vi Gösta Berling, en godhjärtad men försupen präst, vars dryckesvanor leder till att han tvingas lämna sitt ämbete.&#xA;Han vandrar iväg, super sig redlös, och lägger sig att dö i en snödriva.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Röda Rummet av August Strindberg</title>
+				<link>https://davidh.se/2020/11/roda-rummet/</link>
+				<pubDate>Sun, 15 Nov 2020 00:00:00 +0100</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2020/11/roda-rummet/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Röda rummet&lt;/em&gt; är en roman av August Strindberg från 1879.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Liljor i Saron av Johan Stagnelius</title>
+				<link>https://davidh.se/2020/11/liljor-i-saron/</link>
+				<pubDate>Tue, 03 Nov 2020 00:00:00 +0100</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2020/11/liljor-i-saron/</guid>
+				<description>&lt;p&gt;Jag har läst Erik Johan Stagnelius diktsamling &lt;em&gt;Liljor i Saron&lt;/em&gt; från 1821.&#xA;Den innehåller dikter och &lt;em&gt;Martyrerna&lt;/em&gt;, ett tragiskt drama i fem akter.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Svenska Timmar (Litteraturen &amp; Antologin) av Svante Skoglund och Lennart Waje</title>
+				<link>https://davidh.se/2020/10/svenska-timmar/</link>
+				<pubDate>Sat, 31 Oct 2020 00:00:00 +0100</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2020/10/svenska-timmar/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Svenska Timmar, Litteraturen&lt;/em&gt; (1991) är en lärobok för Svenska för Gymnasieskolan, skriven av Svante Skoglund.&#xA;Den kompletterande &lt;em&gt;Svenska Timmar, Antologin&lt;/em&gt; (1993) innehåller en samling utdrag ur verk som tas upp i läroboken.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Frithiofs Saga av Esaias Tegnér</title>
+				<link>https://davidh.se/2020/10/frithiofs-saga/</link>
+				<pubDate>Thu, 29 Oct 2020 00:00:00 +0100</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2020/10/frithiofs-saga/</guid>
+				<description>&lt;p&gt;Esias Tegnérs &lt;em&gt;Frithiofs saga&lt;/em&gt; från 1825 är den klassiska historien om pojke möter flicka från finare klass, iklädd en nationalromantisk vikingadräkt med kristna inslag.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Fredmans epistlar av Carl Michael Bellman</title>
+				<link>https://davidh.se/2020/10/fredmans-epistlar/</link>
+				<pubDate>Sun, 25 Oct 2020 00:00:00 +0200</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2020/10/fredmans-epistlar/</guid>
+				<description>&lt;p&gt;Jag har läst Carl Michael Bellmans (1740–1795) &lt;em&gt;Fredmans epistlar&lt;/em&gt;, utgiven 1790.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Sagan om hästen av Olof von Dalin</title>
+				<link>https://davidh.se/2020/10/sagan-om-hasten/</link>
+				<pubDate>Sun, 18 Oct 2020 00:00:00 +0200</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2020/10/sagan-om-hasten/</guid>
+				<description>&lt;p&gt;Jag har läst en jubileumsutgåva av &lt;em&gt;Olof von Dalins&lt;/em&gt; (1708–1763) &lt;em&gt;Sagan Om Hästen&lt;/em&gt;, utgiven av Olof von Dalinsällskapet till minne av hans 300–årsdag år 2008.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Agneta Horns leverne av Agneta Horn</title>
+				<link>https://davidh.se/2020/10/agneta-horns-leverne/</link>
+				<pubDate>Wed, 07 Oct 2020 00:00:00 +0200</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2020/10/agneta-horns-leverne/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Agneta Horns lefverne&lt;/em&gt; är 1600–talskvinnan Agneta Horns återfunna memoarer. De gavs ut 1908, med tillägg av &lt;em&gt;Sigrid Leijonhufvud&lt;/em&gt;.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Snabba Cash av Jens Lapidus</title>

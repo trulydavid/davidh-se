@@ -7,9 +7,17 @@
 		<language>sv-SE</language>
         <copyright>Copyright 2025-2026. Licens: CC BY‑NC‑SA 4.0.</copyright>
 		
-			<lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0100</lastBuildDate>
+			<lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://davidh.se/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Den svåra konsten att se sig själv av Peter Gärdenfors</title>
+				<link>https://davidh.se/2026/12/den-svara-konsten-att-se-sig-sjalv/</link>
+				<pubDate>Thu, 31 Dec 2026 00:00:00 +0100</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2026/12/den-svara-konsten-att-se-sig-sjalv/</guid>
+				<description>&lt;p&gt;Varför är det så förbannat svårt att förstå sig själv?&#xA;Hur man än vrider och vänder på det så förblir frågan &amp;ldquo;vem är jag?&amp;rdquo; något av ett mysterium.&#xA;Det är som någon sa om tiden: jag vet precis vad tid är, tills någon ber mig förklara den.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>25 svenska böcker senare</title>
 				<link>https://davidh.se/2026/12/25-svenska-bocker-senare/</link>

@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>
+      Den svåra konsten att se sig själv av Peter Gärdenfors | David H
+    </title>
+    <meta name="author" content="David Högberg">
+    <meta name="description" content="Varför är det så förbannat svårt att förstå sig själv? Hur man än vrider och vänder på det så förblir frågan “vem är jag?” något av ett mysterium. Det är som någon sa om tiden: jag vet precis vad tid är, tills någon ber mig förklara den.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="alternate" type="application/rss+xml" href="https://davidh.se/index.xml" title="David H">
+    <link rel="sitemap" type="application/xml" href="https://davidh.se/sitemap.xml">
+    <style>
+    /* https://www.joshwcomeau.com/css/custom-css-reset/ */
+    *,
+    *::before,
+    *::after {
+    box-sizing: border-box;
+    }
+
+    * {
+    margin: 0;
+    padding: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+    }
+
+    body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    }
+
+    img,
+    picture,
+    video,
+    canvas,
+    svg {
+    display: block;
+    max-width: 100%;
+    }
+
+    input,
+    button,
+    textarea,
+    select {
+    font: inherit;
+    }
+
+    p,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    overflow-wrap: break-word;
+    }
+
+    p {
+    text-wrap: pretty;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+    text-wrap: pretty;
+    }
+
+    /*
+    Layout
+    */
+
+    body {
+    font-family: 'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
+    /* font-family: 'Iowan Old Style'; */
+    /* font-family: system-ui, sans-serif; */
+    padding: 0 10px;
+    }
+
+    h2,
+    h3 {
+    /* font-family: Rockwell, 'Rockwell Nova', 'Roboto Slab', 'DejaVu Serif', 'Sitka Small', serif;  */
+    }
+
+    header {
+    max-width: 700px;
+    margin: 40px auto 25px auto;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+
+    .logo {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+        line-height: 1;
+    }
+
+    .main-nav {
+        grid-column: 1 / 3;
+        grid-row: 2 / 2;
+        justify-self: start;
+    }
+
+    .color-and-lang-nav {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+        justify-self: end;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+
+        select {
+            padding: 0 5px;
+        }
+
+        .lang-sel {
+            border-left: 1px solid #ccc;
+            margin-left: 10px;
+            padding-left: 10px;
+            display: flex;
+            gap: 7px;
+        }
+    }
+    }
+
+    @media screen and (width <=500px) {
+    header {
+        margin-top: 15px;
+        grid-template-rows: 1fr 1f 1fr;
+        grid-template-columns: 1fr;
+        gap: 10px;
+
+        .logo {
+            grid-column: 1 / 1;
+            grid-row: 2 / 3;
+        }
+
+        .main-nav {
+            grid-column: 1 / 1;
+            grid-row: 3 / 4;
+        }
+
+        .color-and-lang-nav {
+            grid-column: 1 / 1;
+            grid-row: 1 / 2;
+        }
+    }
+    }
+
+    main {
+    margin: 50px auto 0 auto;
+    max-width: 700px;
+    }
+
+    footer {
+    margin: 75px auto 25px auto;
+    max-width: 700px;
+    }
+
+    /*
+    Colors
+    */
+
+    html {
+    --light: #fefefe;
+    --dark: rgb(28, 27, 34);
+    --less-dark: #333;
+    --less-light: #ccc;
+    --link-light: #8D1C16;
+    --link-dark: #E3564F;
+
+    --text-color: light-dark(var(--dark), var(--light));
+    --muted-text-color: light-dark(var(--less-dark), var(--less-light));
+    --link-color: light-dark(var(--link-light), var(--link-dark));
+    }
+
+    body {
+    background: light-dark(var(--light), var(--dark));
+    color: var(--text-color);
+    }
+
+
+    /*
+    Text
+    */
+
+    h1 {
+    font-size: 2rem;
+    line-height: 1.4;
+    }
+
+    h2 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+    margin: 1.8rem 0 1rem 0;
+
+    &.section {
+        font-weight: normal;
+    }
+    }
+
+    h3 {
+    font-size: 1.1rem;
+    line-height: 1.3;
+    margin: 1.4rem 0 0.6rem 0;
+    }
+
+    h3+p {
+    margin-top: 0.8rem;
+    }
+
+    p {
+    margin: 1rem 0;
+    }
+
+    a {
+    color: var(--link-color);
+
+    &:hover {
+        color: inherit;
+        text-decoration: underline;
+    }
+
+    &[href^='http']:after {
+        content: '↗';
+        margin-left: 5px;
+        color: rgb(from var(--text-color) r g b / 0.5);
+        /* Removes underline (in some browsers?) */
+        display: inline-block;
+    }
+    }
+
+    time {
+    color: var(--muted-text-color);
+    }
+
+    .smallcaps {
+    font-variant-caps: small-caps;
+    }
+
+    /*
+    Common elements
+    */
+
+    li {
+    margin: 5px 0;
+    }
+
+    .posts {
+    list-style: none;
+
+    li {
+        display: flex;
+        align-items: baseline;
+        gap: 0.5rem;
+    }
+
+    time {
+        font-size: 0.8rem;
+        min-width: 7em;
+        max-width: 7em;
+        text-align: right;
+        margin: 0;
+    }
+    }
+
+    @media screen and (width <=600px) {
+    .posts {
+        li {
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        time {
+            display: block;
+            text-align: left;
+        }
+    }
+    }
+
+    /*
+    Header
+    */
+
+    header {
+    &>a {
+        font-size: 1.2rem;
+        text-decoration: none;
+        color: inherit;
+        font-weight: 500;
+    }
+
+    div {
+        font-size: 0.8rem;
+    }
+
+    label {
+        color: var(--muted-text-color);
+    }
+
+    .lang-sel {
+        list-style: none;
+    }
+    }
+
+    nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    }
+
+    /*
+    Footer
+    */
+
+    footer {
+    font-size: 0.9rem;
+    color: var(--muted-text-color);
+    text-align: center;
+    }
+
+    /*
+    Front page
+    */
+
+    .latest-post {
+    margin: 15px 0;
+
+    time {
+        font-size: 0.9rem;
+    }
+
+    time,
+    p {
+        margin: 5px 0;
+    }
+
+    .summary {
+        font-weight: normal;
+    }
+    }
+
+    /*
+    Article
+    */
+
+    .summary {
+    font-weight: 600;
+    }
+
+    img {
+    height: auto;
+    }
+
+    time {
+    display: block;
+    margin: 1rem 0;
+    color: light-dark(var(--less-dark), var(--less-light));
+    }
+
+    hr {
+    border: 1px solid #999;
+    border-width: 1px 0 0;
+    width: 75%;
+    margin: 35px auto;
+    }
+
+    figure {
+    margin: 1rem 0;
+
+    a {
+        display: block;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+        padding: 10px;
+
+        &:hover {
+            border-color: rgb(from var(--text-color) r g b / 1);
+        }
+    }
+
+    iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        display: block;
+        padding: 10px;
+        border: 1px solid rgb(from var(--text-color) r g b / 0.25);
+    }
+
+    figcaption {
+        font-size: 0.9rem;
+        text-align: center;
+        margin: 10px 0 1.5rem;
+    }
+    }
+
+    figure.small {
+    max-width: 400px;
+    margin: 0 auto;
+    }
+
+    blockquote {
+    padding-left: 35px;
+    font-style: italic;
+    font-size: 18px;
+    margin: 25px 0;
+
+    .note {
+        font-size: 14px;
+        font-style: normal;
+    }
+
+    footer {
+        text-align: right;
+        font-style: normal;
+        font-size: 14px;
+        padding-right: 15px;
+        margin-top: -15px;
+    }
+    }
+
+    article {
+
+    ul,
+    ol {
+        margin: 25px 0;
+        padding-left: 35px;
+    }
+    }
+
+    @media screen and (width > 600px) {
+    .two-col {
+        display: flex;
+        gap: 15px;
+        flex-direction: row;
+        align-items: top;
+
+        figure {
+            margin: 0;
+
+            a {
+                padding: 5px;
+            }
+        }
+
+        &>:first-child {
+            max-width: 200px;
+        }
+
+        p:first-child {
+            margin-top: 0;
+        }
+    }
+    }
+    </style>
+    <script>
+    const colorMeta = document.querySelector('meta[name="color-scheme"]');
+    function setColorMode(mode) {
+      colorMeta.setAttribute('content', mode);
+      localStorage.setItem('mode', mode);
+    }
+    addEventListener("DOMContentLoaded", function () {
+      if (mode = localStorage.getItem('mode')) {
+        document.getElementById('color-mode').value = mode
+        setColorMode(mode);
+      }
+    });
+    </script>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="/">David H</a>
+      <nav class="main-nav">
+        <ul>
+          <li>
+            <a href="/">Hem</a>
+          </li>
+          <li>
+            <a href="/arkiv/">Arkiv</a>
+          </li>
+          <li>
+            <a href="/om/">Om</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="color-and-lang-nav">
+        <label for="color-mode">Färgschema</label> <select id="color-mode" onchange="setColorMode(this.value)">
+          <option value="light dark">
+            Auto
+          </option>
+          <option value="light">
+            Ljust
+          </option>
+          <option value="dark">
+            Mörkt
+          </option>
+        </select>
+      </div>
+    </header>
+    <main>
+      <article>
+        <h1>
+          Den svåra konsten att se sig själv av Peter Gärdenfors
+        </h1><time datetime="2026-12-31T00:00:00+01:00">31 december 2026</time>
+        <div class="summary">
+          <p>
+            Varför är det så förbannat svårt att förstå sig själv? Hur man än vrider och vänder på det så förblir frågan “vem är jag?” något av ett mysterium. Det är som någon sa om tiden: jag vet precis vad tid är, tills någon ber mig förklara den.
+          </p>
+        </div>
+        <p>
+          Gärdenfors menar att det är svårt att se sig själv av två anledningar:
+        </p>
+        <ol>
+          <li>Det finns inte något absolut sätt att beskriva jaget, det förändras beroende på perspektiv.
+          </li>
+          <li>Man vill inte se sig själv som man är, utan den idealiserade bilden av sig själv.
+          </li>
+        </ol>
+        <p>
+          Båda punkterna är intressanta, men jag kan inte täcka båda två i det här inlägget. Det blir för mycket. Så jag kommer att fokusera på den första punkten och sedan kanske jag återkommer till punkt två i ett senare inlägg.
+        </p>
+        <p>
+          Så.
+        </p>
+        <p>
+          När du ställer dig frågan <em>vem är jag?</em>, vad menar du då egentligen med ordet “jag”?
+        </p>
+        <p>
+          Vad är det där “jaget” för nåt egentligen?
+        </p>
+        <p>
+          Fundamentalt är jaget en konstrukt i din hjärna.
+        </p>
+        <p>
+          Jag upprepar: jaget är en konstrukt i din hjärna.
+        </p>
+        <p>
+          Det är en fiktion.
+        </p>
+        <p>
+          Eh?
+        </p>
+        <p>
+          Okej, låt mig ta ett steg tillbaka och förklara hur hjärnan fungerar.
+        </p>
+        <p>
+          Kort sagt skapar hjärnan inre representationer av de intryck som den får från sinnena, och det är dessa inre representationer som du sedan upplever. Du ser alltså aldrig det som faktiskt finns där ute i världen, utan din hjärnas <em>tolkning</em> av det. Så i din hjärna finns representationer av alla möjliga olika saker. Dels representationer av konkreta saker som du har sett ute i världen — bilar, träd, synålar, vattenmeloner, och så vidare. Dels representationer av mer abstrakta saker som du lärt dig eller som kommer ur fantasin — enhörningar, Pythagoras sats, de tio budorden, Europas länder, och så vidare.
+        </p>
+        <p>
+          Din hjärna skapar alltså en modell av världen, en <em>världsmodell</em>.
+        </p>
+        <p>
+          Men här är grejen: på samma sätt som din hjärna skapar en modell av världen skapar den också en modell av <em>dig</em> — en <em>jagmodell</em> — som representerar din kropp, dina minnen, dina planer, drömmar, rädslor, och så vidare.
+        </p>
+        <p>
+          Det du upplever som ett <em>jag</em> är alltså en modell, en konstrukt i din hjärna. Och vad den här jag-modellen gör är att den låter dig uppleva din hjärnas världsmodell ur ett förstapersons­perspektiv. Jag-konstrukten blir på så vis ett slags gränsyta mellan världen och medvetandet, det nav som samlar alla upplevelser i en sammanhängande helhet.
+        </p>
+        <p>
+          I kontrollteoretiska termer kan vi säga att jaget är en emergent virtuell regulator för kroppens olika kontrollfunktioner.
+        </p>
+        <p>
+          Jaget är en fiktion, men en användbar sådan.
+        </p>
+        <p>
+          Med den här förståelsen blir det plötsligt enkelt att förstå varför synen på jaget kan vara så olika bland olika människor, kulturer och tidsåldrar — om jaget konstrueras, kan det ju konstrueras olika från person till person, beroende på hur personen växt upp.
+        </p>
+        <p>
+          Så till exempel var jaget som individ inte alls lika framträdande tidigare i människans historia (om begreppet individ ens fanns). Det var först under renässansen som det individuella lyftes fram. Tidigare var samhället och gemenskapen viktigare för att forma jaget. Man existerade mer i en fast social roll, och i relation till nära familj. Men i och med urbanisering och ökat resande försvann det sammanhanget, och i dagens samhälle måste vi mer än tidigare själva bygga upp våra jag. Extrempunkten i detta blir dagens syn på dig själv som varumärke.
+        </p>
+        <p>
+          Även i modern tid ser olika kulturer forfarande jaget på olika sätt. I väst ser vi generellt individen som <em>oberoende</em>, som något som du själv kan (och måste) skapa. I Afrika och öst ses individen fortfarande som mer <em>beroende</em>, som något som bestäms ur relationen till andra och till samhället.
+        </p>
+        <p>
+          Även tekniken har starkt påverkat hur vi ser på oss själva.
+        </p>
+        <p>
+          Så till exempel var det fram tills för bara några hundra år sedan bara mycket rika personer som hade tillgång till speglar, och då inte ens speciellt bra sådana. Men nu finns speglar överallt, och allt fotas och filmas och läggs upp på sociala medier. Det har gjort att det yttre gradvis har blivit en mycket viktigare del av vår självbild, på bekostnad av det inre.
+        </p>
+        <p>
+          Även språket och skriftspråket har haft stor inverkan på hur vi ser på oss själva, genom att verka som ett slags intellektuella speglar.
+        </p>
+        <p>
+          Poängen jag vill komma till här är att hur du ser dig själv är ett resultat av den kultur du växt upp i och av dina tidigare upplevelser. Ditt jag är inte heller något konstant, utan det förändras i viss grad allt eftersom du växer och utvecklas, hos vissa mer än hos andra.
+        </p>
+        <p>
+          Okej.
+        </p>
+        <p>
+          Jag tror att jag har förklarat det hela så bra som jag kan just nu.
+        </p>
+        <p>
+          Eftersom jaget är en konstrukt, så går det inte att ge det en absolut definition.
+        </p>
+        <p>
+          Det gör det svårt att greppa.
+        </p>
+        <p>
+          That’s it.
+        </p>
+        <p>
+          Om du redan känner till det här sättet att se på saken så är det här självklart. Men om du inte har stött på den här förklaringen tidigare och det är helt nytt för dig så lär det ta ett tag att smälta. Låt det göra det.
+        </p>
+        <hr>
+        <section class="two-col">
+          <figure class="">
+            <a href="/2026/12/den-svara-konsten-att-se-sig-sjalv/cover_hu_ede4b1a275677d4e.avif"><img src="/2026/12/den-svara-konsten-att-se-sig-sjalv/cover_hu_ede4b1a275677d4e.avif" width="2207" height="3445" alt=""></a>
+          </figure>
+          <div>
+            <p>
+              <a href="https://libris.kb.se/5phvkpxh3brpv5h"><strong>Den svåra konsten att se sig själv</strong></a>
+            </p>
+            <p>
+              Peter Gärdenfors, 2017.
+            </p>
+            <p>
+              Natur & Kultur, 2017, 169 sidor.
+            </p>
+            <p>
+              ISBN 978-91-27-81833-0
+            </p>
+          </div>
+        </section>
+        <hr>
+      </article>
+    </main>
+    <footer>
+      Copyright 2025-2026. Licens: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC&nbsp;BY‑NC‑SA&nbsp;4.0</a>. <a href="/index.xml">RSS-flöde</a>.
+    </footer>
+  </body>
+</html>

@@ -7,9 +7,17 @@
 		<language>sv-SE</language>
         <copyright>Copyright 2025-2026. Licens: CC BY‑NC‑SA 4.0.</copyright>
 		
-			<lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0100</lastBuildDate>
+			<lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://davidh.se/arkiv/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Krigens barn av Per Anders Fogelström</title>
+				<link>https://davidh.se/2027/01/krigens-barn/</link>
+				<pubDate>Sat, 02 Jan 2027 00:00:00 +0100</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2027/01/krigens-barn/</guid>
+				<description>&lt;p&gt;Året är 1788.&#xA;Håkan Larsson är en fattig tonåring från landet som kommit in till stan för att överleva.&#xA;Trots sin hårda uppväxt är han frisk och stor och stark.&#xA;Han har nu fått arbete som dräng på Barnängens fabrik på Söder i Stockholm och där trivs han rätt bra.&#xA;Han ansvarar för att mata grisarna med herrskapets rester, och kan passa på att äta sig mätt på grisarnas mat.&#xA;Det får han egentligen inte göra, men hans närmaste överordnade ser mellan fingrarna.&#xA;Pojken som är så grov behöver ju mer mat än andra för att orka arbeta, ändå.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Den svåra konsten att se sig själv av Peter Gärdenfors</title>
 				<link>https://davidh.se/2026/12/den-svara-konsten-att-se-sig-sjalv/</link>
@@ -681,6 +689,22 @@
                 <author>David H</author>
 				<guid>https://davidh.se/2020/07/raskens/</guid>
 				<description>&lt;p&gt;Mobergs &lt;em&gt;Raskens&lt;/em&gt; utspelar sig under andra hälften av 1800-talet i sydöstra Småland.&#xA;Vi möter här den unge bonddrängen Gustav, som efter ett fylleslag ställer till det duktigt för sig själv när han i affekt sopar till sin husbonde rätt på käften.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Fria Fantasier av Carl Jonas Love Almqvist</title>
+				<link>https://davidh.se/2020/06/fria-fantasier/</link>
+				<pubDate>Thu, 25 Jun 2020 00:00:00 +0200</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2020/06/fria-fantasier/</guid>
+				<description>&lt;p&gt;Denna samling innehåller &lt;em&gt;Palatset&lt;/em&gt;, &lt;em&gt;Araminta May&lt;/em&gt; och &lt;em&gt;Det går an&lt;/em&gt; av Carl Jonas Love Almqvist, skrivna kring 1838.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Pengar av Victoria Benedictsson</title>
+				<link>https://davidh.se/2020/06/pengar/</link>
+				<pubDate>Wed, 24 Jun 2020 00:00:00 +0200</pubDate>
+                <author>David H</author>
+				<guid>https://davidh.se/2020/06/pengar/</guid>
+				<description>&lt;p&gt;Victoria Benedictssons &lt;em&gt;Pengar&lt;/em&gt; från 1885 handlar om den livfulla flickan Selma.&#xA;Efter att ha insett att de egna drömmarna om konststudier i Stockholm inte kommer att ske, går hon efter viss övertalning med på att gifta sig med den välställde patron Pål Kristersson.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Fyra folklivsberättelser av Carl Jonas Love Almqvist</title>
